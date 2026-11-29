@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-23T03:47:52.474004+00:00",
+  "fetched_at": "2026-11-29T08:36:08.823406+00:00",
   "source": "verified Strategy official ledger baseline + SEC EDGAR 8-K reconciliation",
   "errors": [],
   "warnings": [],
@@ -1155,6 +1155,16 @@
       "shares_basic": null,
       "shares_diluted": null,
       "sec_accession": "0001193125-26-462151"
+    },
+    {
+      "date": "2026-11-23",
+      "btc_delta": 457,
+      "btc_holdings": 851305,
+      "avg_price": 75446,
+      "total_cost": 64230.0,
+      "shares_basic": null,
+      "shares_diluted": null,
+      "sec_accession": "0001193125-26-470961"
     }
   ],
   "weekly_net_buys": {
@@ -1252,7 +1262,8 @@
       "2026-10-19",
       "2026-11-02",
       "2026-11-09",
-      "2026-11-16"
+      "2026-11-16",
+      "2026-11-23"
     ],
     "net_btc": [
       850.0,
@@ -1348,19 +1359,20 @@
       267.0,
       811.0,
       1036.0,
-      485.0
+      485.0,
+      457.0
     ]
   },
   "sec_reconciliation": {
     "source": "SEC EDGAR submissions API + official complete-submission text",
     "parser_version": "split_tables_exhibits_v1",
     "cik": "0001050446",
-    "filings_checked": 0,
-    "btc_updates_found": 0,
-    "latest_filing_date": "2026-11-16",
-    "latest_as_of": "2026-11-15",
-    "latest_holdings": 850849,
-    "latest_accession": "0001193125-26-462151",
+    "filings_checked": 1,
+    "btc_updates_found": 1,
+    "latest_filing_date": "2026-11-23",
+    "latest_as_of": "2026-11-22",
+    "latest_holdings": 851305,
+    "latest_accession": "0001193125-26-470961",
     "checked_accessions": [
       "0001050446-26-000047",
       "0001193125-26-413164",
@@ -1371,11 +1383,12 @@
       "0001193125-26-437776",
       "0001193125-26-442707",
       "0001193125-26-452693",
-      "0001193125-26-462151"
+      "0001193125-26-462151",
+      "0001193125-26-470961"
     ],
-    "verified_at": "2026-11-23T03:47:52.473188+00:00"
+    "verified_at": "2026-11-29T08:36:08.822655+00:00"
   },
-  "refresh_status": "checked_no_new",
+  "refresh_status": "updated",
   "mnav": {
     "deprecated": true,
     "reason": "Use fetch_mnav.py EV mNAV; legacy equity/gross-BTC method is not comparable."
