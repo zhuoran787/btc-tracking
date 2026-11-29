@@ -1729,16 +1729,16 @@
     {
       "date": "2026-11-20",
       "ts": 1795208400000,
-      "price": 58352.55,
+      "price": 58350.68,
       "candle_start_ts": 1795204800000,
-      "closing_hour_volume": 1451.82883696
+      "closing_hour_volume": 1451.80989101
     },
     {
       "date": "2026-11-23",
       "ts": 1795467600000,
-      "price": 61167.12,
+      "price": 61157.92,
       "candle_start_ts": 1795464000000,
-      "closing_hour_volume": 806.50760989
+      "closing_hour_volume": 824.97902665
     },
     {
       "date": "2026-11-24",
@@ -1757,7 +1757,7 @@
     {
       "date": "2026-11-27",
       "ts": 1795802400000,
-      "price": 59847.1,
+      "price": 59856.71,
       "candle_start_ts": 1795798800000,
       "closing_hour_volume": 896.42537169
     }
