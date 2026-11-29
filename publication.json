@@ -1,6 +1,6 @@
 {
   "mode": "data_only",
-  "built_at": "2026-11-29T09:08:15+00:00",
+  "built_at": "2026-11-29T09:12:35+00:00",
   "bootstrap": false,
   "config_hash": "567df48a7feb95cfe29cfeaf6c2d80443285ed071f6e9c533d2d8de9a877342f",
   "editorial_as_of": "2026-11-29",
@@ -13,37 +13,37 @@
     {
       "source": "api_data.json",
       "status": "updated",
-      "source_date": "2026-11-29T09:05:40+00:00",
+      "source_date": "2026-11-29T09:10:20+00:00",
       "components": null,
-      "sha256": "1a1487cc59f31dc7b8e44f75e58c12e061d06d335172cf1525a1d9d33b918317"
+      "sha256": "3ce0853f52bf4bfeb1302a9c1ca145857c13c609e25e3c4c739738231f5d6960"
     },
     {
       "source": "etf_flows.json",
       "status": "updated",
       "source_date": "2026-11-27",
       "components": null,
-      "sha256": "3aed1d111472d2422cc1cbd1270322fd803bdb89733378b6b459c630b4d2206a"
+      "sha256": "b2209b8f3bad0389e421487093d6fe12d2f5bbd568331216bbfb71297faa106c"
     },
     {
       "source": "treasuries.json",
       "status": "updated",
-      "source_date": "2026-11-29T09:07:41.290131",
+      "source_date": "2026-11-29T09:12:03.502378",
       "components": null,
-      "sha256": "c64e2587a67b0482e01c7f25f35202e917f8c42bdcb7ee19b7e2a61527ab1577"
+      "sha256": "f651e909ac163dcfa49792ab7f8252f1ee00869bb98c25ee8113a38ef2a555de"
     },
     {
       "source": "brk_data.json",
       "status": "updated",
       "source_date": "2026-11-28",
       "components": null,
-      "sha256": "ecc7687219aa87ed15fccea320a5ae830b9a9fef7f7a80713cb1d946bbbaf2a7"
+      "sha256": "ad3bf1ffc1a08b5c4bd1d8f568c50f48868ac9fc8b4a7cf1ee00c4a4fd0d597a"
     },
     {
       "source": "derivatives_data.json",
       "status": "updated",
       "source_date": "2026-11-29",
       "components": null,
-      "sha256": "89c4ddfb9a060b722e1c566b5962f601a80b525cc1f777811f85ab3c8a6034e6"
+      "sha256": "3fa49461b88ca07894d0b1f92b2ed91640e2979b0cb142eeea8097fb31ef2711"
     },
     {
       "source": "mnav_data.json",
@@ -64,33 +64,33 @@
       "status": "updated",
       "source_date": "2026-09-30",
       "components": null,
-      "sha256": "6797b7621f2bbc7377e7899e23a93b416068f867104312b73b26f5896f9de8e4"
+      "sha256": "1f38eceac0a4dc29ae3ce5783332fd7d8e708e4d07eb4c03cfac1e8e9464d8cb"
     },
     {
       "source": "fear_greed.json",
       "status": "updated",
       "source_date": "2026-11-29",
       "components": null,
-      "sha256": "6eb19b5926367b11aefbef40f8e1ac3d2057121b491ac748541353672bf3c7dc"
+      "sha256": "9fbd736704c544853eb40df504fa8b0680ec80f041eeb6781eb363f44d47c647"
     },
     {
       "source": "ahr999.json",
       "status": "updated",
       "source_date": "2026-11-29",
       "components": null,
-      "sha256": "1bd93b75a86614d3c7be8f7dcc28837e73813e1fe6f741f4a66260839a2cff0a"
+      "sha256": "71179a6d6c18723936093110f2c3759697462c287f0cde6f38ef10a2f9710a18"
     },
     {
       "source": "coinmetrics_data.json",
       "status": "updated",
       "source_date": "2026-11-28",
       "components": null,
-      "sha256": "3c52aa78dfe9bfaf87a0881a3aac4e1431dd3fc81f7002aa3693c16a489b5ae6"
+      "sha256": "26b32757076aefa0f4702e6887f5296c3a1197051836f660d16987e4cb3c3492"
     },
     {
       "source": "bgeometrics_data.json",
       "status": "updated",
-      "source_date": "2026-11-29T09:07:50.524158",
+      "source_date": "2026-11-29T09:12:12.093560",
       "components": [
         {
           "label": "CVDD（Willy Woo 官方）",
@@ -107,14 +107,14 @@
           "delay_days": null
         }
       ],
-      "sha256": "469c1ecd3d83820b1c9a3173fcd0737dadc92690eaed896a111f16d5b5c32c01"
+      "sha256": "a901d9784fc004982bcd93112c0334af8674c6317d97a8af50620e341cc77421"
     },
     {
       "source": "strategy_data.json",
-      "status": "retained",
-      "source_date": "2026-11-15",
-      "reason": "Fetcher exit 1",
-      "sha256": "68036b139b7db21227c07bfe7dfd030bbf3eca572ee164fd4b1f10a6ff54a3f4"
+      "status": "checked_no_new",
+      "source_date": "2026-11-22",
+      "components": null,
+      "sha256": "b95e9283dcaac76e7608aef596a77a62074cc41ae3a377660c8feca85ca49548"
     }
   ],
   "preserved_inputs": {
