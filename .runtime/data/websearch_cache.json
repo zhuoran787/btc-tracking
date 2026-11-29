@@ -3,10 +3,36 @@
     "doc": "WebSearch 结果 cache。当 generate_report stdin 的 extra 字段为空时，从这里读取并标 '未本期 WebSearch · 上次 _last_search_date 结果'。每次真跑 WebSearch 后用新结果覆盖此 JSON。",
     "version": 1,
     "seed_source": "首版用 PPT slide 4 内置文本作为 DAT seed；whale_news + verify_1/2/3 同样以 PPT 内置内容为 seed",
-    "seed_date": "2026-05-18"
+    "seed_date": "2026-05-18",
+    "run_evidence": "ai-work/btc-tracking/run-20261129-0836/phase2",
+    "source_note": "本期重新搜索；仍在30日窗口的旧公告保留原始日期，部分SEC直读403时沿用此前已核公告。国会新状态无法直读的部分明确标未核。"
   },
   "dat_announcements": {
     "items": [
+      {
+        "date": "2026-11-25",
+        "company": "Bit Digital",
+        "text": "披露11/15—23卖出29,825 ETH，所得约5,000万美元全用于偿还Galaxy抵押借款。",
+        "url": "https://www.sec.gov/Archives/edgar/data/1710350/000121390026123836/ea031351201ex99-1.htm"
+      },
+      {
+        "date": "2026-11-24",
+        "company": "Next Technology",
+        "text": "披露11月21日售约500 BTC、净得2,922万USDT，持仓降至5,333枚，所得用于AI研发等。",
+        "url": "https://www.publicnow.com/view/BC4FD47DBB8F6874B6148DF52E88AB8CBC250B1B"
+      },
+      {
+        "date": "2026-11-23",
+        "company": "Strategy",
+        "text": "披露上周买入457 BTC；截至11月22日持有851,305枚，累计成本642.30亿美元。",
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/0001193125-26-470961.txt"
+      },
+      {
+        "date": "2026-11-23",
+        "company": "Bitmine",
+        "text": "披露上周增持7,819 ETH，截至11月22日持有6,085,564 ETH；属于ETH财库，不混算BTC买入。",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226053668/ex99-1.htm"
+      },
       {
         "date": "2026-11-16",
         "company": "Strategy",
@@ -56,6 +82,12 @@
         "url": "https://investors.strive.com/news-events/news-releases/news-details/2026/Strive-Inc--Announces-Third-Quarter-2026-Financial-Results/default.aspx"
       },
       {
+        "date": "2026-11-05",
+        "company": "Keel（原Bitfarms）",
+        "text": "三季报披露Q3售2,520 BTC、所得1.92亿美元，已清空期初财库；不是11月28日新卖出。",
+        "url": "https://investor.bitfarms.com/news-releases/news-release-details/keel-infrastructure-reports-third-quarter-2026-results"
+      },
+      {
         "date": "2026-11-04",
         "company": "Riot",
         "text": "前三季售20,264 BTC，9月底持仓2,418枚；主要用于数据中心建设，不能当作11月单日卖出",
@@ -80,7 +112,7 @@
         "url": "https://assets.ctfassets.net/vyse88cgwfbl/7nQYtcoP9GxIUFSyro2dGK/8d0521470b9e99c8c0831019cabea4ee/ISAE_3000R_-_Opinion_Tether_International_Financial_Figure_30-09-2026.pdf"
       }
     ],
-    "_last_search_date": "2026-11-22",
+    "_last_search_date": "2026-11-29",
     "_status": "fresh"
   },
   "whale_buysell_news": {
@@ -89,60 +121,60 @@
         "date": "2026-11-22",
         "side": "买",
         "asset": "BTC",
-        "text": "Lookonchain 官网摘要将 Abraxas 从交易所提出的17,597 BTC解读为逢低买入，估值约10.4亿美元；详情页及公司成交确认待核。",
+        "text": "Lookonchain将Abraxas提走17,597 BTC解读为低于6万美元逢低买入；本期已核官网详情，实际成交仍未获公司确认。",
         "url": "https://www.lookonchain.com/feeds/83499"
       }
     ],
-    "_last_search_date": "2026-11-22",
+    "_last_search_date": "2026-11-29",
     "_status": "fresh"
   },
   "coinshares_weekly": {
     "paragraphs": [
-      "本期未取得可核实的 CoinShares 最新全球数字资产产品周净流量及历史分布图，相关数字与分位留空。",
-      "11月13日官网市场评论仍可查阅，但它不是全球产品资金流周报，也不用于替代缺失流量。"
+      "已核11月24日官方双周报：没有全球数字资产产品资金流专页，本期周净流量与历史分位留空。",
+      "11月27日官网市场评论谈及超卖、利率和AI风险，但不是全球产品资金流统计，不用它或Farside数据代填缺项。"
     ],
-    "source_url": "https://coinshares.com/fi-en/insights/research-data/market-update-13-11-2026/",
-    "report_date": "2026-11-13",
-    "_last_search_date": "2026-11-22",
+    "source_url": "https://coinshares.com/insights/research-data/digital-asset-bi-weekly-digest-24-11-2026/",
+    "report_date": "2026-11-24",
+    "_last_search_date": "2026-11-29",
     "_status": "fresh"
   },
   "verify_1_strategic_reserve": {
-    "text": "11月9日公开访谈节选中，前白宫顾问 Patrick Witt 称直接在公开市场买入BTC的法律权限仍有疑问。本期已重新搜索，未核到新的正式购币授权、财政部成交公告或储备地位变更。来源：https://spoken.md/episode/inside-the-white-houses-plan-to-buy-bitcoin-patrick-witt-1000800810994",
-    "tldr": "前白宫顾问 Witt 称政府直接买 BTC 的权限仍有疑问，本期未核到新授权或财政部购币公告",
-    "_last_search_date": "2026-11-22",
+    "text": "11月24日 H.R.8957《American Reserve Modernization Act》经修订报告并列入众院 Union Calendar 第789号；GPO正式文本已核。拟将BTC储备制度法定化并长期持有，仍不是两院通过或已生效的法律，也不是政府已开始买币。 来源：https://www.govinfo.gov/content/pkg/BILLS-119hr8957rh/html/BILLS-119hr8957rh.htm",
+    "tldr": "BTC储备法案11月24日经修订报告并进入众院议程；属于程序推进，尚不能视为已立法或政府开始购币",
+    "_last_search_date": "2026-11-29",
     "_status": "fresh"
   },
   "verify_2_trump_clearance": {
-    "text": "参议员Blumenthal 11月5日官方函件要求World Liberty Financial等在2027年1月4日前配合提供调查资料；这属于调查程序。MARA 11月9日股东信确认季末后售出13,597 BTC，但不能归因于Trump家族。未取得Trump家族本人已大举卖出BTC的直接证据。来源：https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-sends-warning-to-targets-of-investigations-into-crypto-corruption-immigration-abuses-big-tech-and-more https://ir.mara.com/sec-filings/all-sec-filings/content/0001507605-26-000026/q326shareholderletter.htm",
-    "tldr": "World Liberty Financial仍面临国会调查要求；MARA确认季末后大额卖币，但尚无Trump家族本人已大举减持BTC的直接证据",
-    "_last_search_date": "2026-11-22",
+    "text": "本期未取得Trump家族本人已大举卖出BTC的直接证据。Trump Media此前10-Q披露债权人可于11月30日要求回购，仍是待观察的流动性风险；公司层面的债务安排不等同Trump家族本人已清仓。来源：https://www.sec.gov/Archives/edgar/data/1849635/000143774926035884/djt20260930_10q.htm",
+    "tldr": "未核到Trump家族本人已大举卖出BTC；Trump Media的11月30日债务回购节点仍待观察，其他企业卖币不等于Trump清仓",
+    "_last_search_date": "2026-11-29",
     "_status": "fresh"
   },
   "verify_3_institutional_entry": {
-    "text": "德意志银行11月官网确认取得BaFin批准并推出机构数字资产托管。Galaxy 11月19日研究显示13F申报者三季度净增49,229 BTC等值美国现货ETP，9月底持有356,491 BTC等值；属于三季度持仓变化，不能当成11月新增资金。来源：https://corporates.db.com/more/latest-news/deutsche-bank-launches-digital-asset-custody-solution-for-institutional-and-corporate-clients https://www.galaxy.com/insights/research/bitcoin-etp-13f-institutional-holdings-q3-2026-wealth-channel-wells-fargo",
-    "tldr": "德银推出机构托管；新披露的三季度持仓研究显示机构增持BTC等值ETP，不代表本月新增资金",
-    "_last_search_date": "2026-11-22",
+    "text": "本期未核到美国大型企业新增重大入场公告。作为全球机构渠道补充：11月27日BIT Asset Management官方公告称，其现货BTC基金ETF（BBIT）在瑞士SIX上市；11月德银机构数字资产托管已推出。两项均属欧洲市场的产品与托管渠道扩展，不等于已形成大规模新增净买入。来源：https://www.globenewswire.com/news-release/2026/11/27/3411152/0/en/bit-asset-management-introduces-switzerland-s-first-spot-bitcoin-etf-on-six-swiss-exchange.html https://corporates.db.com/more/latest-news/deutsche-bank-launches-digital-asset-custody-solution-for-institutional-and-corporate-clients",
+    "tldr": "BBIT现货BTC基金ETF在瑞士SIX上市；德银推出机构托管，渠道继续扩展，但不等同新增净资金流入",
+    "_last_search_date": "2026-11-29",
     "_status": "fresh"
   },
   "verify_4_clarity_passage_probability": {
-    "text": "前白宫顾问Witt在11月9日公开访谈节选中回顾，离任前团队认为本届国会余下会期通过市场结构法案的机会偏低。本期重新检索未核到新的正式表决；Congress.gov正文直读失败，暂不把历史程序票写作本次已确认的最新状态，也不编造量化通过概率。来源：https://spoken.md/episode/inside-the-white-houses-plan-to-buy-bitcoin-patrick-witt-1000800810994 https://www.congress.gov/bill/119th-congress/house-bill/3633/all-actions",
-    "tldr": "Clarity Act立法预期偏谨慎：Witt回顾团队评估称本届国会余下会期通过机会偏低；本期未核到新正式表决",
-    "_last_search_date": "2026-11-22",
+    "text": "本期按30日窗口重新检索，未核到Clarity Act新的正式通过或表决记录，沿用此前偏谨慎判断，不编造通过概率。Congress.gov直读仍受阻；本周BTC储备法案H.R.8957的进展与Clarity Act是两项不同法案，不能交叉替代。来源：https://www.congress.gov/bill/119th-congress/house-bill/3633/all-actions",
+    "tldr": "Clarity Act继续按偏谨慎预期跟踪，本期未核到新正式表决；BTC储备法案的程序推进不等于Clarity Act进展",
+    "_last_search_date": "2026-11-29",
     "_status": "fresh"
   },
   "factor_9_reserve": {
-    "text": "前白宫顾问 Witt 称政府直接买 BTC 的权限仍有疑问，本期未核到新授权或财政部购币公告",
-    "_last_search_date": "2026-11-22",
+    "text": "BTC储备法案11月24日经修订报告并进入众院议程；属于程序推进，尚不能视为已立法或政府开始购币",
+    "_last_search_date": "2026-11-29",
     "_status": "fresh"
   },
   "factor_10_institution": {
-    "text": "德银推出机构托管；新披露的三季度持仓研究显示机构增持BTC等值ETP，不代表本月新增资金",
-    "_last_search_date": "2026-11-22",
+    "text": "BBIT现货BTC基金ETF在瑞士SIX上市；德银推出机构托管，渠道继续扩展，但不等同新增净资金流入",
+    "_last_search_date": "2026-11-29",
     "_status": "fresh"
   },
   "factor_11_clarity": {
-    "text": "Clarity Act立法预期偏谨慎：Witt回顾团队评估称本届国会余下会期通过机会偏低；本期未核到新正式表决",
-    "_last_search_date": "2026-11-22",
+    "text": "Clarity Act继续按偏谨慎预期跟踪，本期未核到新正式表决；BTC储备法案的程序推进不等于Clarity Act进展",
+    "_last_search_date": "2026-11-29",
     "_status": "fresh"
   }
 }

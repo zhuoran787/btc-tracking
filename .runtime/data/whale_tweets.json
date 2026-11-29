@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-22T08:10:32.660776Z",
+  "fetched_at": "2026-11-29T08:41:29.361951+00:00",
   "total_handles": 27,
   "successful": 4,
   "failed": 23,
@@ -257,5 +257,6 @@
       "tweets": [],
       "error": "all sources failed (nitter mirrors down + no twitter token / exhausted)"
     }
-  ]
+  ],
+  "run_note": "Same fetch_nitter function, four independent handles in parallel; no Twitter token configured"
 }
