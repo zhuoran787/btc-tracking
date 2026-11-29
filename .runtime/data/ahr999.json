@@ -10377,7 +10377,7 @@
   "methodology_id": "ahr999_coinmetrics_priceusd_utc_midnight_v1",
   "validation_config_hash": "aed73ddbc1acbeee8c10fe42aa3863dd92d7d4552cdfbdd2424ed4d3f2439cb8",
   "price_history_start": "2016-11-29",
-  "fetched_at": "2026-11-29T03:49:19.384210+00:00",
+  "fetched_at": "2026-11-29T09:07:49.766638+00:00",
   "source_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD&frequency=1d&start_time=2016-11-28&page_size=10000",
   "raw_sha256": "214af8c3e59b2f72dc9a278d6ddd2478bd521065edb6de762e03efe9ed690bd9"
 }

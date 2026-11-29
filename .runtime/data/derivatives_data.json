@@ -1,113 +1,113 @@
 {
   "fetched_at": "2026-11-29",
   "coingecko_aggregate": {
-    "total_oi_usd": 35236041920.36,
-    "oi_weighted_funding_pct": 0.003578937763439624,
+    "total_oi_usd": 35689968093.48999,
+    "oi_weighted_funding_pct": 0.0016221014514075948,
     "num_exchanges": 36,
     "top_exchanges": [
       {
         "exchange": "Binance (Futures)",
         "symbol": "BTCUSDT",
-        "oi_usd": 5888062583.37,
-        "funding_rate_pct": 0.005386,
+        "oi_usd": 5882470700.68,
+        "funding_rate_pct": 0.002713,
         "volume_24h": null
       },
       {
         "exchange": "Bybit (Futures)",
         "symbol": "BTCUSDT",
-        "oi_usd": 2087115340.21,
-        "funding_rate_pct": -0.000845,
-        "volume_24h": null
-      },
-      {
-        "exchange": "MEXC (Futures)",
-        "symbol": "BTC_USDT",
-        "oi_usd": 1980671072.99,
-        "funding_rate_pct": 0.0056,
+        "oi_usd": 2084235119.2,
+        "funding_rate_pct": 0.0,
         "volume_24h": null
       },
       {
         "exchange": "OKX (Futures)",
         "symbol": "BTC-USDT-SWAP",
-        "oi_usd": 1942582717.99,
-        "funding_rate_pct": 0.0018881909056300001,
+        "oi_usd": 1927839005.23,
+        "funding_rate_pct": 0.00013935264063,
         "volume_24h": null
       },
       {
         "exchange": "Gate (Futures)",
         "symbol": "BTC_USDT",
-        "oi_usd": 1906388874.55,
-        "funding_rate_pct": 0.00298,
+        "oi_usd": 1867296732.39,
+        "funding_rate_pct": -0.0033599999999999997,
         "volume_24h": null
       },
       {
-        "exchange": "Binance (Futures)",
-        "symbol": "BTCUSDC",
-        "oi_usd": 1554256921.94,
-        "funding_rate_pct": -0.000156,
+        "exchange": "MEXC (Futures)",
+        "symbol": "BTC_USDT",
+        "oi_usd": 1866519564.73,
+        "funding_rate_pct": 0.0026999999999999997,
         "volume_24h": null
       },
       {
         "exchange": "CoinW (Futures)",
         "symbol": "BTC/USDT",
-        "oi_usd": 1475698751.24,
-        "funding_rate_pct": 0.005878,
+        "oi_usd": 1558414814.52,
+        "funding_rate_pct": 0.002724,
+        "volume_24h": null
+      },
+      {
+        "exchange": "Binance (Futures)",
+        "symbol": "BTCUSDC",
+        "oi_usd": 1543727250.43,
+        "funding_rate_pct": -0.000985,
         "volume_24h": null
       },
       {
         "exchange": "WEEX (Futures)",
         "symbol": "BTC-USDT",
-        "oi_usd": 1422351841.56,
-        "funding_rate_pct": 3.174e-05,
+        "oi_usd": 1419240852.1,
+        "funding_rate_pct": 6.092e-05,
+        "volume_24h": null
+      },
+      {
+        "exchange": "KCEX (Futures)",
+        "symbol": "BTC_USDT",
+        "oi_usd": 1339590282.75,
+        "funding_rate_pct": 0.0026999999999999997,
         "volume_24h": null
       },
       {
         "exchange": "Tapbit (Futures)",
         "symbol": "BTC-PERPUSDT",
-        "oi_usd": 1347797209.68,
-        "funding_rate_pct": 0.0057,
+        "oi_usd": 1326529394.35,
+        "funding_rate_pct": 0.0026999999999999997,
         "volume_24h": null
       },
       {
         "exchange": "Toobit Futures",
         "symbol": "BTC-SWAP-USDT",
-        "oi_usd": 1208808152.04,
-        "funding_rate_pct": 0.005386,
+        "oi_usd": 1303375723.3,
+        "funding_rate_pct": 0.002724,
         "volume_24h": null
       },
       {
         "exchange": "WhiteBIT Futures",
         "symbol": "BTC_PERP",
-        "oi_usd": 1178133936.08,
-        "funding_rate_pct": -0.0007700000000000001,
-        "volume_24h": null
-      },
-      {
-        "exchange": "Bitget Futures",
-        "symbol": "BTCUSDT_UMCBL",
-        "oi_usd": 1115169928.94,
-        "funding_rate_pct": 0.0031000000000000003,
-        "volume_24h": null
-      },
-      {
-        "exchange": "Hyperliquid (Futures)",
-        "symbol": "BTC-USD",
-        "oi_usd": 1080940126.22,
-        "funding_rate_pct": -0.00021167999999999998,
+        "oi_usd": 1178447310.33,
+        "funding_rate_pct": 0.006465,
         "volume_24h": null
       },
       {
         "exchange": "BYDFi (Futures)",
         "symbol": "BTC-PERPUSDT",
-        "oi_usd": 1055634679.91,
-        "funding_rate_pct": 0.005399999999999999,
+        "oi_usd": 1151514397.5,
+        "funding_rate_pct": 0.0026999999999999997,
         "volume_24h": null
       },
       {
-        "exchange": "Binance (Futures)",
-        "symbol": "BTCUSD_PERP",
-        "oi_usd": 952193500.0,
-        "funding_rate_pct": 0.004614999999999999,
+        "exchange": "Bitget Futures",
+        "symbol": "BTCUSDT_UMCBL",
+        "oi_usd": 1096324156.73,
+        "funding_rate_pct": 0.0017,
+        "volume_24h": null
+      },
+      {
+        "exchange": "Hyperliquid (Futures)",
+        "symbol": "BTC-USD",
+        "oi_usd": 1088091061.42,
+        "funding_rate_pct": -9.97e-05,
         "volume_24h": null
       }
     ]
@@ -1577,7 +1577,7 @@
       32017.614200000116,
       32099.49830000013,
       32269.642700000128,
-      32777.33930000015
+      32751.155800000135
     ],
     "oi_usd": [
       3451530519.044988,
@@ -2309,15 +2309,14 @@
       1940027288.4135072,
       1929176637.880178,
       1917797773.5180876,
-      1941536193.830139
+      1921663208.501528
     ],
-    "latest_oi_usd": 1941536193.830139
+    "latest_oi_usd": 1921663208.501528
   },
   "coinalyze_oi_agg": {
     "source": "coinalyze.net (top-6 exchanges, 9 BTC perp contracts)",
-    "days": 1503,
+    "days": 1502,
     "dates": [
-      "2022-10-19",
       "2022-10-20",
       "2022-10-21",
       "2022-10-22",
@@ -3822,7 +3821,6 @@
       "2026-11-29"
     ],
     "oi_usd": [
-      7055860038.0,
       7192221415.0,
       6962714883.0,
       6964253857.0,
@@ -5324,9 +5322,9 @@
       17710022195.0,
       17485385179.0,
       17647410384.0,
-      17696098342.0
+      17668658300.0
     ],
-    "latest_oi_usd": 17696098342.0,
+    "latest_oi_usd": 17668658300.0,
     "n_symbols": 9
   },
   "market_aggregate_history": [
@@ -6148,8 +6146,8 @@
     },
     {
       "date": "2026-11-29",
-      "total_oi_usd": 35236041920.36,
-      "funding_pct": 0.003578937763439624,
+      "total_oi_usd": 35689968093.48999,
+      "funding_pct": 0.0016221014514075948,
       "num_exchanges": 36
     }
   ],

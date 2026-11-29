@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T03:49:20.028146",
+  "fetched_at": "2026-11-29T09:07:50.524158",
   "source": "woocharts.com (CVDD, Willy Woo official) + BRK raw capitalizations / local MVRV Z calculation",
   "thresholds": {
     "cvdd_bottom_band": 1.03,
@@ -6269,7 +6269,8 @@
       "2026-11-23",
       "2026-11-24",
       "2026-11-25",
-      "2026-11-26"
+      "2026-11-26",
+      "2026-11-27"
     ],
     "values": [
       0.0,
@@ -12532,10 +12533,11 @@
       48930.4615,
       48949.0341,
       48966.7272,
-      48977.5354
+      48977.5354,
+      48996.0674
     ],
-    "current": 48977.5354,
-    "current_date": "2026-11-26",
+    "current": 48996.0674,
+    "current_date": "2026-11-27",
     "source_note": "woocharts.com chart.json (Willy Woo official, CVDD inventor)"
   },
   "mvrv_zscore": {
@@ -24462,11 +24464,11 @@
       "last_source_date": "2026-11-29",
       "end_index": 6542
     },
-    "raw_sha256": "089cd0b9679687b3a429a35fce9e951b2fb4abce099cf57fe7ebb70ffb47e2ca",
+    "raw_sha256": "0f4b2bb064d62dd3b561ec8030ab7b78aa462221ec2075093ac4f2cc7f73dbd1",
     "delayed": false
   },
   "summary": {
-    "cvdd_current": 48977.5354,
+    "cvdd_current": 48996.0674,
     "mvrv_z_current": 0.21447102
   },
   "signals": {
