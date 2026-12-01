@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30",
+  "fetched_at": "2026-12-01",
   "source": "https://bitcointreasuries.net/",
   "count": 12,
   "snapshot": [
@@ -8,8 +8,8 @@
       "name": "Strategy",
       "country": "ðºð¸",
       "ticker": "MSTR",
-      "btc_holdings": 851305.0,
-      "mnav": 0.96,
+      "btc_holdings": 852500.0,
+      "mnav": 0.99,
       "mnav_method": "enterprise_value"
     },
     {
@@ -18,7 +18,7 @@
       "country": "ð¯ðµ",
       "ticker": "MPJPY",
       "btc_holdings": 44000.0,
-      "mnav": 0.73,
+      "mnav": 0.7,
       "mnav_method": "enterprise_value"
     },
     {
@@ -35,8 +35,8 @@
       "name": "Strive",
       "country": "ðºð¸",
       "ticker": "ASST",
-      "btc_holdings": 43404.0,
-      "mnav": 0.92,
+      "btc_holdings": 43452.0,
+      "mnav": 0.93,
       "mnav_method": "enterprise_value"
     },
     {
@@ -45,7 +45,7 @@
       "country": "ðºð¸",
       "ticker": "NAKA",
       "btc_holdings": 4283.0,
-      "mnav": 0.92,
+      "mnav": 0.91,
       "mnav_method": "enterprise_value"
     },
     {
@@ -54,7 +54,7 @@
       "country": "ð§ð·",
       "ticker": "OBTC3.SA",
       "btc_holdings": 3950.0,
-      "mnav": 0.79,
+      "mnav": 0.74,
       "mnav_method": "enterprise_value"
     },
     {
@@ -62,8 +62,8 @@
       "name": "Capital B",
       "country": "ð«ð·",
       "ticker": "ALCPB.PA",
-      "btc_holdings": 3554.0,
-      "mnav": 1.41,
+      "btc_holdings": 3561.0,
+      "mnav": 1.38,
       "mnav_method": "enterprise_value"
     },
     {
@@ -72,7 +72,7 @@
       "country": "ð¸ðª",
       "ticker": "H100",
       "btc_holdings": 3477.0,
-      "mnav": 0.9,
+      "mnav": 0.86,
       "mnav_method": "enterprise_value"
     },
     {
@@ -81,7 +81,7 @@
       "country": "ð¬ð§",
       "ticker": "SWC.L",
       "btc_holdings": 2905.0,
-      "mnav": 1.01,
+      "mnav": 1.05,
       "mnav_method": "enterprise_value"
     },
     {
@@ -90,7 +90,7 @@
       "country": "ðºð¸",
       "ticker": "DDC",
       "btc_holdings": 2899.0,
-      "mnav": 0.41,
+      "mnav": 0.71,
       "mnav_method": "enterprise_value"
     },
     {
@@ -99,7 +99,7 @@
       "country": "ð®ð±",
       "ticker": "ZOOZ",
       "btc_holdings": 1046.0,
-      "mnav": 0.84,
+      "mnav": 0.94,
       "mnav_method": "enterprise_value"
     },
     {
