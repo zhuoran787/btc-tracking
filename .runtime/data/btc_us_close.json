@@ -2,7 +2,7 @@
   "config_hash": "bba5212d1965b94acf3a653312c473250482735f740fa7f9478415a1cc6f4aa0",
   "source": "Coinbase BTC-USD hourly candle close",
   "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles",
-  "as_of_date": "2026-11-30",
+  "as_of_date": "2026-12-01",
   "history": [
     {
       "date": "2025-12-01",
@@ -1750,16 +1750,23 @@
     {
       "date": "2026-11-27",
       "ts": 1795802400000,
-      "price": 59847.1,
+      "price": 59856.71,
       "candle_start_ts": 1795798800000,
       "closing_hour_volume": 896.42537169
     },
     {
       "date": "2026-11-30",
       "ts": 1796072400000,
-      "price": 58223.44,
+      "price": 58224.61,
       "candle_start_ts": 1796068800000,
       "closing_hour_volume": 1148.95911794
+    },
+    {
+      "date": "2026-12-01",
+      "ts": 1796158800000,
+      "price": 60419.92,
+      "candle_start_ts": 1796155200000,
+      "closing_hour_volume": 783.78186305
     }
   ]
 }
