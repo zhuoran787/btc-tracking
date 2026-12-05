@@ -1,7 +1,7 @@
 {
   "source": "farside",
   "url": "https://farside.co.uk/btc/",
-  "fetched_at": "2026-12-04T11:35:03.577900",
+  "fetched_at": "2026-12-05T04:29:27.503437",
   "daily_flows": [
     {
       "date": "2024-01-11",
@@ -12387,6 +12387,22 @@
         "GBTC": -59.4,
         "BTC": -11.1
       }
+    },
+    {
+      "date": "2026-12-04",
+      "total_flow_m": -7.3,
+      "etf_flows": {
+        "FBTC": 0.0,
+        "BITB": -10.5,
+        "ARKB": 6.7,
+        "BTCO": 0.0,
+        "EZBC": 0.0,
+        "HODL": 0.0,
+        "BTCW": 0.0,
+        "MSBT": 3.5,
+        "GBTC": -11.3,
+        "BTC": 4.3
+      }
     }
   ],
   "etf_names": [
@@ -12406,11 +12422,11 @@
     "Total"
   ],
   "summary": {
-    "total_days": 727,
-    "latest_date": "2026-12-03",
-    "latest_flow_m": -715.6,
-    "sum_7d_m": -2336.7,
-    "sum_30d_m": -8019.3,
+    "total_days": 728,
+    "latest_date": "2026-12-04",
+    "latest_flow_m": -7.3,
+    "sum_7d_m": -2112.6,
+    "sum_30d_m": -7391.0,
     "positive_days_30d": 7,
     "negative_days_30d": 23
   }

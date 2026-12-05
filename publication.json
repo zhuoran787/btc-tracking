@@ -1,6 +1,6 @@
 {
   "mode": "data_only",
-  "built_at": "2026-12-04T11:35:36+00:00",
+  "built_at": "2026-12-05T04:30:01+00:00",
   "bootstrap": false,
   "config_hash": "567df48a7feb95cfe29cfeaf6c2d80443285ed071f6e9c533d2d8de9a877342f",
   "editorial_as_of": "2026-11-29",
@@ -13,101 +13,101 @@
     {
       "source": "api_data.json",
       "status": "updated",
-      "source_date": "2026-12-04T11:33:00+00:00",
+      "source_date": "2026-12-05T04:28:00+00:00",
       "components": null,
-      "sha256": "c2ee9ce33bfbb427c1a8efb5af179392eb0be7c1f871320302cf904c06b7533b"
+      "sha256": "dc12641d04abf7286859cdcadf50a2c14621872e28b78702df6e26222e173ff7"
     },
     {
       "source": "etf_flows.json",
       "status": "updated",
-      "source_date": "2026-12-03",
+      "source_date": "2026-12-04",
       "components": null,
-      "sha256": "95928adf8aca9a97813667742a7d6de97790c75c331df41233dc98c07d156c03"
+      "sha256": "5eb66d274aaa134380ec7c24a3d41eb7257a12ca86950686993a6bbcbe767de6"
     },
     {
       "source": "treasuries.json",
       "status": "updated",
-      "source_date": "2026-12-04T11:35:03.619425",
+      "source_date": "2026-12-05T04:29:27.456348",
       "components": null,
-      "sha256": "e10c178ee70a04dbde710026c589738244320e0f247c028c61d9e576dbce4d55"
+      "sha256": "6da6f4193275deaa5c07440bf274bc3ffa03d57183d9fab927f19d850aba3627"
     },
     {
       "source": "brk_data.json",
       "status": "updated",
-      "source_date": "2026-12-03",
+      "source_date": "2026-12-04",
       "components": null,
-      "sha256": "57ff8394badc938d3524ec988e8237c2fd5f2b46ed2c09bc118ce4488e7e8ccc"
+      "sha256": "1cee53fb9f5892d68221679d826484d7e28b564ef9a29227c3a0e3c9ef743a0a"
     },
     {
       "source": "derivatives_data.json",
       "status": "updated",
-      "source_date": "2026-12-04",
+      "source_date": "2026-12-05",
       "components": null,
-      "sha256": "576763c08b281f183f0c7913a59292eaeb6cf0332fe1a2b4694431e2c205d0f2"
+      "sha256": "6f871ad0c42bde745b71a5f47b4ae6dfa309ff3e15cac777232c55934f388ea4"
     },
     {
       "source": "mnav_data.json",
       "status": "updated",
-      "source_date": "2026-12-04",
+      "source_date": "2026-12-05",
       "components": null,
-      "sha256": "b92b36b122ba783a1347dc1456005c2ff43462641912095b23aae24e504ed0e6"
+      "sha256": "d99030f673b2317e6e7bdc9c1e3d81a16110641aeaaf339004dc069c28591046"
     },
     {
       "source": "dat_data.json",
       "status": "updated",
-      "source_date": "2026-12-04",
+      "source_date": "2026-12-05",
       "components": null,
-      "sha256": "a96682146091846b8e518b9285224c6b8e8f85e54741ed2368120240ed7ee46e"
+      "sha256": "98d9cbeae836ef020a335ac3ccbe86597a3172e3f29da148ac199d090c9b6975"
     },
     {
       "source": "tether_data.json",
       "status": "updated",
       "source_date": "2026-09-30",
       "components": null,
-      "sha256": "9e15718989e3547b10091e0caac08fe0e6256d6246776902108c2c9a010f68ab"
+      "sha256": "9b7e26c427e457b4c7a2c4774a71a1eaed26b014b2301b5bde0fbcfc9ee74c94"
     },
     {
       "source": "fear_greed.json",
       "status": "updated",
-      "source_date": "2026-12-04",
+      "source_date": "2026-12-05",
       "components": null,
-      "sha256": "599e3fe0e75f62130ef77736cb3f3b8fb0800d0db0a92bd96e57aeb6ed9fc69a"
+      "sha256": "035078e0426dec897e4dbb69d4ca2d2702c3bc2f18ae4bf28fb540aae3a3296a"
     },
     {
       "source": "ahr999.json",
       "status": "updated",
-      "source_date": "2026-12-04",
+      "source_date": "2026-12-05",
       "components": null,
-      "sha256": "de552a9b1ad3929cbf1aa593a85d181e37f54b639d629283ac165f6f910c3b43"
+      "sha256": "fd7e2154aff2b7b16215f1bc2bb334f26ebda761f98ad4bfc37ba66c09d3b06a"
     },
     {
       "source": "coinmetrics_data.json",
       "status": "updated",
-      "source_date": "2026-12-03",
+      "source_date": "2026-12-04",
       "components": null,
-      "sha256": "7890763fb190610f57205e7568c22980c7c00e5eee5d7aeb65fcc2ee49efaf17"
+      "sha256": "163882a901c48f3492ce8c0bc818de0193ffcfe60438385df7a6af62445d68e7"
     },
     {
       "source": "bgeometrics_data.json",
       "status": "updated",
-      "source_date": "2026-12-04T11:35:15.807069",
+      "source_date": "2026-12-05T04:29:37.603465",
       "components": [
         {
           "label": "CVDD（Willy Woo 官方）",
           "status": "updated",
-          "source_date": "2026-12-02",
+          "source_date": "2026-12-03",
           "reason": "",
           "delay_days": null
         },
         {
           "label": "MVRV Z（BRK / Bitview 原始数据自算）",
           "status": "updated",
-          "source_date": "2026-12-03",
+          "source_date": "2026-12-04",
           "reason": "",
           "delay_days": null
         }
       ],
-      "sha256": "7b6ceab46102bd6f9c3c33bf352b017fb8a4806af880062131fef899b9563a0d"
+      "sha256": "5328f98f4343e3bd62e31f8bebe08d59725f5da56ee72ab2a110c5cf144c03a2"
     },
     {
       "source": "strategy_data.json",
