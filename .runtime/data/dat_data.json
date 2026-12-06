@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05",
+  "fetched_at": "2026-12-06",
   "aggregate_source": "https://api.coingecko.com/api/v3/companies/public_treasury/bitcoin",
   "featured_source": "https://bitcointreasuries.net/public-companies/",
   "featured_companies": [
@@ -10,7 +10,7 @@
     "Strive"
   ],
   "total_holdings": 1282958.2192943657,
-  "total_value_usd": 57368145255.266426,
+  "total_value_usd": 56663620365.47577,
   "market_cap_dominance_pct": 6.11,
   "company_count": 181,
   "cost_basis_summary": [
@@ -27,8 +27,8 @@
       "cost_currency": "USD",
       "avg_cost_basis_native": 75425.21994134897,
       "total_cost_basis_native": 64300000000.0,
-      "avg_current_price_usd": 44715.521045431415,
-      "pnl_pct": -40.715425052519
+      "avg_current_price_usd": 44166.380099767455,
+      "pnl_pct": -41.4434851709926
     },
     {
       "name": "Twenty One Capital",
@@ -43,7 +43,7 @@
       "cost_currency": "USD",
       "avg_cost_basis_native": null,
       "total_cost_basis_native": null,
-      "avg_current_price_usd": 44715.521045431415,
+      "avg_current_price_usd": 44166.380099767455,
       "pnl_pct": null
     },
     {
@@ -61,7 +61,7 @@
       "cost_currency": "JPY",
       "cost_as_of": "September 30, 2026",
       "disclosure_date": "2026-10-05",
-      "avg_current_price_usd": 44715.521045431415,
+      "avg_current_price_usd": 44166.380099767455,
       "pnl_pct": null
     },
     {
@@ -77,8 +77,8 @@
       "cost_currency": "USD",
       "avg_cost_basis_native": 132432.37815331863,
       "total_cost_basis_native": 2703607000.0,
-      "avg_current_price_usd": 44715.521045431415,
-      "pnl_pct": -66.23520496349941
+      "avg_current_price_usd": 44166.380099767455,
+      "pnl_pct": -66.64986258221876
     },
     {
       "name": "Strive",
@@ -93,7 +93,7 @@
       "cost_currency": "USD",
       "avg_cost_basis_native": null,
       "total_cost_basis_native": null,
-      "avg_current_price_usd": 44715.521045431415,
+      "avg_current_price_usd": 44166.380099767455,
       "pnl_pct": null
     }
   ],
@@ -105,5 +105,5 @@
     "coverage_pct": 86.9089269037696,
     "weighted_avg_cost_usd": 76758.45529060675
   },
-  "history_days_accumulated": 125
+  "history_days_accumulated": 126
 }
