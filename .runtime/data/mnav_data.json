@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07",
+  "fetched_at": "2026-12-08",
   "source": "https://bitcointreasuries.net/",
   "count": 12,
   "snapshot": [
@@ -8,12 +8,21 @@
       "name": "Strategy",
       "country": "ðºð¸",
       "ticker": "MSTR",
-      "btc_holdings": 852500.0,
-      "mnav": 1.01,
+      "btc_holdings": 853000.0,
+      "mnav": 1.03,
       "mnav_method": "enterprise_value"
     },
     {
       "rank": 2,
+      "name": "Strive",
+      "country": "ðºð¸",
+      "ticker": "ASST",
+      "btc_holdings": 44210.0,
+      "mnav": 0.9,
+      "mnav_method": "enterprise_value"
+    },
+    {
+      "rank": 3,
       "name": "Twenty One Capital",
       "country": "ðºð¸",
       "ticker": "XXI",
@@ -22,21 +31,12 @@
       "mnav_method": "enterprise_value"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "name": "Metaplanet Inc.",
       "country": "ð¯ðµ",
       "ticker": "MPJPY",
       "btc_holdings": 44000.0,
-      "mnav": 0.79,
-      "mnav_method": "enterprise_value"
-    },
-    {
-      "rank": 4,
-      "name": "Strive",
-      "country": "ðºð¸",
-      "ticker": "ASST",
-      "btc_holdings": 43452.0,
-      "mnav": 0.9,
+      "mnav": 0.76,
       "mnav_method": "enterprise_value"
     },
     {
@@ -45,7 +45,7 @@
       "country": "ðºð¸",
       "ticker": "NAKA",
       "btc_holdings": 4283.0,
-      "mnav": 1.09,
+      "mnav": 1.1,
       "mnav_method": "enterprise_value"
     },
     {
@@ -53,7 +53,7 @@
       "name": "OranjeBTC",
       "country": "ð§ð·",
       "ticker": "OBTC3.SA",
-      "btc_holdings": 3950.0,
+      "btc_holdings": 3952.0,
       "mnav": 0.84,
       "mnav_method": "enterprise_value"
     },
@@ -63,7 +63,7 @@
       "country": "ð«ð·",
       "ticker": "ALCPB.PA",
       "btc_holdings": 3561.0,
-      "mnav": 1.61,
+      "mnav": 1.57,
       "mnav_method": "enterprise_value"
     },
     {
@@ -71,39 +71,39 @@
       "name": "H100 Group",
       "country": "ð¸ðª",
       "ticker": "H100",
-      "btc_holdings": 3477.0,
-      "mnav": 1.03,
+      "btc_holdings": 3384.0,
+      "mnav": 0.98,
       "mnav_method": "enterprise_value"
     },
     {
       "rank": 27,
-      "name": "The Smarter Web Company PLC",
-      "country": "ð¬ð§",
-      "ticker": "SWC.L",
-      "btc_holdings": 2905.0,
-      "mnav": 1.18,
-      "mnav_method": "enterprise_value"
-    },
-    {
-      "rank": 28,
       "name": "DDC Enterprise Limited",
       "country": "ðºð¸",
       "ticker": "DDC",
       "btc_holdings": 2899.0,
-      "mnav": 0.85,
+      "mnav": 0.92,
       "mnav_method": "enterprise_value"
     },
     {
-      "rank": 42,
+      "rank": 34,
+      "name": "The Smarter Web Company PLC",
+      "country": "ð¬ð§",
+      "ticker": "SWC.L",
+      "btc_holdings": 2100.0,
+      "mnav": 1.34,
+      "mnav_method": "enterprise_value"
+    },
+    {
+      "rank": 41,
       "name": "ZOOZ Power",
       "country": "ð®ð±",
       "ticker": "ZOOZ",
       "btc_holdings": 1046.0,
-      "mnav": 1.08,
+      "mnav": 1.0,
       "mnav_method": "enterprise_value"
     },
     {
-      "rank": 45,
+      "rank": 43,
       "name": "USBC, Inc.",
       "country": "ðºð¸",
       "ticker": "USBC",
