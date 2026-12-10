@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09",
+  "fetched_at": "2026-12-10",
   "source": "https://bitcointreasuries.net/",
   "count": 12,
   "snapshot": [
@@ -9,7 +9,7 @@
       "country": "ðºð¸",
       "ticker": "MSTR",
       "btc_holdings": 853000.0,
-      "mnav": 1.01,
+      "mnav": 1.05,
       "mnav_method": "enterprise_value"
     },
     {
@@ -18,7 +18,7 @@
       "country": "ðºð¸",
       "ticker": "ASST",
       "btc_holdings": 44210.0,
-      "mnav": 0.86,
+      "mnav": 0.87,
       "mnav_method": "enterprise_value"
     },
     {
@@ -27,7 +27,7 @@
       "country": "ðºð¸",
       "ticker": "XXI",
       "btc_holdings": 44035.0,
-      "mnav": 0.73,
+      "mnav": 0.77,
       "mnav_method": "enterprise_value"
     },
     {
@@ -36,7 +36,7 @@
       "country": "ð¯ðµ",
       "ticker": "MPJPY",
       "btc_holdings": 44000.0,
-      "mnav": 0.77,
+      "mnav": 0.8,
       "mnav_method": "enterprise_value"
     },
     {
@@ -45,7 +45,7 @@
       "country": "ðºð¸",
       "ticker": "NAKA",
       "btc_holdings": 4283.0,
-      "mnav": 1.08,
+      "mnav": 1.12,
       "mnav_method": "enterprise_value"
     },
     {
@@ -54,7 +54,7 @@
       "country": "ð§ð·",
       "ticker": "OBTC3.SA",
       "btc_holdings": 3952.0,
-      "mnav": 0.82,
+      "mnav": 0.86,
       "mnav_method": "enterprise_value"
     },
     {
@@ -63,7 +63,7 @@
       "country": "ð«ð·",
       "ticker": "ALCPB.PA",
       "btc_holdings": 3561.0,
-      "mnav": 1.5,
+      "mnav": 1.44,
       "mnav_method": "enterprise_value"
     },
     {
@@ -72,7 +72,7 @@
       "country": "ð¸ðª",
       "ticker": "H100",
       "btc_holdings": 3384.0,
-      "mnav": 0.99,
+      "mnav": 0.98,
       "mnav_method": "enterprise_value"
     },
     {
@@ -81,7 +81,7 @@
       "country": "ðºð¸",
       "ticker": "DDC",
       "btc_holdings": 2899.0,
-      "mnav": 0.93,
+      "mnav": 0.15,
       "mnav_method": "enterprise_value"
     },
     {
@@ -89,8 +89,8 @@
       "name": "The Smarter Web Company PLC",
       "country": "ð¬ð§",
       "ticker": "SWC.L",
-      "btc_holdings": 2100.0,
-      "mnav": 1.23,
+      "btc_holdings": 2109.0,
+      "mnav": 1.17,
       "mnav_method": "enterprise_value"
     },
     {
@@ -99,7 +99,7 @@
       "country": "ð®ð±",
       "ticker": "ZOOZ",
       "btc_holdings": 1046.0,
-      "mnav": 1.0,
+      "mnav": 0.08,
       "mnav_method": "enterprise_value"
     },
     {
