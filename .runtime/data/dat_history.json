@@ -779,6 +779,12 @@
       "holdings": 853000.0,
       "entry_value_usd": null,
       "current_value_usd": 41084780219.34795
+    },
+    {
+      "date": "2026-12-11",
+      "holdings": 853000.0,
+      "entry_value_usd": null,
+      "current_value_usd": 39935977350.42642
     }
   ],
   "Twenty One Capital": [
@@ -1321,6 +1327,12 @@
       "holdings": 44035.0,
       "entry_value_usd": null,
       "current_value_usd": 2120947593.152388
+    },
+    {
+      "date": "2026-12-11",
+      "holdings": 44035.0,
+      "entry_value_usd": null,
+      "current_value_usd": 2061642160.171193
     }
   ],
   "Metaplanet": [
@@ -2103,6 +2115,12 @@
       "holdings": 44000.0,
       "entry_value_usd": null,
       "current_value_usd": 2119261816.70728
+    },
+    {
+      "date": "2026-12-11",
+      "holdings": 44000.0,
+      "entry_value_usd": null,
+      "current_value_usd": 2060003521.0067558
     }
   ],
   "MARA Holdings": [
@@ -2885,6 +2903,12 @@
       "holdings": 20415.0,
       "entry_value_usd": 2703607000.0,
       "current_value_usd": 983289317.9108891
+    },
+    {
+      "date": "2026-12-11",
+      "holdings": 20415.0,
+      "entry_value_usd": 2703607000.0,
+      "current_value_usd": 955794815.4852936
     }
   ],
   "Strive": [
@@ -3589,6 +3613,12 @@
       "holdings": 44210.0,
       "entry_value_usd": null,
       "current_value_usd": 2129376475.3779285
+    },
+    {
+      "date": "2026-12-11",
+      "holdings": 44210.0,
+      "entry_value_usd": null,
+      "current_value_usd": 2069835355.9933789
     }
   ],
   "__aggregate__": [
@@ -4370,6 +4400,12 @@
       "date": "2026-12-10",
       "total_holdings": 1281050.3592943659,
       "total_value_usd": 61701843448.44754,
+      "company_count": 181
+    },
+    {
+      "date": "2026-12-11",
+      "total_holdings": 1281050.3592943659,
+      "total_value_usd": 59976551153.030975,
       "company_count": 181
     }
   ]
