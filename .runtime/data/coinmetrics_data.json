@@ -1,10 +1,10 @@
 {
   "source": "community-api.coinmetrics.io/v4 (REST, free tier)",
   "field": "SplyExNtv",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "history_start": "2011-04-24",
-  "rows": 5710,
-  "fetched_at": "2026-12-11T12:08:51.189507",
+  "rows": 5711,
+  "fetched_at": "2026-12-12T12:22:03.237157",
   "series": {
     "exchange_reserve_btc": [
       {
@@ -22846,12 +22846,16 @@
       {
         "date": "2026-12-10",
         "value": 2565011.48024824
+      },
+      {
+        "date": "2026-12-11",
+        "value": 2388469.32901683
       }
     ]
   },
   "latest": {
-    "date": "2026-12-10",
-    "exchange_reserve_btc": 2565011.48024824,
-    "exchange_reserve_btc_30d_delta": -143322.9696
+    "date": "2026-12-11",
+    "exchange_reserve_btc": 2388469.32901683,
+    "exchange_reserve_btc_30d_delta": -331404.8847
   }
 }
