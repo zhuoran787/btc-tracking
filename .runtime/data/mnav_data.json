@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-13",
   "source": "https://bitcointreasuries.net/",
   "count": 12,
   "snapshot": [
@@ -9,7 +9,7 @@
       "country": "ðºð¸",
       "ticker": "MSTR",
       "btc_holdings": 853000.0,
-      "mnav": 1.0,
+      "mnav": 0.99,
       "mnav_method": "enterprise_value"
     },
     {
@@ -18,7 +18,7 @@
       "country": "ðºð¸",
       "ticker": "ASST",
       "btc_holdings": 44210.0,
-      "mnav": 0.83,
+      "mnav": 0.82,
       "mnav_method": "enterprise_value"
     },
     {
@@ -36,7 +36,7 @@
       "country": "ð¯ðµ",
       "ticker": "MPJPY",
       "btc_holdings": 44000.0,
-      "mnav": 0.76,
+      "mnav": 0.75,
       "mnav_method": "enterprise_value"
     },
     {
@@ -54,7 +54,7 @@
       "country": "ð§ð·",
       "ticker": "OBTC3.SA",
       "btc_holdings": 3952.0,
-      "mnav": 0.78,
+      "mnav": 0.77,
       "mnav_method": "enterprise_value"
     },
     {
@@ -63,7 +63,7 @@
       "country": "ð«ð·",
       "ticker": "ALCPB.PA",
       "btc_holdings": 3561.0,
-      "mnav": 1.41,
+      "mnav": 1.4,
       "mnav_method": "enterprise_value"
     },
     {
@@ -72,7 +72,7 @@
       "country": "ð¸ðª",
       "ticker": "H100",
       "btc_holdings": 3384.0,
-      "mnav": 0.96,
+      "mnav": 0.95,
       "mnav_method": "enterprise_value"
     },
     {
@@ -90,7 +90,7 @@
       "country": "ð¬ð§",
       "ticker": "SWC.L",
       "btc_holdings": 2109.0,
-      "mnav": 1.15,
+      "mnav": 1.14,
       "mnav_method": "enterprise_value"
     },
     {
