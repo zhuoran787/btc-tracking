@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T10:04:24.535101",
+  "fetched_at": "2026-12-14T10:51:04.526670",
   "source": "woocharts.com (CVDD, Willy Woo official) + BRK raw capitalizations / local MVRV Z calculation",
   "thresholds": {
     "cvdd_bottom_band": 1.03,
@@ -6284,7 +6284,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-12"
     ],
     "values": [
       0.0,
@@ -12562,10 +12563,11 @@
       50623.542,
       50666.447,
       50972.171,
-      51012.2837
+      51012.2837,
+      51148.7101
     ],
-    "current": 51012.2837,
-    "current_date": "2026-12-11",
+    "current": 51148.7101,
+    "current_date": "2026-12-12",
     "source_note": "woocharts.com chart.json (Willy Woo official, CVDD inventor)"
   },
   "mvrv_zscore": {
@@ -18532,7 +18534,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-12"
+      "2026-12-12",
+      "2026-12-13"
     ],
     "values": [
       24.02011161,
@@ -24497,17 +24500,18 @@
       -0.04069106,
       -0.14042176,
       -0.14385789,
-      -0.1158071
+      -0.1158071,
+      -0.10352587
     ],
-    "current": -0.1158071,
-    "current_date": "2026-12-12",
+    "current": -0.10352587,
+    "current_date": "2026-12-13",
     "chart_start": "2022-09-25",
     "source_url": "https://bitview.space/api/series/bulk?series=date,market_cap,realized_cap&index=day1&start=0",
     "source_label": "BRK / Bitview 原始数据自算",
     "methodology_id": "brk_expanding_population_v1",
     "methodology": "(market_cap - realized_cap) / expanding population std(market_cap), ddof=0; no future observations",
     "history_origin": "2009-01-01",
-    "denominator_observations": 6553,
+    "denominator_observations": 6554,
     "early_history": "skip null days; include non-null zero market caps",
     "day_policy": "completed UTC days only",
     "source_stamp": {
@@ -24517,15 +24521,15 @@
         3969813951,
         3348494249
       ],
-      "last_source_date": "2026-12-13",
-      "end_index": 6556
+      "last_source_date": "2026-12-14",
+      "end_index": 6557
     },
-    "raw_sha256": "6cafc7fff00664f18bfbbcff6a2bd5bf9f6aea58ff6409275c26bc77e50827e9",
+    "raw_sha256": "e3a336325158d478801f6e18b5d57b582a5b70d05786e810fea8c79406a56f78",
     "delayed": false
   },
   "summary": {
-    "cvdd_current": 51012.2837,
-    "mvrv_z_current": -0.1158071
+    "cvdd_current": 51148.7101,
+    "mvrv_z_current": -0.10352587
   },
   "signals": {
     "cvdd_signal": null,

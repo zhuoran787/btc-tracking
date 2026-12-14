@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13",
+  "fetched_at": "2026-12-14",
   "source": "https://bitcointreasuries.net/",
   "count": 12,
   "snapshot": [
@@ -9,7 +9,7 @@
       "country": "ðºð¸",
       "ticker": "MSTR",
       "btc_holdings": 853000.0,
-      "mnav": 0.99,
+      "mnav": 1.01,
       "mnav_method": "enterprise_value"
     },
     {
@@ -18,7 +18,7 @@
       "country": "ðºð¸",
       "ticker": "ASST",
       "btc_holdings": 44210.0,
-      "mnav": 0.82,
+      "mnav": 0.84,
       "mnav_method": "enterprise_value"
     },
     {
@@ -27,7 +27,7 @@
       "country": "ðºð¸",
       "ticker": "XXI",
       "btc_holdings": 44035.0,
-      "mnav": 0.79,
+      "mnav": 0.81,
       "mnav_method": "enterprise_value"
     },
     {
@@ -36,7 +36,7 @@
       "country": "ð¯ðµ",
       "ticker": "MPJPY",
       "btc_holdings": 44000.0,
-      "mnav": 0.75,
+      "mnav": 0.77,
       "mnav_method": "enterprise_value"
     },
     {
@@ -45,7 +45,7 @@
       "country": "ðºð¸",
       "ticker": "NAKA",
       "btc_holdings": 4283.0,
-      "mnav": 1.09,
+      "mnav": 1.11,
       "mnav_method": "enterprise_value"
     },
     {
@@ -54,7 +54,7 @@
       "country": "ð§ð·",
       "ticker": "OBTC3.SA",
       "btc_holdings": 3952.0,
-      "mnav": 0.77,
+      "mnav": 0.79,
       "mnav_method": "enterprise_value"
     },
     {
@@ -62,8 +62,8 @@
       "name": "Capital B",
       "country": "ð«ð·",
       "ticker": "ALCPB.PA",
-      "btc_holdings": 3561.0,
-      "mnav": 1.4,
+      "btc_holdings": 3567.0,
+      "mnav": 1.42,
       "mnav_method": "enterprise_value"
     },
     {
@@ -81,7 +81,7 @@
       "country": "ðºð¸",
       "ticker": "DDC",
       "btc_holdings": 2899.0,
-      "mnav": 0.14,
+      "mnav": 0.15,
       "mnav_method": "enterprise_value"
     },
     {
@@ -90,7 +90,7 @@
       "country": "ð¬ð§",
       "ticker": "SWC.L",
       "btc_holdings": 2109.0,
-      "mnav": 1.14,
+      "mnav": 1.16,
       "mnav_method": "enterprise_value"
     },
     {

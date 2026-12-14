@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T10:04:14.271382",
+  "fetched_at": "2026-12-14T10:50:55.647345",
   "public_companies": [
     {
       "raw": {
@@ -7,8 +7,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "StrategyMSTRBuy",
         "in usd": "\u00e2\u0082\u00bf853,000",
-        "market cap": "$40,994M",
-        "enterprise value": "$25,865M",
+        "market cap": "$40,006M",
+        "enterprise value": "$25,596M",
         "btc/share": "$**,***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -18,8 +18,8 @@
       },
       "name": "Strategy",
       "btc_holdings": 853000.0,
-      "market_cap_usd": 40994000000.0,
-      "enterprise_value_usd": 25865000000.0
+      "market_cap_usd": 40006000000.0,
+      "enterprise_value_usd": 25596000000.0
     },
     {
       "raw": {
@@ -27,8 +27,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "StriveASSTBuy",
         "in usd": "\u00e2\u0082\u00bf44,210",
-        "market cap": "$2,125M",
-        "enterprise value": "$855M",
+        "market cap": "$2,073M",
+        "enterprise value": "$844M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -38,8 +38,8 @@
       },
       "name": "Strive",
       "btc_holdings": 44210.0,
-      "market_cap_usd": 2125000000.0,
-      "enterprise_value_usd": 855000000.0
+      "market_cap_usd": 2073000000.0,
+      "enterprise_value_usd": 844000000.0
     },
     {
       "raw": {
@@ -47,8 +47,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Twenty One CapitalXXIBuy",
         "in usd": "\u00e2\u0082\u00bf44,035",
-        "market cap": "$2,116M",
-        "enterprise value": "$1,296M",
+        "market cap": "$2,065M",
+        "enterprise value": "$1,313M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -58,8 +58,8 @@
       },
       "name": "Twenty One Capital",
       "btc_holdings": 44035.0,
-      "market_cap_usd": 2116000000.0,
-      "enterprise_value_usd": 1296000000.0
+      "market_cap_usd": 2065000000.0,
+      "enterprise_value_usd": 1313000000.0
     },
     {
       "raw": {
@@ -67,7 +67,7 @@
         "name": "\u00f0\u009f\u0087\u00af\u00f0\u009f\u0087\u00b5",
         "bitcoin": "Metaplanet Inc.MPJPY",
         "in usd": "\u00e2\u0082\u00bf44,000",
-        "market cap": "$2,115M",
+        "market cap": "$2,064M",
         "enterprise value": "$848M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
@@ -78,7 +78,7 @@
       },
       "name": "Metaplanet Inc",
       "btc_holdings": 44000.0,
-      "market_cap_usd": 2115000000.0,
+      "market_cap_usd": 2064000000.0,
       "enterprise_value_usd": 848000000.0
     },
     {
@@ -87,7 +87,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "BullishBLSH",
         "in usd": "\u00e2\u0082\u00bf22,000",
-        "market cap": "$1,057M",
+        "market cap": "$1,032M",
         "enterprise value": "$2,394M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
@@ -98,7 +98,7 @@
       },
       "name": "Bullish",
       "btc_holdings": 22000.0,
-      "market_cap_usd": 1057000000.0,
+      "market_cap_usd": 1032000000.0,
       "enterprise_value_usd": 2394000000.0
     },
     {
@@ -107,8 +107,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "MARA Holdings, Inc.MARABuy",
         "in usd": "\u00e2\u0082\u00bf20,415",
-        "market cap": "$981M",
-        "enterprise value": "$1,779M",
+        "market cap": "$957M",
+        "enterprise value": "$1,753M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
         "ngu": "$*,***M",
@@ -118,8 +118,8 @@
       },
       "name": "MARA Holdings, Inc",
       "btc_holdings": 20415.0,
-      "market_cap_usd": 981000000.0,
-      "enterprise_value_usd": 1779000000.0
+      "market_cap_usd": 957000000.0,
+      "enterprise_value_usd": 1753000000.0
     },
     {
       "raw": {
@@ -127,7 +127,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "SpaceXSPCXBuy",
         "in usd": "\u00e2\u0082\u00bf18,712",
-        "market cap": "$899M",
+        "market cap": "$878M",
         "enterprise value": "\u00e2\u0080\u0094",
         "btc/share": "\u00e2\u0080\u0094",
         "cost basis": "\u00e2\u0080\u0094",
@@ -138,7 +138,7 @@
       },
       "name": "Space",
       "btc_holdings": 18712.0,
-      "market_cap_usd": 899000000.0
+      "market_cap_usd": 878000000.0
     },
     {
       "raw": {
@@ -146,8 +146,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Coinbase Global, Inc.COINBuy",
         "in usd": "\u00e2\u0082\u00bf18,000",
-        "market cap": "$865M",
-        "enterprise value": "$26,487M",
+        "market cap": "$844M",
+        "enterprise value": "$26,516M",
         "btc/share": "$**,***M",
         "cost basis": "*.********",
         "ngu": "$*,***M",
@@ -157,8 +157,8 @@
       },
       "name": "Coinbase Global, Inc",
       "btc_holdings": 18000.0,
-      "market_cap_usd": 865000000.0,
-      "enterprise_value_usd": 26487000000.0
+      "market_cap_usd": 844000000.0,
+      "enterprise_value_usd": 26516000000.0
     },
     {
       "raw": {
@@ -166,8 +166,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Trump Media & Technology Group Corp.DJTBuy",
         "in usd": "\u00e2\u0082\u00bf15,649",
-        "market cap": "$752M",
-        "enterprise value": "$901M",
+        "market cap": "$734M",
+        "enterprise value": "$896M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -177,8 +177,8 @@
       },
       "name": "Trump Media & Technology Group Corp",
       "btc_holdings": 15649.0,
-      "market_cap_usd": 752000000.0,
-      "enterprise_value_usd": 901000000.0
+      "market_cap_usd": 734000000.0,
+      "enterprise_value_usd": 896000000.0
     },
     {
       "raw": {
@@ -186,8 +186,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "CleanSpark, Inc.CLSK",
         "in usd": "\u00e2\u0082\u00bf13,530",
-        "market cap": "$650M",
-        "enterprise value": "$1,307M",
+        "market cap": "$635M",
+        "enterprise value": "$1,296M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -197,8 +197,8 @@
       },
       "name": "CleanSpark, Inc",
       "btc_holdings": 13530.0,
-      "market_cap_usd": 650000000.0,
-      "enterprise_value_usd": 1307000000.0
+      "market_cap_usd": 635000000.0,
+      "enterprise_value_usd": 1296000000.0
     },
     {
       "raw": {
@@ -206,8 +206,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Tesla, Inc.TSLABuy",
         "in usd": "\u00e2\u0082\u00bf11,509",
-        "market cap": "$553M",
-        "enterprise value": "$1,169,162M",
+        "market cap": "$540M",
+        "enterprise value": "$1,178,338M",
         "btc/share": "$*,***,***M",
         "cost basis": "*.********",
         "ngu": "$***M",
@@ -217,8 +217,8 @@
       },
       "name": "Tesla, Inc",
       "btc_holdings": 11509.0,
-      "market_cap_usd": 553000000.0,
-      "enterprise_value_usd": 1169162000000.0
+      "market_cap_usd": 540000000.0,
+      "enterprise_value_usd": 1178338000000.0
     },
     {
       "raw": {
@@ -226,7 +226,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Block, Inc.XYZBuy",
         "in usd": "\u00e2\u0082\u00bf9,237",
-        "market cap": "$444M",
+        "market cap": "$433M",
         "enterprise value": "$45,350M",
         "btc/share": "$**,***M",
         "cost basis": "*.********",
@@ -237,7 +237,7 @@
       },
       "name": "Block, Inc",
       "btc_holdings": 9237.0,
-      "market_cap_usd": 444000000.0,
+      "market_cap_usd": 433000000.0,
       "enterprise_value_usd": 45350000000.0
     },
     {
@@ -246,8 +246,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "American Bitcoin CorpABTCBuy",
         "in usd": "\u00e2\u0082\u00bf8,500",
-        "market cap": "$408M",
-        "enterprise value": "$269M",
+        "market cap": "$399M",
+        "enterprise value": "$266M",
         "btc/share": "$***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -257,8 +257,8 @@
       },
       "name": "American Bitcoin Corp",
       "btc_holdings": 8500.0,
-      "market_cap_usd": 408000000.0,
-      "enterprise_value_usd": 269000000.0
+      "market_cap_usd": 399000000.0,
+      "enterprise_value_usd": 266000000.0
     },
     {
       "raw": {
@@ -266,7 +266,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "GD Culture GroupGDC",
         "in usd": "\u00e2\u0082\u00bf7,500",
-        "market cap": "$360M",
+        "market cap": "$352M",
         "enterprise value": "$0M",
         "btc/share": "$*M",
         "cost basis": "*.********",
@@ -277,7 +277,7 @@
       },
       "name": "GD Culture Group",
       "btc_holdings": 7500.0,
-      "market_cap_usd": 360000000.0,
+      "market_cap_usd": 352000000.0,
       "enterprise_value_usd": 0.0
     },
     {
@@ -286,8 +286,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Galaxy Digital Holdings LtdGLXYBuy",
         "in usd": "\u00e2\u0082\u00bf6,894",
-        "market cap": "$331M",
-        "enterprise value": "$3,633M",
+        "market cap": "$323M",
+        "enterprise value": "$3,594M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -297,8 +297,8 @@
       },
       "name": "Galaxy Digital Holdings Ltd",
       "btc_holdings": 6894.0,
-      "market_cap_usd": 331000000.0,
-      "enterprise_value_usd": 3633000000.0
+      "market_cap_usd": 323000000.0,
+      "enterprise_value_usd": 3594000000.0
     },
     {
       "raw": {
@@ -306,8 +306,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Hut 8 Mining CorpHUT",
         "in usd": "\u00e2\u0082\u00bf6,212",
-        "market cap": "$299M",
-        "enterprise value": "$6,097M",
+        "market cap": "$291M",
+        "enterprise value": "$6,198M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -317,8 +317,8 @@
       },
       "name": "Hut 8 Mining Corp",
       "btc_holdings": 6212.0,
-      "market_cap_usd": 299000000.0,
-      "enterprise_value_usd": 6097000000.0
+      "market_cap_usd": 291000000.0,
+      "enterprise_value_usd": 6198000000.0
     },
     {
       "raw": {
@@ -326,7 +326,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Gemini Space Station IncGEMIBuy",
         "in usd": "\u00e2\u0082\u00bf5,528",
-        "market cap": "$266M",
+        "market cap": "$259M",
         "enterprise value": "\u00e2\u0080\u0094",
         "btc/share": "\u00e2\u0080\u0094",
         "cost basis": "\u00e2\u0080\u0094",
@@ -337,7 +337,7 @@
       },
       "name": "Gemini Space Station Inc",
       "btc_holdings": 5528.0,
-      "market_cap_usd": 266000000.0
+      "market_cap_usd": 259000000.0
     },
     {
       "raw": {
@@ -345,8 +345,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Silvia, Inc.SVIA",
         "in usd": "\u00e2\u0082\u00bf4,590",
-        "market cap": "$221M",
-        "enterprise value": "$56M",
+        "market cap": "$215M",
+        "enterprise value": "$55M",
         "btc/share": "\u00e2\u0080\u0094",
         "cost basis": "\u00e2\u0080\u0094",
         "ngu": "\u00e2\u0080\u0094",
@@ -356,8 +356,8 @@
       },
       "name": "Silvia, Inc",
       "btc_holdings": 4590.0,
-      "market_cap_usd": 221000000.0,
-      "enterprise_value_usd": 56000000.0
+      "market_cap_usd": 215000000.0,
+      "enterprise_value_usd": 55000000.0
     },
     {
       "raw": {
@@ -365,7 +365,7 @@
         "name": "\u00f0\u009f\u0087\u00af\u00f0\u009f\u0087\u00b5",
         "bitcoin": "Next Technology Holding Inc.NXTT",
         "in usd": "\u00e2\u0082\u00bf4,534",
-        "market cap": "$218M",
+        "market cap": "$213M",
         "enterprise value": "$0M",
         "btc/share": "$-**M",
         "cost basis": "*.********",
@@ -376,7 +376,7 @@
       },
       "name": "Next Technology Holding Inc",
       "btc_holdings": 4534.0,
-      "market_cap_usd": 218000000.0,
+      "market_cap_usd": 213000000.0,
       "enterprise_value_usd": 0.0
     },
     {
@@ -385,8 +385,8 @@
         "name": "\u00f0\u009f\u0087\u00ad\u00f0\u009f\u0087\u00b0",
         "bitcoin": "Boyaa Interactive International Limited0434.HK",
         "in usd": "\u00e2\u0082\u00bf4,468",
-        "market cap": "$215M",
-        "enterprise value": "$188M",
+        "market cap": "$210M",
+        "enterprise value": "$178M",
         "btc/share": "$***M",
         "cost basis": "*.********",
         "ngu": "$***M",
@@ -396,8 +396,8 @@
       },
       "name": "Boyaa Interactive International Limited0434",
       "btc_holdings": 4468.0,
-      "market_cap_usd": 215000000.0,
-      "enterprise_value_usd": 188000000.0
+      "market_cap_usd": 210000000.0,
+      "enterprise_value_usd": 178000000.0
     },
     {
       "raw": {
@@ -405,8 +405,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Nakamoto IncNAKA",
         "in usd": "\u00e2\u0082\u00bf4,283",
-        "market cap": "$206M",
-        "enterprise value": "$49M",
+        "market cap": "$201M",
+        "enterprise value": "$48M",
         "btc/share": "$***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -416,8 +416,8 @@
       },
       "name": "Nakamoto Inc",
       "btc_holdings": 4283.0,
-      "market_cap_usd": 206000000.0,
-      "enterprise_value_usd": 49000000.0
+      "market_cap_usd": 201000000.0,
+      "enterprise_value_usd": 48000000.0
     },
     {
       "raw": {
@@ -425,7 +425,7 @@
         "name": "\u00f0\u009f\u0087\u00a7\u00f0\u009f\u0087\u00b7",
         "bitcoin": "OranjeBTCOBTC3.SA",
         "in usd": "\u00e2\u0082\u00bf3,952",
-        "market cap": "$190M",
+        "market cap": "$185M",
         "enterprise value": "$106M",
         "btc/share": "$***M",
         "cost basis": "*.********",
@@ -436,7 +436,7 @@
       },
       "name": "OranjeBTCOBTC3",
       "btc_holdings": 3952.0,
-      "market_cap_usd": 190000000.0,
+      "market_cap_usd": 185000000.0,
       "enterprise_value_usd": 106000000.0
     },
     {
@@ -445,8 +445,8 @@
         "name": "\u00f0\u009f\u0087\u00a9\u00f0\u009f\u0087\u00aa",
         "bitcoin": "Bitcoin Group SEADE.DE",
         "in usd": "\u00e2\u0082\u00bf3,605",
-        "market cap": "$173M",
-        "enterprise value": "$101M",
+        "market cap": "$169M",
+        "enterprise value": "$102M",
         "btc/share": "$**M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -456,28 +456,28 @@
       },
       "name": "Bitcoin Group SEADE",
       "btc_holdings": 3605.0,
-      "market_cap_usd": 173000000.0,
-      "enterprise_value_usd": 101000000.0
+      "market_cap_usd": 169000000.0,
+      "enterprise_value_usd": 102000000.0
     },
     {
       "raw": {
         "#": "24",
         "name": "\u00f0\u009f\u0087\u00ab\u00f0\u009f\u0087\u00b7",
         "bitcoin": "Capital BALCPB.PA",
-        "in usd": "\u00e2\u0082\u00bf3,561",
-        "market cap": "$171M",
-        "enterprise value": "$136M",
+        "in usd": "\u00e2\u0082\u00bf3,567",
+        "market cap": "$167M",
+        "enterprise value": "$133M",
         "btc/share": "$***M",
         "cost basis": "*.********",
-        "ngu": "$*M",
-        "mnav": "***.**x",
+        "ngu": "\u00e2\u0080\u0094",
+        "mnav": "\u00e2\u0080\u0094",
         "/m.cap": "*.***",
         "/21m": "***.*%"
       },
       "name": "Capital BALCPB",
-      "btc_holdings": 3561.0,
-      "market_cap_usd": 171000000.0,
-      "enterprise_value_usd": 136000000.0
+      "btc_holdings": 3567.0,
+      "market_cap_usd": 167000000.0,
+      "enterprise_value_usd": 133000000.0
     },
     {
       "raw": {
@@ -485,8 +485,8 @@
         "name": "\u00f0\u009f\u0087\u00b8\u00f0\u009f\u0087\u00aa",
         "bitcoin": "H100 GroupH100",
         "in usd": "\u00e2\u0082\u00bf3,384",
-        "market cap": "$163M",
-        "enterprise value": "$135M",
+        "market cap": "$159M",
+        "enterprise value": "$131M",
         "btc/share": "$***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -496,8 +496,8 @@
       },
       "name": "H100 GroupH100",
       "btc_holdings": 3384.0,
-      "market_cap_usd": 163000000.0,
-      "enterprise_value_usd": 135000000.0
+      "market_cap_usd": 159000000.0,
+      "enterprise_value_usd": 131000000.0
     },
     {
       "raw": {
@@ -505,7 +505,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Alpha Modus HoldingsAMOD",
         "in usd": "\u00e2\u0082\u00bf3,170",
-        "market cap": "$152M",
+        "market cap": "$149M",
         "enterprise value": "\u00e2\u0080\u0094",
         "btc/share": "\u00e2\u0080\u0094",
         "cost basis": "\u00e2\u0080\u0094",
@@ -516,7 +516,7 @@
       },
       "name": "Alpha Modus Holdings",
       "btc_holdings": 3170.0,
-      "market_cap_usd": 152000000.0
+      "market_cap_usd": 149000000.0
     },
     {
       "raw": {
@@ -524,8 +524,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "DDC Enterprise LimitedDDC",
         "in usd": "\u00e2\u0082\u00bf2,899",
-        "market cap": "$139M",
-        "enterprise value": "$10M",
+        "market cap": "$136M",
+        "enterprise value": "$11M",
         "btc/share": "$**M",
         "cost basis": "*.********",
         "ngu": "$***M",
@@ -535,8 +535,8 @@
       },
       "name": "DDC Enterprise Limited",
       "btc_holdings": 2899.0,
-      "market_cap_usd": 139000000.0,
-      "enterprise_value_usd": 10000000.0
+      "market_cap_usd": 136000000.0,
+      "enterprise_value_usd": 11000000.0
     },
     {
       "raw": {
@@ -544,7 +544,7 @@
         "name": "\u00f0\u009f\u0087\u00a8\u00f0\u009f\u0087\u00a6",
         "bitcoin": "DeFi TechnologiesDEFI.NE",
         "in usd": "\u00e2\u0082\u00bf2,597",
-        "market cap": "$125M",
+        "market cap": "$122M",
         "enterprise value": "$94M",
         "btc/share": "$**M",
         "cost basis": "*.********",
@@ -555,7 +555,7 @@
       },
       "name": "DeFi TechnologiesDEFI",
       "btc_holdings": 2597.0,
-      "market_cap_usd": 125000000.0,
+      "market_cap_usd": 122000000.0,
       "enterprise_value_usd": 94000000.0
     },
     {
@@ -564,8 +564,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Riot Platforms, Inc.RIOTBuy",
         "in usd": "\u00e2\u0082\u00bf2,418",
-        "market cap": "$116M",
-        "enterprise value": "$6,190M",
+        "market cap": "$113M",
+        "enterprise value": "$6,127M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -575,8 +575,8 @@
       },
       "name": "Riot Platforms, Inc",
       "btc_holdings": 2418.0,
-      "market_cap_usd": 116000000.0,
-      "enterprise_value_usd": 6190000000.0
+      "market_cap_usd": 113000000.0,
+      "enterprise_value_usd": 6127000000.0
     },
     {
       "raw": {
@@ -584,7 +584,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "BitGo Holdings, Inc.BTGO",
         "in usd": "\u00e2\u0082\u00bf2,399",
-        "market cap": "$115M",
+        "market cap": "$113M",
         "enterprise value": "\u00e2\u0080\u0094",
         "btc/share": "\u00e2\u0080\u0094",
         "cost basis": "\u00e2\u0080\u0094",
@@ -595,7 +595,7 @@
       },
       "name": "BitGo Holdings, Inc",
       "btc_holdings": 2399.0,
-      "market_cap_usd": 115000000.0
+      "market_cap_usd": 113000000.0
     },
     {
       "raw": {
@@ -603,7 +603,7 @@
         "name": "\u00f0\u009f\u0087\u00a8\u00f0\u009f\u0087\u00b3",
         "bitcoin": "Zhibao Technology IncZBAO",
         "in usd": "\u00e2\u0082\u00bf2,380",
-        "market cap": "$114M",
+        "market cap": "$112M",
         "enterprise value": "\u00e2\u0080\u0094",
         "btc/share": "\u00e2\u0080\u0094",
         "cost basis": "\u00e2\u0080\u0094",
@@ -614,7 +614,7 @@
       },
       "name": "Zhibao Technology Inc",
       "btc_holdings": 2380.0,
-      "market_cap_usd": 114000000.0
+      "market_cap_usd": 112000000.0
     },
     {
       "raw": {
@@ -622,7 +622,7 @@
         "name": "\u00f0\u009f\u0087\u00b0\u00f0\u009f\u0087\u00be",
         "bitcoin": "Microcloud HologramHOLO",
         "in usd": "\u00e2\u0082\u00bf2,353",
-        "market cap": "$113M",
+        "market cap": "$110M",
         "enterprise value": "$12M",
         "btc/share": "$-*,***M",
         "cost basis": "*.********",
@@ -633,7 +633,7 @@
       },
       "name": "Microcloud Hologram",
       "btc_holdings": 2353.0,
-      "market_cap_usd": 113000000.0,
+      "market_cap_usd": 110000000.0,
       "enterprise_value_usd": 12000000.0
     },
     {
@@ -642,7 +642,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "SuperplanetSUPA",
         "in usd": "\u00e2\u0082\u00bf2,160",
-        "market cap": "$104M",
+        "market cap": "$101M",
         "enterprise value": "\u00e2\u0080\u0094",
         "btc/share": "\u00e2\u0080\u0094",
         "cost basis": "\u00e2\u0080\u0094",
@@ -653,7 +653,7 @@
       },
       "name": "Superplanet",
       "btc_holdings": 2160.0,
-      "market_cap_usd": 104000000.0
+      "market_cap_usd": 101000000.0
     },
     {
       "raw": {
@@ -661,8 +661,8 @@
         "name": "\u00f0\u009f\u0087\u00ac\u00f0\u009f\u0087\u00a7",
         "bitcoin": "The Smarter Web Company PLCSWC.L",
         "in usd": "\u00e2\u0082\u00bf2,109",
-        "market cap": "$101M",
-        "enterprise value": "$82M",
+        "market cap": "$99M",
+        "enterprise value": "$80M",
         "btc/share": "$***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -672,8 +672,8 @@
       },
       "name": "The Smarter Web Company PLCSWC.L",
       "btc_holdings": 2109.0,
-      "market_cap_usd": 101000000.0,
-      "enterprise_value_usd": 82000000.0
+      "market_cap_usd": 99000000.0,
+      "enterprise_value_usd": 80000000.0
     },
     {
       "raw": {
@@ -681,8 +681,8 @@
         "name": "\u00f0\u009f\u0087\u00b8\u00f0\u009f\u0087\u00ac",
         "bitcoin": "Canaan Inc.CAN",
         "in usd": "\u00e2\u0082\u00bf1,875",
-        "market cap": "$90M",
-        "enterprise value": "$6,298M",
+        "market cap": "$88M",
+        "enterprise value": "$6,463M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -692,8 +692,8 @@
       },
       "name": "Canaan Inc",
       "btc_holdings": 1875.0,
-      "market_cap_usd": 90000000.0,
-      "enterprise_value_usd": 6298000000.0
+      "market_cap_usd": 88000000.0,
+      "enterprise_value_usd": 6463000000.0
     },
     {
       "raw": {
@@ -701,8 +701,8 @@
         "name": "\u00f0\u009f\u0087\u00b8\u00f0\u009f\u0087\u00ac",
         "bitcoin": "BitFuFu Inc.FUFU",
         "in usd": "\u00e2\u0082\u00bf1,801",
-        "market cap": "$87M",
-        "enterprise value": "$127M",
+        "market cap": "$84M",
+        "enterprise value": "$114M",
         "btc/share": "$***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -712,8 +712,8 @@
       },
       "name": "BitFuFu Inc",
       "btc_holdings": 1801.0,
-      "market_cap_usd": 87000000.0,
-      "enterprise_value_usd": 127000000.0
+      "market_cap_usd": 84000000.0,
+      "enterprise_value_usd": 114000000.0
     },
     {
       "raw": {
@@ -721,8 +721,8 @@
         "name": "\u00f0\u009f\u0087\u00af\u00f0\u009f\u0087\u00b5",
         "bitcoin": "NEXON Co., Ltd.3659.T",
         "in usd": "\u00e2\u0082\u00bf1,717",
-        "market cap": "$83M",
-        "enterprise value": "$16,598M",
+        "market cap": "$81M",
+        "enterprise value": "$16,830M",
         "btc/share": "$**,***M",
         "cost basis": "*.********",
         "ngu": "$***M",
@@ -732,17 +732,17 @@
       },
       "name": "NEXON Co., Ltd.3659.T",
       "btc_holdings": 1717.0,
-      "market_cap_usd": 83000000.0,
-      "enterprise_value_usd": 16598000000.0
+      "market_cap_usd": 81000000.0,
+      "enterprise_value_usd": 16830000000.0
     },
     {
       "raw": {
         "#": "38",
         "name": "\u00f0\u009f\u0087\u00af\u00f0\u009f\u0087\u00b5",
         "bitcoin": "Remixpoint3825.T",
-        "in usd": "\u00e2\u0082\u00bf1,641",
-        "market cap": "$79M",
-        "enterprise value": "$140M",
+        "in usd": "\u00e2\u0082\u00bf1,645",
+        "market cap": "$77M",
+        "enterprise value": "$143M",
         "btc/share": "$***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -751,9 +751,9 @@
         "/21m": "**.*%"
       },
       "name": "Remixpoint3825.T",
-      "btc_holdings": 1641.0,
-      "market_cap_usd": 79000000.0,
-      "enterprise_value_usd": 140000000.0
+      "btc_holdings": 1645.0,
+      "market_cap_usd": 77000000.0,
+      "enterprise_value_usd": 143000000.0
     },
     {
       "raw": {
@@ -761,7 +761,7 @@
         "name": "\u00f0\u009f\u0087\u00af\u00f0\u009f\u0087\u00b5",
         "bitcoin": "Anap Holdings Inc.3189.T",
         "in usd": "\u00e2\u0082\u00bf1,423",
-        "market cap": "$68M",
+        "market cap": "$67M",
         "enterprise value": "$11M",
         "btc/share": "$**M",
         "cost basis": "*.********",
@@ -772,7 +772,7 @@
       },
       "name": "Anap Holdings Inc.3189.T",
       "btc_holdings": 1423.0,
-      "market_cap_usd": 68000000.0,
+      "market_cap_usd": 67000000.0,
       "enterprise_value_usd": 11000000.0
     },
     {
@@ -781,8 +781,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Cango IncCANG",
         "in usd": "\u00e2\u0082\u00bf1,065",
-        "market cap": "$51M",
-        "enterprise value": "$189M",
+        "market cap": "$50M",
+        "enterprise value": "$190M",
         "btc/share": "$***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -792,8 +792,8 @@
       },
       "name": "Cango Inc",
       "btc_holdings": 1065.0,
-      "market_cap_usd": 51000000.0,
-      "enterprise_value_usd": 189000000.0
+      "market_cap_usd": 50000000.0,
+      "enterprise_value_usd": 190000000.0
     },
     {
       "raw": {
@@ -801,7 +801,7 @@
         "name": "\u00f0\u009f\u0087\u00ae\u00f0\u009f\u0087\u00b1",
         "bitcoin": "ZOOZ PowerZOOZ",
         "in usd": "\u00e2\u0082\u00bf1,046",
-        "market cap": "$50M",
+        "market cap": "$49M",
         "enterprise value": "$2M",
         "btc/share": "$*M",
         "cost basis": "*.********",
@@ -812,7 +812,7 @@
       },
       "name": "ZOOZ Power",
       "btc_holdings": 1046.0,
-      "market_cap_usd": 50000000.0,
+      "market_cap_usd": 49000000.0,
       "enterprise_value_usd": 2000000.0
     },
     {
@@ -821,7 +821,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Figma IncFIGBuy",
         "in usd": "\u00e2\u0082\u00bf1,016",
-        "market cap": "$49M",
+        "market cap": "$48M",
         "enterprise value": "\u00e2\u0080\u0094",
         "btc/share": "\u00e2\u0080\u0094",
         "cost basis": "\u00e2\u0080\u0094",
@@ -832,7 +832,7 @@
       },
       "name": "Figma Inc",
       "btc_holdings": 1016.0,
-      "market_cap_usd": 49000000.0
+      "market_cap_usd": 48000000.0
     },
     {
       "raw": {
@@ -840,7 +840,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "USBC, Inc.USBC",
         "in usd": "\u00e2\u0082\u00bf1,000",
-        "market cap": "$48M",
+        "market cap": "$47M",
         "enterprise value": "$2M",
         "btc/share": "$*M",
         "cost basis": "*.********",
@@ -851,7 +851,7 @@
       },
       "name": "USBC, Inc",
       "btc_holdings": 1000.0,
-      "market_cap_usd": 48000000.0,
+      "market_cap_usd": 47000000.0,
       "enterprise_value_usd": 2000000.0
     },
     {
@@ -860,7 +860,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Apimeds Pharmaceuticals US, Inc.APUS",
         "in usd": "\u00e2\u0082\u00bf1,000",
-        "market cap": "$48M",
+        "market cap": "$47M",
         "enterprise value": "\u00e2\u0080\u0094",
         "btc/share": "\u00e2\u0080\u0094",
         "cost basis": "\u00e2\u0080\u0094",
@@ -871,7 +871,7 @@
       },
       "name": "Apimeds Pharmaceuticals US, Inc",
       "btc_holdings": 1000.0,
-      "market_cap_usd": 48000000.0
+      "market_cap_usd": 47000000.0
     },
     {
       "raw": {
@@ -879,7 +879,7 @@
         "name": "\u00f0\u009f\u0087\u00ad\u00f0\u009f\u0087\u00b0",
         "bitcoin": "CIMG IncCIMG",
         "in usd": "\u00e2\u0082\u00bf938",
-        "market cap": "$45M",
+        "market cap": "$44M",
         "enterprise value": "\u00e2\u0080\u0094",
         "btc/share": "\u00e2\u0080\u0094",
         "cost basis": "\u00e2\u0080\u0094",
@@ -890,7 +890,7 @@
       },
       "name": "CIMG Inc",
       "btc_holdings": 938.0,
-      "market_cap_usd": 45000000.0
+      "market_cap_usd": 44000000.0
     },
     {
       "raw": {
@@ -898,7 +898,7 @@
         "name": "\u00f0\u009f\u0087\u00ad\u00f0\u009f\u0087\u00b0",
         "bitcoin": "Ming Shing GroupPMA",
         "in usd": "\u00e2\u0082\u00bf833",
-        "market cap": "$40M",
+        "market cap": "$39M",
         "enterprise value": "$17M",
         "btc/share": "$**M",
         "cost basis": "*.********",
@@ -909,7 +909,7 @@
       },
       "name": "Ming Shing Group",
       "btc_holdings": 833.0,
-      "market_cap_usd": 40000000.0,
+      "market_cap_usd": 39000000.0,
       "enterprise_value_usd": 17000000.0
     },
     {
@@ -918,7 +918,7 @@
         "name": "\u00f0\u009f\u0087\u00a8\u00f0\u009f\u0087\u00b3",
         "bitcoin": "Yueda Digital HoldingsYDKG",
         "in usd": "\u00e2\u0082\u00bf819",
-        "market cap": "$39M",
+        "market cap": "$38M",
         "enterprise value": "$0M",
         "btc/share": "$*M",
         "cost basis": "*.********",
@@ -929,7 +929,7 @@
       },
       "name": "Yueda Digital Holdings",
       "btc_holdings": 819.0,
-      "market_cap_usd": 39000000.0,
+      "market_cap_usd": 38000000.0,
       "enterprise_value_usd": 0.0
     },
     {
@@ -938,7 +938,7 @@
         "name": "\u00f0\u009f\u0087\u00a8\u00f0\u009f\u0087\u00b3",
         "bitcoin": "SOS LimitedSOS",
         "in usd": "\u00e2\u0082\u00bf803",
-        "market cap": "$39M",
+        "market cap": "$38M",
         "enterprise value": "$2,901M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
@@ -949,7 +949,7 @@
       },
       "name": "SOS Limited",
       "btc_holdings": 803.0,
-      "market_cap_usd": 39000000.0,
+      "market_cap_usd": 38000000.0,
       "enterprise_value_usd": 2901000000.0
     },
     {
@@ -958,8 +958,8 @@
         "name": "\u00f0\u009f\u0087\u00af\u00f0\u009f\u0087\u00b5",
         "bitcoin": "Convano Inc6574.T",
         "in usd": "\u00e2\u0082\u00bf763",
-        "market cap": "$37M",
-        "enterprise value": "$218M",
+        "market cap": "$36M",
+        "enterprise value": "$223M",
         "btc/share": "$***M",
         "cost basis": "\u00e2\u0080\u0094",
         "ngu": "$**M",
@@ -969,8 +969,8 @@
       },
       "name": "Convano Inc6574.T",
       "btc_holdings": 763.0,
-      "market_cap_usd": 37000000.0,
-      "enterprise_value_usd": 218000000.0
+      "market_cap_usd": 36000000.0,
+      "enterprise_value_usd": 223000000.0
     },
     {
       "raw": {
@@ -978,8 +978,8 @@
         "name": "\u00f0\u009f\u0087\u00b3\u00f0\u009f\u0087\u00b4",
         "bitcoin": "Aker ASAAKER.OL",
         "in usd": "\u00e2\u0082\u00bf754",
-        "market cap": "$36M",
-        "enterprise value": "$7,009M",
+        "market cap": "$35M",
+        "enterprise value": "$7,027M",
         "btc/share": "$**,***M",
         "cost basis": "\u00e2\u0080\u0094",
         "ngu": "$**M",
@@ -989,8 +989,8 @@
       },
       "name": "Aker ASAAKER",
       "btc_holdings": 754.0,
-      "market_cap_usd": 36000000.0,
-      "enterprise_value_usd": 7009000000.0
+      "market_cap_usd": 35000000.0,
+      "enterprise_value_usd": 7027000000.0
     },
     {
       "raw": {
@@ -998,7 +998,7 @@
         "name": "\u00f0\u009f\u0087\u00a8\u00f0\u009f\u0087\u00a6",
         "bitcoin": "Bitcoin Treasury CorpBTCT.V",
         "in usd": "\u00e2\u0082\u00bf732",
-        "market cap": "$35M",
+        "market cap": "$34M",
         "enterprise value": "$12M",
         "btc/share": "\u00e2\u0080\u0094",
         "cost basis": "*.********",
@@ -1009,7 +1009,7 @@
       },
       "name": "Bitcoin Treasury CorpBTCT.V",
       "btc_holdings": 732.0,
-      "market_cap_usd": 35000000.0,
+      "market_cap_usd": 34000000.0,
       "enterprise_value_usd": 12000000.0
     },
     {
@@ -1018,8 +1018,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Cipher DigitalCIFR",
         "in usd": "\u00e2\u0082\u00bf646",
-        "market cap": "$31M",
-        "enterprise value": "$2,520M",
+        "market cap": "$30M",
+        "enterprise value": "$2,513M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -1029,8 +1029,8 @@
       },
       "name": "Cipher Digital",
       "btc_holdings": 646.0,
-      "market_cap_usd": 31000000.0,
-      "enterprise_value_usd": 2520000000.0
+      "market_cap_usd": 30000000.0,
+      "enterprise_value_usd": 2513000000.0
     },
     {
       "raw": {
@@ -1038,7 +1038,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Alliance Resource Partners, L.P.ARLP",
         "in usd": "\u00e2\u0082\u00bf618",
-        "market cap": "$30M",
+        "market cap": "$29M",
         "enterprise value": "\u00e2\u0080\u0094",
         "btc/share": "\u00e2\u0080\u0094",
         "cost basis": "\u00e2\u0080\u0094",
@@ -1049,7 +1049,7 @@
       },
       "name": "Alliance Resource Partners, L.P",
       "btc_holdings": 618.0,
-      "market_cap_usd": 30000000.0
+      "market_cap_usd": 29000000.0
     },
     {
       "raw": {
@@ -1057,7 +1057,7 @@
         "name": "\u00f0\u009f\u0087\u00a7\u00f0\u009f\u0087\u00b7",
         "bitcoin": "M\u00c3\u00a9liuzMLIZY",
         "in usd": "\u00e2\u0082\u00bf605",
-        "market cap": "$29M",
+        "market cap": "$28M",
         "enterprise value": "$123M",
         "btc/share": "$***M",
         "cost basis": "\u00e2\u0080\u0094",
@@ -1068,7 +1068,7 @@
       },
       "name": "M\u00c3\u00a9liuz",
       "btc_holdings": 605.0,
-      "market_cap_usd": 29000000.0,
+      "market_cap_usd": 28000000.0,
       "enterprise_value_usd": 123000000.0
     },
     {
@@ -1077,7 +1077,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Exodus Movement, IncEXOD",
         "in usd": "\u00e2\u0082\u00bf600",
-        "market cap": "$29M",
+        "market cap": "$28M",
         "enterprise value": "$85M",
         "btc/share": "$**M",
         "cost basis": "*.********",
@@ -1088,7 +1088,7 @@
       },
       "name": "Exodus Movement, Inc",
       "btc_holdings": 600.0,
-      "market_cap_usd": 29000000.0,
+      "market_cap_usd": 28000000.0,
       "enterprise_value_usd": 85000000.0
     },
     {
@@ -1097,7 +1097,7 @@
         "name": "\u00f0\u009f\u0087\u00a6\u00f0\u009f\u0087\u00aa",
         "bitcoin": "Phoenix Group PLCPHX.AD",
         "in usd": "\u00e2\u0082\u00bf559",
-        "market cap": "$27M",
+        "market cap": "$26M",
         "enterprise value": "\u00e2\u0080\u0094",
         "btc/share": "\u00e2\u0080\u0094",
         "cost basis": "\u00e2\u0080\u0094",
@@ -1108,7 +1108,7 @@
       },
       "name": "Phoenix Group PLCPHX",
       "btc_holdings": 559.0,
-      "market_cap_usd": 27000000.0
+      "market_cap_usd": 26000000.0
     },
     {
       "raw": {
@@ -1117,7 +1117,7 @@
         "bitcoin": "bitmax377030.KQ",
         "in usd": "\u00e2\u0082\u00bf551",
         "market cap": "$26M",
-        "enterprise value": "$10M",
+        "enterprise value": "$9M",
         "btc/share": "$**M",
         "cost basis": "\u00e2\u0080\u0094",
         "ngu": "\u00e2\u0080\u0094",
@@ -1128,7 +1128,7 @@
       "name": "bitmax377030",
       "btc_holdings": 551.0,
       "market_cap_usd": 26000000.0,
-      "enterprise_value_usd": 10000000.0
+      "enterprise_value_usd": 9000000.0
     },
     {
       "raw": {
@@ -1136,8 +1136,8 @@
         "name": "\u00f0\u009f\u0087\u00b2\u00f0\u009f\u0087\u00b9",
         "bitcoin": "Samara Asset GroupSRAG.DU",
         "in usd": "\u00e2\u0082\u00bf540",
-        "market cap": "$26M",
-        "enterprise value": "$207M",
+        "market cap": "$25M",
+        "enterprise value": "$210M",
         "btc/share": "$***M",
         "cost basis": "\u00e2\u0080\u0094",
         "ngu": "\u00e2\u0080\u0094",
@@ -1147,8 +1147,8 @@
       },
       "name": "Samara Asset GroupSRAG",
       "btc_holdings": 540.0,
-      "market_cap_usd": 26000000.0,
-      "enterprise_value_usd": 207000000.0
+      "market_cap_usd": 25000000.0,
+      "enterprise_value_usd": 210000000.0
     },
     {
       "raw": {
@@ -1175,7 +1175,7 @@
         "name": "\u00f0\u009f\u0087\u00a9\u00f0\u009f\u0087\u00aa",
         "bitcoin": "3U Holding AGUUU",
         "in usd": "\u00e2\u0082\u00bf427",
-        "market cap": "$21M",
+        "market cap": "$20M",
         "enterprise value": "\u00e2\u0080\u0094",
         "btc/share": "\u00e2\u0080\u0094",
         "cost basis": "\u00e2\u0080\u0094",
@@ -1186,7 +1186,7 @@
       },
       "name": "3U Holding",
       "btc_holdings": 427.0,
-      "market_cap_usd": 21000000.0
+      "market_cap_usd": 20000000.0
     },
     {
       "raw": {
@@ -1214,7 +1214,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Virtu Financial, Inc.VIRT",
         "in usd": "\u00e2\u0082\u00bf410",
-        "market cap": "$20M",
+        "market cap": "$19M",
         "enterprise value": "$9,014M",
         "btc/share": "$**,***M",
         "cost basis": "\u00e2\u0080\u0094",
@@ -1225,7 +1225,7 @@
       },
       "name": "Virtu Financial, Inc",
       "btc_holdings": 410.0,
-      "market_cap_usd": 20000000.0,
+      "market_cap_usd": 19000000.0,
       "enterprise_value_usd": 9014000000.0
     },
     {
@@ -1234,7 +1234,7 @@
         "name": "\u00f0\u009f\u0087\u00a8\u00f0\u009f\u0087\u00a6",
         "bitcoin": "DMG Blockchain Solutions Inc.DMGI.V",
         "in usd": "\u00e2\u0082\u00bf393",
-        "market cap": "$19M",
+        "market cap": "$18M",
         "enterprise value": "$41M",
         "btc/share": "$**M",
         "cost basis": "\u00e2\u0080\u0094",
@@ -1245,7 +1245,7 @@
       },
       "name": "DMG Blockchain Solutions Inc.DMGI.V",
       "btc_holdings": 393.0,
-      "market_cap_usd": 19000000.0,
+      "market_cap_usd": 18000000.0,
       "enterprise_value_usd": 41000000.0
     },
     {
@@ -1275,7 +1275,7 @@
         "bitcoin": "Net Holding A.S.NTHOL.IS",
         "in usd": "\u00e2\u0082\u00bf352",
         "market cap": "$17M",
-        "enterprise value": "$265M",
+        "enterprise value": "$267M",
         "btc/share": "$***M",
         "cost basis": "\u00e2\u0080\u0094",
         "ngu": "\u00e2\u0080\u0094",
@@ -1286,7 +1286,7 @@
       "name": "Net Holding A.S.NTHOL",
       "btc_holdings": 352.0,
       "market_cap_usd": 17000000.0,
-      "enterprise_value_usd": 265000000.0
+      "enterprise_value_usd": 267000000.0
     },
     {
       "raw": {
@@ -1294,7 +1294,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Angel Studios, Inc.ANGX",
         "in usd": "\u00e2\u0082\u00bf303",
-        "market cap": "$15M",
+        "market cap": "$14M",
         "enterprise value": "\u00e2\u0080\u0094",
         "btc/share": "\u00e2\u0080\u0094",
         "cost basis": "\u00e2\u0080\u0094",
@@ -1305,7 +1305,7 @@
       },
       "name": "Angel Studios, Inc",
       "btc_holdings": 303.0,
-      "market_cap_usd": 15000000.0
+      "market_cap_usd": 14000000.0
     },
     {
       "raw": {
@@ -1391,7 +1391,7 @@
         "name": "\u00f0\u009f\u0087\u00a8\u00f0\u009f\u0087\u00b3",
         "bitcoin": "The9 LimitedNCTY",
         "in usd": "\u00e2\u0082\u00bf285",
-        "market cap": "$14M",
+        "market cap": "$13M",
         "enterprise value": "$9,871M",
         "btc/share": "$*,***M",
         "cost basis": "\u00e2\u0080\u0094",
@@ -1402,7 +1402,7 @@
       },
       "name": "The9 Limited",
       "btc_holdings": 285.0,
-      "market_cap_usd": 14000000.0,
+      "market_cap_usd": 13000000.0,
       "enterprise_value_usd": 9871000000.0
     },
     {
@@ -1411,7 +1411,7 @@
         "name": "\u00f0\u009f\u0087\u00a6\u00f0\u009f\u0087\u00ba",
         "bitcoin": "DigitalXDCC.AX",
         "in usd": "\u00e2\u0082\u00bf283",
-        "market cap": "$14M",
+        "market cap": "$13M",
         "enterprise value": "$22M",
         "btc/share": "$**M",
         "cost basis": "\u00e2\u0080\u0094",
@@ -1422,7 +1422,7 @@
       },
       "name": "DigitalXDCC",
       "btc_holdings": 283.0,
-      "market_cap_usd": 14000000.0,
+      "market_cap_usd": 13000000.0,
       "enterprise_value_usd": 22000000.0
     },
     {
@@ -1470,7 +1470,7 @@
         "name": "\u00f0\u009f\u0087\u00ac\u00f0\u009f\u0087\u00a7",
         "bitcoin": "Phoenix Digital AssetsPNIX.AQ",
         "in usd": "\u00e2\u0082\u00bf244",
-        "market cap": "$12M",
+        "market cap": "$11M",
         "enterprise value": "\u00e2\u0080\u0094",
         "btc/share": "\u00e2\u0080\u0094",
         "cost basis": "\u00e2\u0080\u0094",
@@ -1481,7 +1481,7 @@
       },
       "name": "Phoenix Digital AssetsPNIX",
       "btc_holdings": 244.0,
-      "market_cap_usd": 12000000.0
+      "market_cap_usd": 11000000.0
     },
     {
       "raw": {
@@ -1508,8 +1508,8 @@
         "name": "\u00f0\u009f\u0087\u00b0\u00f0\u009f\u0087\u00b7",
         "bitcoin": "WEMADE112040.KQ",
         "in usd": "\u00e2\u0082\u00bf223",
-        "market cap": "$11M",
-        "enterprise value": "$402M",
+        "market cap": "$10M",
+        "enterprise value": "$427M",
         "btc/share": "$***M",
         "cost basis": "\u00e2\u0080\u0094",
         "ngu": "$**M",
@@ -1519,8 +1519,8 @@
       },
       "name": "WEMADE112040",
       "btc_holdings": 223.0,
-      "market_cap_usd": 11000000.0,
-      "enterprise_value_usd": 402000000.0
+      "market_cap_usd": 10000000.0,
+      "enterprise_value_usd": 427000000.0
     },
     {
       "raw": {
@@ -1528,7 +1528,7 @@
         "name": "\u00f0\u009f\u0087\u00aa\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Vanadi Coffee, SAVANA.MC",
         "in usd": "\u00e2\u0082\u00bf223",
-        "market cap": "$11M",
+        "market cap": "$10M",
         "enterprise value": "$0M",
         "btc/share": "$**M",
         "cost basis": "*.********",
@@ -1539,7 +1539,7 @@
       },
       "name": "Vanadi Coffee, SAVANA",
       "btc_holdings": 223.0,
-      "market_cap_usd": 11000000.0,
+      "market_cap_usd": 10000000.0,
       "enterprise_value_usd": 0.0
     },
     {
@@ -1567,7 +1567,7 @@
         "name": "\u00f0\u009f\u0087\u00b0\u00f0\u009f\u0087\u00b7",
         "bitcoin": "Parataxis Korea288330.KQ",
         "in usd": "\u00e2\u0082\u00bf200",
-        "market cap": "$10M",
+        "market cap": "$9M",
         "enterprise value": "\u00e2\u0080\u0094",
         "btc/share": "\u00e2\u0080\u0094",
         "cost basis": "\u00e2\u0080\u0094",
@@ -1578,7 +1578,7 @@
       },
       "name": "Parataxis Korea288330",
       "btc_holdings": 200.0,
-      "market_cap_usd": 10000000.0
+      "market_cap_usd": 9000000.0
     },
     {
       "raw": {
@@ -1586,8 +1586,8 @@
         "name": "\u00f0\u009f\u0087\u00b5\u00f0\u009f\u0087\u00b1",
         "bitcoin": "BTCS S.A.36C.F",
         "in usd": "\u00e2\u0082\u00bf199",
-        "market cap": "$10M",
-        "enterprise value": "$27M",
+        "market cap": "$9M",
+        "enterprise value": "$26M",
         "btc/share": "$**M",
         "cost basis": "\u00e2\u0080\u0094",
         "ngu": "$*M",
@@ -1597,8 +1597,8 @@
       },
       "name": "BTCS S.A.36C.F",
       "btc_holdings": 199.0,
-      "market_cap_usd": 10000000.0,
-      "enterprise_value_usd": 27000000.0
+      "market_cap_usd": 9000000.0,
+      "enterprise_value_usd": 26000000.0
     },
     {
       "raw": {
@@ -1627,7 +1627,7 @@
         "bitcoin": "CoinsiliumCOIN.AQ",
         "in usd": "\u00e2\u0082\u00bf182",
         "market cap": "$9M",
-        "enterprise value": "$6M",
+        "enterprise value": "$5M",
         "btc/share": "$*M",
         "cost basis": "\u00e2\u0080\u0094",
         "ngu": "$**M",
@@ -1638,7 +1638,7 @@
       "name": "CoinsiliumCOIN",
       "btc_holdings": 182.0,
       "market_cap_usd": 9000000.0,
-      "enterprise_value_usd": 6000000.0
+      "enterprise_value_usd": 5000000.0
     },
     {
       "raw": {
@@ -1744,7 +1744,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "FRMO Corp.FRMO",
         "in usd": "\u00e2\u0082\u00bf160",
-        "market cap": "$8M",
+        "market cap": "$7M",
         "enterprise value": "$242M",
         "btc/share": "$***M",
         "cost basis": "*.********",
@@ -1755,7 +1755,7 @@
       },
       "name": "FRMO Corp",
       "btc_holdings": 160.0,
-      "market_cap_usd": 8000000.0,
+      "market_cap_usd": 7000000.0,
       "enterprise_value_usd": 242000000.0
     },
     {
@@ -1765,7 +1765,7 @@
         "bitcoin": "HIVE Digital TechnologiesHIVE",
         "in usd": "\u00e2\u0082\u00bf150",
         "market cap": "$7M",
-        "enterprise value": "$284M",
+        "enterprise value": "$286M",
         "btc/share": "$***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -1776,7 +1776,7 @@
       "name": "HIVE Digital Technologies",
       "btc_holdings": 150.0,
       "market_cap_usd": 7000000.0,
-      "enterprise_value_usd": 284000000.0
+      "enterprise_value_usd": 286000000.0
     },
     {
       "raw": {
@@ -1884,7 +1884,7 @@
         "bitcoin": "Neowiz holdings042420.KQ",
         "in usd": "\u00e2\u0082\u00bf104",
         "market cap": "$5M",
-        "enterprise value": "$84M",
+        "enterprise value": "$85M",
         "btc/share": "$-***M",
         "cost basis": "\u00e2\u0080\u0094",
         "ngu": "\u00e2\u0080\u0094",
@@ -1895,7 +1895,7 @@
       "name": "Neowiz holdings042420",
       "btc_holdings": 104.0,
       "market_cap_usd": 5000000.0,
-      "enterprise_value_usd": 84000000.0
+      "enterprise_value_usd": 85000000.0
     },
     {
       "raw": {
@@ -2056,7 +2056,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Circle Internet Group, Inc.CRCL",
         "in usd": "\u00e2\u0082\u00bf74",
-        "market cap": "$4M",
+        "market cap": "$3M",
         "enterprise value": "\u00e2\u0080\u0094",
         "btc/share": "\u00e2\u0080\u0094",
         "cost basis": "\u00e2\u0080\u0094",
@@ -2067,7 +2067,7 @@
       },
       "name": "Circle Internet Group, Inc",
       "btc_holdings": 74.0,
-      "market_cap_usd": 4000000.0
+      "market_cap_usd": 3000000.0
     },
     {
       "raw": {
@@ -2148,26 +2148,6 @@
     {
       "raw": {
         "#": "110",
-        "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
-        "bitcoin": "PowerCompute, Inc.PWCM",
-        "in usd": "\u00e2\u0082\u00bf62",
-        "market cap": "$3M",
-        "enterprise value": "$0M",
-        "btc/share": "$*M",
-        "cost basis": "*.********",
-        "ngu": "\u00e2\u0080\u0094",
-        "mnav": "\u00e2\u0080\u0094",
-        "/m.cap": "\u00e2\u0080\u0094",
-        "/21m": "****.*%"
-      },
-      "name": "PowerCompute, Inc",
-      "btc_holdings": 62.0,
-      "market_cap_usd": 3000000.0,
-      "enterprise_value_usd": 0.0
-    },
-    {
-      "raw": {
-        "#": "111",
         "name": "\u00f0\u009f\u0087\u00a9\u00f0\u009f\u0087\u00aa",
         "bitcoin": "ATAI Life Sciences N.V.ATAI",
         "in usd": "\u00e2\u0082\u00bf58",
@@ -2186,7 +2166,7 @@
     },
     {
       "raw": {
-        "#": "112",
+        "#": "111",
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Bitcoin DepotBTM",
         "in usd": "\u00e2\u0082\u00bf57",
@@ -2205,11 +2185,11 @@
     },
     {
       "raw": {
-        "#": "113",
+        "#": "112",
         "name": "\u00f0\u009f\u0087\u00a8\u00f0\u009f\u0087\u00a6",
         "bitcoin": "Cathedra Bitcoin Inc.CBIT.V",
         "in usd": "\u00e2\u0082\u00bf53",
-        "market cap": "$3M",
+        "market cap": "$2M",
         "enterprise value": "\u00e2\u0080\u0094",
         "btc/share": "\u00e2\u0080\u0094",
         "cost basis": "\u00e2\u0080\u0094",
@@ -2220,11 +2200,11 @@
       },
       "name": "Cathedra Bitcoin Inc.CBIT.V",
       "btc_holdings": 53.0,
-      "market_cap_usd": 3000000.0
+      "market_cap_usd": 2000000.0
     },
     {
       "raw": {
-        "#": "114",
+        "#": "113",
         "name": "\u00f0\u009f\u0087\u00a8\u00f0\u009f\u0087\u00a6",
         "bitcoin": "Mogo Inc.ORIO",
         "in usd": "\u00e2\u0082\u00bf50",
@@ -2243,7 +2223,7 @@
     },
     {
       "raw": {
-        "#": "115",
+        "#": "114",
         "name": "\u00f0\u009f\u0087\u00b3\u00f0\u009f\u0087\u00b4",
         "bitcoin": "ACE DigitalACED.OL",
         "in usd": "\u00e2\u0082\u00bf50",
@@ -2259,6 +2239,26 @@
       "name": "ACE DigitalACED",
       "btc_holdings": 50.0,
       "market_cap_usd": 2000000.0
+    },
+    {
+      "raw": {
+        "#": "115",
+        "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
+        "bitcoin": "PowerCompute, Inc.PWCM",
+        "in usd": "\u00e2\u0082\u00bf46",
+        "market cap": "$2M",
+        "enterprise value": "$0M",
+        "btc/share": "$*M",
+        "cost basis": "*.********",
+        "ngu": "\u00e2\u0080\u0094",
+        "mnav": "\u00e2\u0080\u0094",
+        "/m.cap": "\u00e2\u0080\u0094",
+        "/21m": "****.*%"
+      },
+      "name": "PowerCompute, Inc",
+      "btc_holdings": 46.0,
+      "market_cap_usd": 2000000.0,
+      "enterprise_value_usd": 0.0
     },
     {
       "raw": {
@@ -2419,7 +2419,7 @@
         "bitcoin": "Core ScientificCORZ",
         "in usd": "\u00e2\u0082\u00bf32",
         "market cap": "$2M",
-        "enterprise value": "$3,440M",
+        "enterprise value": "$3,437M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
         "ngu": "$*M",
@@ -2430,7 +2430,7 @@
       "name": "Core Scientific",
       "btc_holdings": 32.0,
       "market_cap_usd": 2000000.0,
-      "enterprise_value_usd": 3440000000.0
+      "enterprise_value_usd": 3437000000.0
     },
     {
       "raw": {
@@ -3010,7 +3010,7 @@
         "bitcoin": "Jasmine International PCLJAS.BK",
         "in usd": "\u00e2\u0082\u00bf12",
         "market cap": "$1M",
-        "enterprise value": "$198M",
+        "enterprise value": "$197M",
         "btc/share": "$***M",
         "cost basis": "\u00e2\u0080\u0094",
         "ngu": "\u00e2\u0080\u0094",
@@ -3021,7 +3021,7 @@
       "name": "Jasmine International PCLJAS",
       "btc_holdings": 12.0,
       "market_cap_usd": 1000000.0,
-      "enterprise_value_usd": 198000000.0
+      "enterprise_value_usd": 197000000.0
     },
     {
       "raw": {
@@ -3297,7 +3297,7 @@
         "bitcoin": "Bit Digital, Inc.BTBT",
         "in usd": "\u00e2\u0082\u00bf6",
         "market cap": "$0M",
-        "enterprise value": "$157M",
+        "enterprise value": "$156M",
         "btc/share": "$**M",
         "cost basis": "\u00e2\u0080\u0094",
         "ngu": "\u00e2\u0080\u0094",
@@ -3308,7 +3308,7 @@
       "name": "Bit Digital, Inc",
       "btc_holdings": 6.0,
       "market_cap_usd": 0.0,
-      "enterprise_value_usd": 157000000.0
+      "enterprise_value_usd": 156000000.0
     },
     {
       "raw": {
@@ -3640,7 +3640,7 @@
         "bitcoin": "GameStop Corp.GMEBuy",
         "in usd": "\u00e2\u0082\u00bf1",
         "market cap": "$0M",
-        "enterprise value": "$9,351M",
+        "enterprise value": "$9,288M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -3651,7 +3651,7 @@
       "name": "GameStop Corp",
       "btc_holdings": 1.0,
       "market_cap_usd": 0.0,
-      "enterprise_value_usd": 9351000000.0
+      "enterprise_value_usd": 9288000000.0
     },
     {
       "raw": {
@@ -3774,7 +3774,7 @@
         "bitcoin": "Keel Infrastructure CorpKEEL",
         "in usd": "\u00e2\u0082\u00bf0",
         "market cap": "$0M",
-        "enterprise value": "$711M",
+        "enterprise value": "$695M",
         "btc/share": "$***M",
         "cost basis": "\u00e2\u0080\u0094",
         "ngu": "\u00e2\u0080\u0094",
@@ -3785,7 +3785,7 @@
       "name": "Keel Infrastructure Corp",
       "btc_holdings": 0.0,
       "market_cap_usd": 0.0,
-      "enterprise_value_usd": 711000000.0
+      "enterprise_value_usd": 695000000.0
     },
     {
       "raw": {
@@ -3870,7 +3870,7 @@
         "bitcoin": "MercadoLibre, Inc.MELIBuy",
         "in usd": "\u00e2\u0082\u00bf0",
         "market cap": "$0M",
-        "enterprise value": "$74,262M",
+        "enterprise value": "$74,069M",
         "btc/share": "$**,***M",
         "cost basis": "\u00e2\u0080\u0094",
         "ngu": "\u00e2\u0080\u0094",
@@ -3881,7 +3881,7 @@
       "name": "MercadoLibre, Inc",
       "btc_holdings": 0.0,
       "market_cap_usd": 0.0,
-      "enterprise_value_usd": 74262000000.0
+      "enterprise_value_usd": 74069000000.0
     },
     {
       "raw": {
@@ -3909,7 +3909,7 @@
         "bitcoin": "Bitdeer Technologies GroupBTDR",
         "in usd": "\u00e2\u0082\u00bf0",
         "market cap": "$0M",
-        "enterprise value": "$584M",
+        "enterprise value": "$574M",
         "btc/share": "$***M",
         "cost basis": "\u00e2\u0080\u0094",
         "ngu": "\u00e2\u0080\u0094",
@@ -3920,7 +3920,7 @@
       "name": "Bitdeer Technologies Group",
       "btc_holdings": 0.0,
       "market_cap_usd": 0.0,
-      "enterprise_value_usd": 584000000.0
+      "enterprise_value_usd": 574000000.0
     },
     {
       "raw": {
@@ -3969,7 +3969,7 @@
         "bitcoin": "RUM Group Inc.RUM",
         "in usd": "\u00e2\u0082\u00bf0",
         "market cap": "$0M",
-        "enterprise value": "$861M",
+        "enterprise value": "$864M",
         "btc/share": "$***M",
         "cost basis": "\u00e2\u0080\u0094",
         "ngu": "\u00e2\u0080\u0094",
@@ -3980,7 +3980,7 @@
       "name": "RUM Group Inc",
       "btc_holdings": 0.0,
       "market_cap_usd": 0.0,
-      "enterprise_value_usd": 861000000.0
+      "enterprise_value_usd": 864000000.0
     },
     {
       "raw": {
@@ -4184,7 +4184,7 @@
         "name": "\u00f0\u009f\u0087\u00bb\u00f0\u009f\u0087\u00ac",
         "bitcoin": "Tether Holdings Limited",
         "in usd": "\u00e2\u0082\u00bf150,000",
-        "/21m": "$7,208M"
+        "/21m": "$7,035M"
       },
       "name": "Tether Holdings Limited",
       "btc_holdings": 150000.0
@@ -4195,7 +4195,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Bitcoin Standard Treasury Company",
         "in usd": "\u00e2\u0082\u00bf30,021",
-        "/21m": "$1,443M"
+        "/21m": "$1,408M"
       },
       "name": "Bitcoin Standard Treasury Company",
       "btc_holdings": 30021.0
@@ -4206,7 +4206,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Stone Ridge Holdings Group",
         "in usd": "\u00e2\u0082\u00bf10,000",
-        "/21m": "$481M"
+        "/21m": "$469M"
       },
       "name": "Stone Ridge Holdings Group",
       "btc_holdings": 10000.0
@@ -4217,7 +4217,7 @@
         "name": "\u00f0\u009f\u0087\u00a8\u00f0\u009f\u0087\u00ad",
         "bitcoin": "The Tezos Foundation",
         "in usd": "\u00e2\u0082\u00bf2,903",
-        "/21m": "$140M"
+        "/21m": "$136M"
       },
       "name": "The Tezos Foundation",
       "btc_holdings": 2903.0
@@ -4228,7 +4228,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Cardone Capital",
         "in usd": "\u00e2\u0082\u00bf2,800",
-        "/21m": "$135M"
+        "/21m": "$131M"
       },
       "name": "Cardone Capital",
       "btc_holdings": 2800.0
@@ -4239,7 +4239,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Zap Solutions, Inc (Strike)",
         "in usd": "\u00e2\u0082\u00bf1,500",
-        "/21m": "$72M"
+        "/21m": "$70M"
       },
       "name": "Zap Solutions, Inc (Strike)",
       "btc_holdings": 1500.0
@@ -4250,7 +4250,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "GIGA Inc.",
         "in usd": "\u00e2\u0082\u00bf1,252",
-        "/21m": "$60M"
+        "/21m": "$59M"
       },
       "name": "GIGA Inc",
       "btc_holdings": 1252.0
@@ -4261,7 +4261,7 @@
         "name": "\u00f0\u009f\u0087\u00b3\u00f0\u009f\u0087\u00b1",
         "bitcoin": "Treasury",
         "in usd": "\u00e2\u0082\u00bf1,111",
-        "/21m": "$53M"
+        "/21m": "$52M"
       },
       "name": "Treasury",
       "btc_holdings": 1111.0
@@ -4283,7 +4283,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "River Financial Inc.",
         "in usd": "\u00e2\u0082\u00bf478",
-        "/21m": "$23M"
+        "/21m": "$22M"
       },
       "name": "River Financial Inc",
       "btc_holdings": 478.0
@@ -5011,8 +5011,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "StrategyMSTRBuy",
         "in usd": "\u00e2\u0082\u00bf853,000",
-        "market cap": "$40,994M",
-        "enterprise value": "$25,865M",
+        "market cap": "$40,006M",
+        "enterprise value": "$25,596M",
         "btc/share": "$**,***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -5022,8 +5022,8 @@
       },
       "name": "Strategy",
       "btc_holdings": 853000.0,
-      "market_cap_usd": 40994000000.0,
-      "enterprise_value_usd": 25865000000.0
+      "market_cap_usd": 40006000000.0,
+      "enterprise_value_usd": 25596000000.0
     },
     "Strive": {
       "raw": {
@@ -5031,8 +5031,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "StriveASSTBuy",
         "in usd": "\u00e2\u0082\u00bf44,210",
-        "market cap": "$2,125M",
-        "enterprise value": "$855M",
+        "market cap": "$2,073M",
+        "enterprise value": "$844M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -5042,8 +5042,8 @@
       },
       "name": "Strive",
       "btc_holdings": 44210.0,
-      "market_cap_usd": 2125000000.0,
-      "enterprise_value_usd": 855000000.0
+      "market_cap_usd": 2073000000.0,
+      "enterprise_value_usd": 844000000.0
     },
     "Twenty One Capital": {
       "raw": {
@@ -5051,8 +5051,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Twenty One CapitalXXIBuy",
         "in usd": "\u00e2\u0082\u00bf44,035",
-        "market cap": "$2,116M",
-        "enterprise value": "$1,296M",
+        "market cap": "$2,065M",
+        "enterprise value": "$1,313M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -5062,8 +5062,8 @@
       },
       "name": "Twenty One Capital",
       "btc_holdings": 44035.0,
-      "market_cap_usd": 2116000000.0,
-      "enterprise_value_usd": 1296000000.0
+      "market_cap_usd": 2065000000.0,
+      "enterprise_value_usd": 1313000000.0
     },
     "Metaplanet Inc": {
       "raw": {
@@ -5071,7 +5071,7 @@
         "name": "\u00f0\u009f\u0087\u00af\u00f0\u009f\u0087\u00b5",
         "bitcoin": "Metaplanet Inc.MPJPY",
         "in usd": "\u00e2\u0082\u00bf44,000",
-        "market cap": "$2,115M",
+        "market cap": "$2,064M",
         "enterprise value": "$848M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
@@ -5082,7 +5082,7 @@
       },
       "name": "Metaplanet Inc",
       "btc_holdings": 44000.0,
-      "market_cap_usd": 2115000000.0,
+      "market_cap_usd": 2064000000.0,
       "enterprise_value_usd": 848000000.0
     },
     "MARA Holdings, Inc": {
@@ -5091,8 +5091,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "MARA Holdings, Inc.MARABuy",
         "in usd": "\u00e2\u0082\u00bf20,415",
-        "market cap": "$981M",
-        "enterprise value": "$1,779M",
+        "market cap": "$957M",
+        "enterprise value": "$1,753M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
         "ngu": "$*,***M",
@@ -5102,8 +5102,8 @@
       },
       "name": "MARA Holdings, Inc",
       "btc_holdings": 20415.0,
-      "market_cap_usd": 981000000.0,
-      "enterprise_value_usd": 1779000000.0
+      "market_cap_usd": 957000000.0,
+      "enterprise_value_usd": 1753000000.0
     },
     "Coinbase Global, Inc": {
       "raw": {
@@ -5111,8 +5111,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Coinbase Global, Inc.COINBuy",
         "in usd": "\u00e2\u0082\u00bf18,000",
-        "market cap": "$865M",
-        "enterprise value": "$26,487M",
+        "market cap": "$844M",
+        "enterprise value": "$26,516M",
         "btc/share": "$**,***M",
         "cost basis": "*.********",
         "ngu": "$*,***M",
@@ -5122,8 +5122,8 @@
       },
       "name": "Coinbase Global, Inc",
       "btc_holdings": 18000.0,
-      "market_cap_usd": 865000000.0,
-      "enterprise_value_usd": 26487000000.0
+      "market_cap_usd": 844000000.0,
+      "enterprise_value_usd": 26516000000.0
     },
     "Tesla, Inc": {
       "raw": {
@@ -5131,8 +5131,8 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Tesla, Inc.TSLABuy",
         "in usd": "\u00e2\u0082\u00bf11,509",
-        "market cap": "$553M",
-        "enterprise value": "$1,169,162M",
+        "market cap": "$540M",
+        "enterprise value": "$1,178,338M",
         "btc/share": "$*,***,***M",
         "cost basis": "*.********",
         "ngu": "$***M",
@@ -5142,8 +5142,8 @@
       },
       "name": "Tesla, Inc",
       "btc_holdings": 11509.0,
-      "market_cap_usd": 553000000.0,
-      "enterprise_value_usd": 1169162000000.0
+      "market_cap_usd": 540000000.0,
+      "enterprise_value_usd": 1178338000000.0
     },
     "Block, Inc": {
       "raw": {
@@ -5151,7 +5151,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Block, Inc.XYZBuy",
         "in usd": "\u00e2\u0082\u00bf9,237",
-        "market cap": "$444M",
+        "market cap": "$433M",
         "enterprise value": "$45,350M",
         "btc/share": "$**,***M",
         "cost basis": "*.********",
@@ -5162,7 +5162,7 @@
       },
       "name": "Block, Inc",
       "btc_holdings": 9237.0,
-      "market_cap_usd": 444000000.0,
+      "market_cap_usd": 433000000.0,
       "enterprise_value_usd": 45350000000.0
     },
     "Samara Asset GroupSRAG": {
@@ -5171,8 +5171,8 @@
         "name": "\u00f0\u009f\u0087\u00b2\u00f0\u009f\u0087\u00b9",
         "bitcoin": "Samara Asset GroupSRAG.DU",
         "in usd": "\u00e2\u0082\u00bf540",
-        "market cap": "$26M",
-        "enterprise value": "$207M",
+        "market cap": "$25M",
+        "enterprise value": "$210M",
         "btc/share": "$***M",
         "cost basis": "\u00e2\u0080\u0094",
         "ngu": "\u00e2\u0080\u0094",
@@ -5182,8 +5182,8 @@
       },
       "name": "Samara Asset GroupSRAG",
       "btc_holdings": 540.0,
-      "market_cap_usd": 26000000.0,
-      "enterprise_value_usd": 207000000.0
+      "market_cap_usd": 25000000.0,
+      "enterprise_value_usd": 210000000.0
     },
     "DMG Blockchain Solutions Inc.DMGI.V": {
       "raw": {
@@ -5191,7 +5191,7 @@
         "name": "\u00f0\u009f\u0087\u00a8\u00f0\u009f\u0087\u00a6",
         "bitcoin": "DMG Blockchain Solutions Inc.DMGI.V",
         "in usd": "\u00e2\u0082\u00bf393",
-        "market cap": "$19M",
+        "market cap": "$18M",
         "enterprise value": "$41M",
         "btc/share": "$**M",
         "cost basis": "\u00e2\u0080\u0094",
@@ -5202,7 +5202,7 @@
       },
       "name": "DMG Blockchain Solutions Inc.DMGI.V",
       "btc_holdings": 393.0,
-      "market_cap_usd": 19000000.0,
+      "market_cap_usd": 18000000.0,
       "enterprise_value_usd": 41000000.0
     },
     "Crypto Blockchain IndustriesALCBI": {
@@ -5306,14 +5306,14 @@
         "name": "\u00f0\u009f\u0087\u00bb\u00f0\u009f\u0087\u00ac",
         "bitcoin": "Tether Holdings Limited",
         "in usd": "\u00e2\u0082\u00bf150,000",
-        "/21m": "$7,208M"
+        "/21m": "$7,035M"
       },
       "name": "Tether Holdings Limited",
       "btc_holdings": 150000.0
     }
   },
   "totals": {
-    "public_btc": 1239008.1,
+    "public_btc": 1239002.1,
     "private_btc": 201884.4
   },
   "flows": {}
