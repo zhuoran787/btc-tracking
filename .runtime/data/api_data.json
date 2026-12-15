@@ -1,6 +1,6 @@
 {
   "btc_price": {
-    "current": 45827.09345409609,
+    "current": 44966.50399169095,
     "history": [
       {
         "ts": 1765843200000,
@@ -1463,16 +1463,16 @@
         "price": 45710.29751158285
       },
       {
-        "ts": 1797342740000,
-        "price": 45827.09345409609
+        "ts": 1797353440000,
+        "price": 44966.50399169095
       }
     ],
-    "change_7d": -9.118589523171035,
-    "change_30d": -29.32375531281289,
-    "change_90d": -39.994400490168495
+    "change_7d": -10.825256437650728,
+    "change_30d": -30.6509883279524,
+    "change_90d": -41.121248883361716
   },
   "gold_price": {
-    "current": 3674.58840561652,
+    "current": 3683.7479474370552,
     "history": [
       {
         "ts": 1765843200000,
@@ -2935,8 +2935,8 @@
         "price": 3647.8241684822347
       },
       {
-        "ts": 1797342770000,
-        "price": 3674.58840561652
+        "ts": 1797353470000,
+        "price": 3683.7479474370552
       }
     ],
     "source": "CoinGecko tether-gold/USD"
@@ -9503,18 +9503,18 @@
   "correlation_config_hash": "bba5212d1965b94acf3a653312c473250482735f740fa7f9478415a1cc6f4aa0",
   "funding": {
     "source": "Hyperliquid",
-    "current_rate_pct": 0.00406034,
-    "current_rate_pct_hourly_snapshot": 0.00029328000000000004,
-    "current_oi_usd": 2021194271.61904,
-    "mark_price": 45878.0,
-    "percentile_90d": 16.7,
-    "percentile_730d": 23.2,
+    "current_rate_pct": 0.00553131,
+    "current_rate_pct_hourly_snapshot": 0.0011230799999999998,
+    "current_oi_usd": 2057145495.93288,
+    "mark_price": 45022.0,
+    "percentile_90d": 23.0,
+    "percentile_730d": 28.3,
     "history_8h": [
       {
         "ts": 1733241600000,
         "date": "2024-12-03 16:00",
-        "rate_8h": 0.03935813,
-        "n_hours": 8
+        "rate_8h": 0.03421973,
+        "n_hours": 7
       },
       {
         "ts": 1733270400000,
@@ -22863,8 +22863,8 @@
       {
         "ts": 1797321600000,
         "date": "2026-12-15 08:00",
-        "rate_8h": 0.00406034,
-        "n_hours": 6
+        "rate_8h": 0.00553131,
+        "n_hours": 8
       }
     ],
     "negative_streak": [
@@ -25593,5 +25593,5 @@
       }
     ]
   },
-  "generated_at": "2026-12-15T13:54:40.537725"
+  "generated_at": "2026-12-15T16:53:17.125904"
 }

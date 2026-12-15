@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T13:54:11.548235",
+  "fetched_at": "2026-12-15T16:52:50.906430",
   "source": "woocharts.com (CVDD, Willy Woo official) + BRK raw capitalizations / local MVRV Z calculation",
   "thresholds": {
     "cvdd_bottom_band": 1.03,
@@ -24528,7 +24528,7 @@
       "last_source_date": "2026-12-15",
       "end_index": 6558
     },
-    "raw_sha256": "f1248ded954eb162d2afece37d2b78c4387b67d81ac14641b29978c78c614216",
+    "raw_sha256": "0651fccb365eef67d756110a48f0b962ad196bf05d827e33b33d121ce6663aec",
     "delayed": false
   },
   "summary": {
