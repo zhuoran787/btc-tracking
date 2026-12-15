@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T04:18:38.401644+00:00",
+  "fetched_at": "2026-12-15T13:52:39.574548+00:00",
   "source": "verified Strategy official ledger baseline + SEC EDGAR 8-K reconciliation",
   "errors": [],
   "warnings": [],
@@ -1165,6 +1165,36 @@
       "shares_basic": null,
       "shares_diluted": null,
       "sec_accession": "0001193125-26-470961"
+    },
+    {
+      "date": "2026-11-30",
+      "btc_delta": 1195,
+      "btc_holdings": 852500,
+      "avg_price": 75424,
+      "total_cost": 64300.0,
+      "shares_basic": null,
+      "shares_diluted": null,
+      "sec_accession": "0001193125-26-480940"
+    },
+    {
+      "date": "2026-12-07",
+      "btc_delta": 500,
+      "btc_holdings": 853000,
+      "avg_price": 75409,
+      "total_cost": 64320.0,
+      "shares_basic": null,
+      "shares_diluted": null,
+      "sec_accession": "0001193125-26-488929"
+    },
+    {
+      "date": "2026-12-14",
+      "btc_delta": 500,
+      "btc_holdings": 853500,
+      "avg_price": 75392,
+      "total_cost": 64350.0,
+      "shares_basic": null,
+      "shares_diluted": null,
+      "sec_accession": "0001193125-26-495265"
     }
   ],
   "weekly_net_buys": {
@@ -1263,7 +1293,10 @@
       "2026-11-02",
       "2026-11-09",
       "2026-11-16",
-      "2026-11-23"
+      "2026-11-23",
+      "2026-11-30",
+      "2026-12-07",
+      "2026-12-14"
     ],
     "net_btc": [
       850.0,
@@ -1360,19 +1393,22 @@
       811.0,
       1036.0,
       485.0,
-      457.0
+      457.0,
+      1195.0,
+      500.0,
+      500.0
     ]
   },
   "sec_reconciliation": {
     "source": "SEC EDGAR submissions API + official complete-submission text",
     "parser_version": "split_tables_exhibits_v1",
     "cik": "0001050446",
-    "filings_checked": 0,
-    "btc_updates_found": 0,
-    "latest_filing_date": "2026-11-23",
-    "latest_as_of": "2026-11-22",
-    "latest_holdings": 851305,
-    "latest_accession": "0001193125-26-470961",
+    "filings_checked": 3,
+    "btc_updates_found": 3,
+    "latest_filing_date": "2026-12-14",
+    "latest_as_of": "2026-12-13",
+    "latest_holdings": 853500,
+    "latest_accession": "0001193125-26-495265",
     "checked_accessions": [
       "0001050446-26-000047",
       "0001193125-26-413164",
@@ -1384,11 +1420,14 @@
       "0001193125-26-442707",
       "0001193125-26-452693",
       "0001193125-26-462151",
-      "0001193125-26-470961"
+      "0001193125-26-470961",
+      "0001193125-26-480940",
+      "0001193125-26-488929",
+      "0001193125-26-495265"
     ],
-    "verified_at": "2026-11-30T04:18:38.400782+00:00"
+    "verified_at": "2026-12-15T13:52:39.572493+00:00"
   },
-  "refresh_status": "checked_no_new",
+  "refresh_status": "updated",
   "mnav": {
     "deprecated": true,
     "reason": "Use fetch_mnav.py EV mNAV; legacy equity/gross-BTC method is not comparable."

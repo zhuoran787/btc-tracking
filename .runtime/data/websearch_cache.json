@@ -4,177 +4,222 @@
     "version": 1,
     "seed_source": "首版用 PPT slide 4 内置文本作为 DAT seed；whale_news + verify_1/2/3 同样以 PPT 内置内容为 seed",
     "seed_date": "2026-05-18",
-    "run_evidence": "ai-work/btc-tracking/run-20261129-0836/phase2",
-    "source_note": "本期重新搜索；仍在30日窗口的旧公告保留原始日期，部分SEC直读403时沿用此前已核公告。国会新状态无法直读的部分明确标未核。"
+    "run_evidence": "ai-work/btc-tracking/run-20261215-1331/phase2",
+    "source_note": "本期逐项检索。国会页面直连受限，使用国会数据索引、GPO 文本与当事人采访分别核对。"
   },
   "dat_announcements": {
     "items": [
       {
+        "date": "2026-12-14",
+        "company": "Strategy",
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/0001193125-26-495265.txt",
+        "text": "购入500 BTC，均价47,590美元。共持853,500枚，累计均价75,392美元。美元储备36.8亿，另有现金8.474亿。",
+        "action": "buy"
+      },
+      {
+        "date": "2026-12-14",
+        "company": "Strive",
+        "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026078732/0001628280-26-078732.txt",
+        "text": "购入768 BTC，均价45,620美元，持仓44,310枚。已包含此前披露的667.85枚。",
+        "action": "buy"
+      },
+      {
+        "date": "2026-12-14",
+        "company": "Bitmine",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226056596/0001493152-26-056596.txt",
+        "text": "增持7,578 ETH，持仓6,109,405 ETH，单列以太坊财库。",
+        "action": "buy"
+      },
+      {
+        "date": "2026-12-07",
+        "company": "Strategy",
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/0001193125-26-488929.txt",
+        "text": "购入500 BTC，均价48,270美元，持仓升至853,000枚。",
+        "action": "buy"
+      },
+      {
+        "date": "2026-12-07",
+        "company": "Strive",
+        "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026077537/0001628280-26-077537.txt",
+        "text": "本次周报列示90 BTC，均价51,050美元。另行结算的667.85枚计入下一份披露。",
+        "action": "buy"
+      },
+      {
+        "date": "2026-12-07",
+        "company": "Bitmine",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226055522/0001493152-26-055522.txt",
+        "text": "增持8,623 ETH，持仓6,101,827 ETH，单列以太坊财库。",
+        "action": "buy"
+      },
+      {
+        "date": "2026-12-06",
+        "company": "Tether",
+        "url": "https://crypto.news/tether-equity-decline-bitcoin-liquidation-galaxy/",
+        "text": "外部观察。Galaxy 的 Alex Thorn 未见标记储备地址卖币证据。储备缓冲降至20亿至30亿美元只是估计，非公司鉴证。",
+        "action": "disclosure"
+      },
+      {
+        "date": "2026-12-04",
+        "company": "Metaplanet",
+        "url": "https://metaplanet.jp/disclosure-pdf/140120261204591921.pdf",
+        "text": "撤回年底持有10万BTC的目标。允许视资金和流动性需要分批出售，参考规模约为持仓的15%，未确认执行。",
+        "action": "disclosure"
+      },
+      {
+        "date": "2026-12-01",
+        "company": "Next Technology",
+        "url": "https://www.sec.gov/Archives/edgar/data/1784970/000121390026125441/0001213900-26-125441.txt",
+        "text": "11月29日再售约800 BTC，净得4,736万USDT。两次合计约1,300枚，公司披露余4,534枚。",
+        "action": "sell"
+      },
+      {
+        "date": "2026-12-01",
+        "company": "Trump Media",
+        "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038509/0001437749-26-038509.txt",
+        "text": "修订公告称已偿付8.835亿美元票据，其中约4.5亿靠BTC抵押融资。公司将寻求把未抵押的BTC变现。",
+        "action": "disclosure"
+      },
+      {
+        "date": "2026-11-30",
+        "company": "Strategy",
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/0001193125-26-480940.txt",
+        "text": "购入1,195 BTC，均价59,842美元。另用现金2.271亿美元回购STRC。",
+        "action": "buy"
+      },
+      {
+        "date": "2026-11-30",
+        "company": "Strive",
+        "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026076123/0001628280-26-076123.txt",
+        "text": "购入48 BTC，均价62,257美元。",
+        "action": "buy"
+      },
+      {
+        "date": "2026-11-30",
+        "company": "Bitmine",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226054588/0001493152-26-054588.txt",
+        "text": "增持7,640 ETH，持仓6,093,204 ETH，单列以太坊财库。",
+        "action": "buy"
+      },
+      {
+        "date": "2026-11-30",
+        "company": "MARA",
+        "url": "https://www.sec.gov/Archives/edgar/data/1507605/000095014226003169/0000950142-26-003169.txt",
+        "text": "披露收购 Long Ridge 及相关偿债资金部分来自出售比特币，未将此次公告重复计入新增卖币量。",
+        "action": "disclosure"
+      },
+      {
         "date": "2026-11-25",
         "company": "Bit Digital",
         "text": "披露11/15—23卖出29,825 ETH，所得约5,000万美元全用于偿还Galaxy抵押借款。",
-        "url": "https://www.sec.gov/Archives/edgar/data/1710350/000121390026123836/ea031351201ex99-1.htm"
+        "url": "https://www.sec.gov/Archives/edgar/data/1710350/000121390026123836/ea031351201ex99-1.htm",
+        "action": "sell"
       },
       {
         "date": "2026-11-24",
         "company": "Next Technology",
-        "text": "披露11月21日售约500 BTC、净得2,922万USDT，持仓降至5,333枚，所得用于AI研发等。",
-        "url": "https://www.publicnow.com/view/BC4FD47DBB8F6874B6148DF52E88AB8CBC250B1B"
+        "text": "11月21日卖出约500 BTC，净得2,922万USDT，披露持仓5,333枚。",
+        "url": "https://www.sec.gov/Archives/edgar/data/1784970/000121390026123723/0001213900-26-123723.txt",
+        "action": "sell"
       },
       {
         "date": "2026-11-23",
         "company": "Strategy",
         "text": "披露上周买入457 BTC；截至11月22日持有851,305枚，累计成本642.30亿美元。",
-        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/0001193125-26-470961.txt"
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/0001193125-26-470961.txt",
+        "action": "buy"
       },
       {
         "date": "2026-11-23",
         "company": "Bitmine",
-        "text": "披露上周增持7,819 ETH，截至11月22日持有6,085,564 ETH；属于ETH财库，不混算BTC买入。",
-        "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226053668/ex99-1.htm"
+        "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226053668/0001493152-26-053668.txt",
+        "text": "增持7,819 ETH，持仓6,085,564 ETH，单列以太坊财库。",
+        "action": "buy"
       },
       {
         "date": "2026-11-16",
         "company": "Strategy",
         "text": "披露上周增持485 BTC；截至11月15日持有850,849枚，官方账本已核至本次检查。",
-        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/0001193125-26-462151.txt"
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/0001193125-26-462151.txt",
+        "action": "buy"
       },
       {
-        "date": "2026-11-13",
-        "company": "Metaplanet",
-        "text": "三季报披露季度内买入 11,000 BTC、卖出 10,000 BTC，净增 1,000 枚；9 月底持有 44,000 枚。",
-        "url": "https://metaplanet.jp/disclosure-pdf/140120261113579010.pdf"
-      },
-      {
-        "date": "2026-11-13",
-        "company": "Twenty One Capital",
-        "text": "公司披露 9 月底持有 43,514 BTC；4.865 亿美元可转债由约 16,116 BTC 担保。",
-        "url": "https://www.sec.gov/Archives/edgar/data/2070457/000162828026073571/twentyone-q3earningsshareh.htm"
-      },
-      {
-        "date": "2026-11-11",
-        "company": "Strategy",
-        "text": "MSCI 11 月指数复核将 Strategy 列入剔除名单，11 月 30 日收盘生效，影响股票被动配置。",
-        "url": "https://www.msci.com/eqb/gimi/stdindex/MSCI_Nov26_STPublicList.pdf"
-      },
-      {
-        "date": "2026-11-09",
-        "company": "Strategy",
-        "text": "披露上周以均价79,012美元买入1,036 BTC；截至11月8日持有850,364枚，累计均价75,456美元。",
-        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526452693/0001193125-26-452693.txt"
-      },
-      {
-        "date": "2026-11-09",
-        "company": "MARA",
-        "text": "季末后以均价约 81,039 美元卖出 13,597 BTC，所得约 11 亿美元，其中 7.5 亿美元用于偿还 BTC 抵押贷款。",
-        "url": "https://ir.mara.com/sec-filings/all-sec-filings/content/0001507605-26-000026/q326shareholderletter.htm"
-      },
-      {
-        "date": "2026-11-09",
-        "company": "Trump Media",
-        "text": "10-Q 披露债权人可选择 11 月 30 日要求公司按面值付现回购可转债，另加应计利息。",
-        "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926035884/djt20260930_10q.htm"
-      },
-      {
-        "date": "2026-11-06",
+        "date": "2026-11-16",
         "company": "Strive",
-        "text": "公布三季度买入 8,136 BTC，另于 10/1–30 买入 15,124 BTC。10 月数字包含此前逐笔公告，不叠加。",
-        "url": "https://investors.strive.com/news-events/news-releases/news-details/2026/Strive-Inc--Announces-Third-Quarter-2026-Financial-Results/default.aspx"
+        "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026074004/0001628280-26-074004.txt",
+        "text": "单周购入251 BTC，均价69,853美元。",
+        "action": "buy"
       },
       {
-        "date": "2026-11-05",
-        "company": "Keel（原Bitfarms）",
-        "text": "三季报披露Q3售2,520 BTC、所得1.92亿美元，已清空期初财库；不是11月28日新卖出。",
-        "url": "https://investor.bitfarms.com/news-releases/news-release-details/keel-infrastructure-reports-third-quarter-2026-results"
-      },
-      {
-        "date": "2026-11-04",
-        "company": "Riot",
-        "text": "前三季售20,264 BTC，9月底持仓2,418枚；主要用于数据中心建设，不能当作11月单日卖出",
-        "url": "https://www.riotplatforms.com/riot-platforms-reports-third-quarter-2026-financial-results-and-strategic-highlights/"
-      },
-      {
-        "date": "2026-11-03",
-        "company": "Block",
-        "text": "10-Q 披露三季度公司自有投资增持 120 BTC，9 月底持有 9,237 BTC，期末公允价值 7.72 亿美元。",
-        "url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026069524/xyz-20260930.htm"
-      },
-      {
-        "date": "2026-11-02",
-        "company": "Strategy",
-        "text": "公告上周买入811 BTC；截至11/1持仓849,327枚，单笔与持仓差额存在整数取整差",
-        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526442707/0001193125-26-442707.txt"
-      },
-      {
-        "date": "2026-10-30",
-        "company": "Tether",
-        "text": "9/30储备BTC价值83.67亿美元，按报告估值折约100,060枚；与集团15万枚口径不同",
-        "url": "https://assets.ctfassets.net/vyse88cgwfbl/7nQYtcoP9GxIUFSyro2dGK/8d0521470b9e99c8c0831019cabea4ee/ISAE_3000R_-_Opinion_Tether_International_Financial_Figure_30-09-2026.pdf"
+        "date": "2026-11-16",
+        "company": "Bitmine",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226052063/0001493152-26-052063.txt",
+        "text": "增持7,653 ETH，持仓6,077,745 ETH，单列以太坊财库。",
+        "action": "buy"
       }
     ],
-    "_last_search_date": "2026-11-29",
+    "_last_search_date": "2026-12-15",
     "_status": "fresh"
   },
   "whale_buysell_news": {
     "items": [
       {
-        "date": "2026-11-22",
+        "date": "2026-12-07",
         "side": "买",
         "asset": "BTC",
-        "text": "Lookonchain将Abraxas提走17,597 BTC解读为低于6万美元逢低买入；本期已核官网详情，实际成交仍未获公司确认。",
-        "url": "https://www.lookonchain.com/feeds/83499"
+        "text": "CZ 自述此前约一个月几乎每日定投现货，不加杠杆、未卖出，未披露成交总量。",
+        "url": "https://x.com/cz_binance/status/2129991207699038610"
       }
     ],
-    "_last_search_date": "2026-11-29",
+    "_last_search_date": "2026-12-15",
     "_status": "fresh"
   },
   "coinshares_weekly": {
+    "report_date": "2026-12-08",
+    "source_url": "https://coinshares.com/insights/research-data/digital-asset-bi-weekly-digest-08-12-2026/",
     "paragraphs": [
-      "已核11月24日官方双周报：没有全球数字资产产品资金流专页，本期周净流量与历史分位留空。",
-      "11月27日官网市场评论谈及超卖、利率和AI风险，但不是全球产品资金流统计，不用它或Farside数据代填缺项。"
+      "12 月 8 日官方双周报未刊登全球数字资产产品资金流专页，本期周净流量与历史分位留空。",
+      "报告认为，安全担忧和杠杆清算放大跌幅。其引用的 24 小时加密资产清算额为 43 亿美元，其中多头约 37 亿美元。清算额不能当作基金赎回。"
     ],
-    "source_url": "https://coinshares.com/insights/research-data/digital-asset-bi-weekly-digest-24-11-2026/",
-    "report_date": "2026-11-24",
-    "_last_search_date": "2026-11-29",
+    "_last_search_date": "2026-12-15",
     "_status": "fresh"
   },
   "verify_1_strategic_reserve": {
-    "text": "11月24日 H.R.8957《American Reserve Modernization Act》经修订报告并列入众院 Union Calendar 第789号；GPO正式文本已核。拟将BTC储备制度法定化并长期持有，仍不是两院通过或已生效的法律，也不是政府已开始买币。 来源：https://www.govinfo.gov/content/pkg/BILLS-119hr8957rh/html/BILLS-119hr8957rh.htm",
-    "tldr": "BTC储备法案11月24日经修订报告并进入众院议程；属于程序推进，尚不能视为已立法或政府开始购币",
-    "_last_search_date": "2026-11-29",
+    "tldr": "美国 BTC 储备法案已进入众院议程，拟长期锁定符合条件的持仓，仍未核到立法生效或新增购币",
+    "text": "11 月 24 日，H.R.8957 修订稿列入众院 Union Calendar 第 789 号。委员会报告提出符合条件的 BTC 至少持有 20 年。国会网页直连受限，已核 GPO 文本，尚无证据表明已完成两院立法或启动新增购买。 来源：https://www.govinfo.gov/content/pkg/BILLS-119hr8957rh/html/BILLS-119hr8957rh.htm https://www.govinfo.gov/content/pkg/CRPT-119hrpt894/html/CRPT-119hrpt894.htm",
+    "_last_search_date": "2026-12-15",
     "_status": "fresh"
   },
   "verify_2_trump_clearance": {
-    "text": "本期未取得Trump家族本人已大举卖出BTC的直接证据。Trump Media此前10-Q披露债权人可于11月30日要求回购，仍是待观察的流动性风险；公司层面的债务安排不等同Trump家族本人已清仓。来源：https://www.sec.gov/Archives/edgar/data/1849635/000143774926035884/djt20260930_10q.htm",
-    "tldr": "未核到Trump家族本人已大举卖出BTC；Trump Media的11月30日债务回购节点仍待观察，其他企业卖币不等于Trump清仓",
-    "_last_search_date": "2026-11-29",
+    "tldr": "Trump Media 借助 BTC 抵押融资偿付票据，同时披露变现意向，未核到家族本人清仓",
+    "text": "12 月 1 日修订披露显示，Trump Media 已偿付 8.835 亿美元票据，约 4.5 亿美元来自以 BTC 担保的新融资，余款包括出售比特币相关证券所得。公司称未来会寻找机会把未抵押 BTC 变现以支持运营。尚未核实对应现货成交，更不能据此推断 Trump 家族个人清仓。 来源：https://www.sec.gov/Archives/edgar/data/1849635/000143774926038509/0001437749-26-038509.txt https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/0001437749-26-038691.txt",
+    "_last_search_date": "2026-12-15",
     "_status": "fresh"
   },
   "verify_3_institutional_entry": {
-    "text": "本期未核到美国大型企业新增重大入场公告。作为全球机构渠道补充：11月27日BIT Asset Management官方公告称，其现货BTC基金ETF（BBIT）在瑞士SIX上市；11月德银机构数字资产托管已推出。两项均属欧洲市场的产品与托管渠道扩展，不等于已形成大规模新增净买入。来源：https://www.globenewswire.com/news-release/2026/11/27/3411152/0/en/bit-asset-management-introduces-switzerland-s-first-spot-bitcoin-etf-on-six-swiss-exchange.html https://corporates.db.com/more/latest-news/deutsche-bank-launches-digital-asset-custody-solution-for-institutional-and-corporate-clients",
-    "tldr": "本期未核到美国大型企业新增重大入场公告；全球补充为瑞士BBIT上市与德银机构托管，渠道扩展不等同净流入",
-    "_last_search_date": "2026-11-29",
+    "tldr": "瑞银美国财富管理客户可经 Galaxy 将直接持有的加密资产转为现货 ETP 份额，已有持仓换形式，新增买盘待验证",
+    "text": "12 月 8 日 Galaxy 宣布与 UBS 合作。符合资格的美国财富管理客户可向 Galaxy 关联方出借加密资产，偿还时可收取实物创设的现货 ETP 份额，包括 BTC 产品。机构渠道扩大，但既有资产转换未必带来新的现货需求。 来源：https://www.galaxy.com/newsroom/galaxy-announces-digital-asset-referral-program-for-ubs-clients-and-a-corporate-advisory-engagement",
+    "_last_search_date": "2026-12-15",
     "_status": "fresh"
   },
   "verify_4_clarity_passage_probability": {
-    "text": "本期按30日窗口重新检索，未核到Clarity Act新的正式通过或表决记录，沿用此前偏谨慎判断，不编造通过概率。Congress.gov直读仍受阻；本周BTC储备法案H.R.8957的进展与Clarity Act是两项不同法案，不能交叉替代。来源：https://www.congress.gov/bill/119th-congress/house-bill/3633/all-actions",
-    "tldr": "Clarity Act继续按偏谨慎预期跟踪，本期未核到新正式表决；BTC储备法案的程序推进不等于Clarity Act进展",
-    "_last_search_date": "2026-11-29",
+    "tldr": "Clarity Act 本届整体通过希望仍低。Lummis 建议监管部门借用部分条文，未见参院重启表决",
+    "text": "9 月 15 日参院就启动审议的程序表决为 49 票赞成、50 票反对，未达到所需 60 票。国会数据最新动作仍为同日提出复议动议。12 月 9 日 Lummis 表示 SEC、CFTC 可以吸收部分内容，完整框架仍需国会立法。对本届整案通过保持谨慎，不将部分条文的重启概率套到整案。 来源：https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint",
+    "_last_search_date": "2026-12-15",
     "_status": "fresh"
   },
   "factor_9_reserve": {
-    "text": "BTC储备法案11月24日经修订报告并进入众院议程；属于程序推进，尚不能视为已立法或政府开始购币",
-    "_last_search_date": "2026-11-29",
+    "text": "美国 BTC 储备法案已进入众院议程，拟长期锁定符合条件的持仓，仍未核到立法生效或新增购币",
+    "_last_search_date": "2026-12-15",
     "_status": "fresh"
   },
   "factor_10_institution": {
-    "text": "本期未核到美国大型企业新增重大入场公告；全球补充为瑞士BBIT上市与德银机构托管，渠道扩展不等同净流入",
-    "_last_search_date": "2026-11-29",
+    "text": "瑞银美国财富管理客户可经 Galaxy 将直接持有的加密资产转为现货 ETP 份额，已有持仓换形式，新增买盘待验证",
+    "_last_search_date": "2026-12-15",
     "_status": "fresh"
   },
   "factor_11_clarity": {
-    "text": "Clarity Act继续按偏谨慎预期跟踪，本期未核到新正式表决；BTC储备法案的程序推进不等于Clarity Act进展",
-    "_last_search_date": "2026-11-29",
+    "text": "Clarity Act 本届整体通过希望仍低。Lummis 建议监管部门借用部分条文，未见参院重启表决",
+    "_last_search_date": "2026-12-15",
     "_status": "fresh"
   }
 }

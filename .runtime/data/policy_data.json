@@ -1,97 +1,43 @@
 {
-  "fetched_at": "2026-11-29",
+  "fetched_at": "2026-12-15",
   "lookback_days": 30,
   "factor_9_strategic_reserve": [],
   "factor_10_institution": [
     {
       "factor": 10,
-      "title": "iPower Inc.  (IPW)  (CIK 0001830072) — S-1/A",
-      "date": "2026-10-30",
-      "form": "S-1/A",
-      "company": "iPower Inc.  (IPW)  (CIK 0001830072)",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001830072&type=S-1/A",
-      "adsh": "0001683168-26-008203"
-    },
-    {
-      "factor": 10,
-      "title": "Invesco Galaxy Bitcoin ETF  (BTCO)  (CIK 0001855781) — 8-K",
-      "date": "2026-11-12",
-      "form": "8-K",
-      "company": "Invesco Galaxy Bitcoin ETF  (BTCO)  (CIK 0001855781)",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001855781&type=8-K",
-      "adsh": "0001193125-26-458360"
-    },
-    {
-      "factor": 10,
       "title": "VS Trust  (SVIX, UVIX)  (CIK 0001793497) — S-1/A",
-      "date": "2026-10-30",
+      "date": "2026-12-02",
       "form": "S-1/A",
       "company": "VS Trust  (SVIX, UVIX)  (CIK 0001793497)",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001793497&type=S-1/A",
-      "adsh": "0001213900-26-113954"
+      "adsh": "0001213900-26-126104"
     },
     {
       "factor": 10,
-      "title": "Canary Staked INJ ETF  (CIK 0002073616) — S-1/A",
-      "date": "2026-11-02",
-      "form": "S-1/A",
-      "company": "Canary Staked INJ ETF  (CIK 0002073616)",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002073616&type=S-1/A",
-      "adsh": "0001999371-26-024117"
-    },
-    {
-      "factor": 10,
-      "title": "Invesco Galaxy Solana ETF  (QSOL)  (CIK 0002074409) — 8-K",
-      "date": "2026-11-12",
+      "title": "Trump Media & Technology Group Corp.  (DJT, DJTWW)  (CIK 0001849635) — 8-K",
+      "date": "2026-12-02",
       "form": "8-K",
-      "company": "Invesco Galaxy Solana ETF  (QSOL)  (CIK 0002074409)",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002074409&type=8-K",
-      "adsh": "0001193125-26-458409"
+      "company": "Trump Media & Technology Group Corp.  (DJT, DJTWW)  (CIK 0001849635)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001849635&type=8-K",
+      "adsh": "0001437749-26-038691"
     },
     {
       "factor": 10,
-      "title": "Invesco Galaxy Ethereum ETF  (QETH)  (CIK 0001995569) — 8-K",
-      "date": "2026-11-12",
-      "form": "8-K",
-      "company": "Invesco Galaxy Ethereum ETF  (QETH)  (CIK 0001995569)",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001995569&type=8-K",
-      "adsh": "0001193125-26-458386"
+      "title": "Fidelity NEAR Fund  (CIK 0002166606) — S-1",
+      "date": "2026-12-04",
+      "form": "S-1",
+      "company": "Fidelity NEAR Fund  (CIK 0002166606)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002166606&type=S-1",
+      "adsh": "0001193125-26-488249"
     },
     {
       "factor": 10,
-      "title": "Invesco Galaxy Bitcoin ETF  (BTCO)  (CIK 0001855781) — 8-K",
-      "date": "2026-11-12",
-      "form": "8-K",
-      "company": "Invesco Galaxy Bitcoin ETF  (BTCO)  (CIK 0001855781)",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001855781&type=8-K",
-      "adsh": "0001193125-26-458360"
-    },
-    {
-      "factor": 10,
-      "title": "Invesco Galaxy Solana ETF  (QSOL)  (CIK 0002074409) — 8-K",
-      "date": "2026-11-12",
-      "form": "8-K",
-      "company": "Invesco Galaxy Solana ETF  (QSOL)  (CIK 0002074409)",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002074409&type=8-K",
-      "adsh": "0001193125-26-458409"
-    },
-    {
-      "factor": 10,
-      "title": "SUI Group Holdings Ltd.  (SUIG)  (CIK 0001425355) — 8-K",
-      "date": "2026-11-05",
-      "form": "8-K",
-      "company": "SUI Group Holdings Ltd.  (SUIG)  (CIK 0001425355)",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001425355&type=8-K",
-      "adsh": "0001140361-26-042120"
-    },
-    {
-      "factor": 10,
-      "title": "BITGO HOLDINGS, INC.  (BTGO)  (CIK 0001740604) — 8-K",
-      "date": "2026-11-09",
-      "form": "8-K",
-      "company": "BITGO HOLDINGS, INC.  (BTGO)  (CIK 0001740604)",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001740604&type=8-K",
-      "adsh": "0001740604-26-000068"
+      "title": "Fidelity Hyperliquid Fund  (CIK 0002166612) — S-1",
+      "date": "2026-12-04",
+      "form": "S-1",
+      "company": "Fidelity Hyperliquid Fund  (CIK 0002166612)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002166612&type=S-1",
+      "adsh": "0001193125-26-488243"
     },
     {
       "factor": 10,
@@ -113,15 +59,6 @@
     },
     {
       "factor": 10,
-      "title": "Core Scientific, Inc./tx  (CORZ, CORZR, CORZW, CORZZ)  (CIK 0001839341) — 8-K",
-      "date": "2026-11-05",
-      "form": "8-K",
-      "company": "Core Scientific, Inc./tx  (CORZ, CORZR, CORZW, CORZZ)  (CIK 0001839341)",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001839341&type=8-K",
-      "adsh": "0001839341-26-000028"
-    },
-    {
-      "factor": 10,
       "title": "Greenlane Holdings, Inc.  (GNLN)  (CIK 0001743745) — 8-K",
       "date": "2026-11-16",
       "form": "8-K",
@@ -131,48 +68,12 @@
     },
     {
       "factor": 10,
-      "title": "HeartSciences Inc.  (HSCS, HSCSW)  (CIK 0001468492) — 8-K/A",
-      "date": "2026-11-13",
-      "form": "8-K/A",
-      "company": "HeartSciences Inc.  (HSCS, HSCSW)  (CIK 0001468492)",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001468492&type=8-K/A",
-      "adsh": "0001213900-26-119242"
-    },
-    {
-      "factor": 10,
-      "title": "UPEXI, INC.  (UPXI)  (CIK 0001775194) — 8-K",
-      "date": "2026-11-12",
+      "title": "BITGO HOLDINGS, INC.  (BTGO)  (CIK 0001740604) — 8-K",
+      "date": "2026-12-01",
       "form": "8-K",
-      "company": "UPEXI, INC.  (UPXI)  (CIK 0001775194)",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001775194&type=8-K",
-      "adsh": "0001477932-26-006882"
-    },
-    {
-      "factor": 10,
-      "title": "Cryptex Digital Market Cap ETF  (BAGZ)  (CIK 0002115027) — S-1/A",
-      "date": "2026-11-10",
-      "form": "S-1/A",
-      "company": "Cryptex Digital Market Cap ETF  (BAGZ)  (CIK 0002115027)",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002115027&type=S-1/A",
-      "adsh": "0001213900-26-117956"
-    },
-    {
-      "factor": 10,
-      "title": "HeartSciences Inc.  (HSCS, HSCSW)  (CIK 0001468492) — 8-K/A",
-      "date": "2026-11-13",
-      "form": "8-K/A",
-      "company": "HeartSciences Inc.  (HSCS, HSCSW)  (CIK 0001468492)",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001468492&type=8-K/A",
-      "adsh": "0001213900-26-119242"
-    },
-    {
-      "factor": 10,
-      "title": "Tron Inc.  (TRON)  (CIK 0001956744) — 8-K",
-      "date": "2026-11-10",
-      "form": "8-K",
-      "company": "Tron Inc.  (TRON)  (CIK 0001956744)",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001956744&type=8-K",
-      "adsh": "0001493152-26-050984"
+      "company": "BITGO HOLDINGS, INC.  (BTGO)  (CIK 0001740604)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001740604&type=8-K",
+      "adsh": "0001740604-26-000073"
     },
     {
       "factor": 10,
@@ -204,74 +105,173 @@
     {
       "factor": 10,
       "title": "BITMINE IMMERSION TECHNOLOGIES, INC.  (BMNP, BMNR)  (CIK 0001829311) — 8-K",
-      "date": "2026-11-02",
+      "date": "2026-11-30",
       "form": "8-K",
       "company": "BITMINE IMMERSION TECHNOLOGIES, INC.  (BMNP, BMNR)  (CIK 0001829311)",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001829311&type=8-K",
-      "adsh": "0001493152-26-049572"
-    },
-    {
-      "factor": 10,
-      "title": "Evernorth Holdings Inc.  (XRPN, XRPNW)  (CIK 0002092592) — S-1",
-      "date": "2026-10-30",
-      "form": "S-1",
-      "company": "Evernorth Holdings Inc.  (XRPN, XRPNW)  (CIK 0002092592)",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002092592&type=S-1",
-      "adsh": "0001628280-26-068609"
+      "adsh": "0001493152-26-054588"
     },
     {
       "factor": 10,
       "title": "BITMINE IMMERSION TECHNOLOGIES, INC.  (BMNP, BMNR)  (CIK 0001829311) — 8-K",
-      "date": "2026-11-09",
+      "date": "2026-12-14",
       "form": "8-K",
       "company": "BITMINE IMMERSION TECHNOLOGIES, INC.  (BMNP, BMNR)  (CIK 0001829311)",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001829311&type=8-K",
-      "adsh": "0001493152-26-050647"
+      "adsh": "0001493152-26-056596"
     },
     {
       "factor": 10,
-      "title": "Hashdex Nasdaq CME Crypto Index ETF  (NCIQ)  (CIK 0002031069) — 8-K",
-      "date": "2026-10-30",
+      "title": "BITMINE IMMERSION TECHNOLOGIES, INC.  (BMNP, BMNR)  (CIK 0001829311) — 8-K",
+      "date": "2026-12-07",
       "form": "8-K",
-      "company": "Hashdex Nasdaq CME Crypto Index ETF  (NCIQ)  (CIK 0002031069)",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002031069&type=8-K",
-      "adsh": "0001213900-26-114174"
+      "company": "BITMINE IMMERSION TECHNOLOGIES, INC.  (BMNP, BMNR)  (CIK 0001829311)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001829311&type=8-K",
+      "adsh": "0001493152-26-055522"
+    },
+    {
+      "factor": 10,
+      "title": "Greenlane Holdings, Inc.  (GNLN)  (CIK 0001743745) — 8-K",
+      "date": "2026-12-11",
+      "form": "8-K",
+      "company": "Greenlane Holdings, Inc.  (GNLN)  (CIK 0001743745)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001743745&type=8-K",
+      "adsh": "0001493152-26-056312"
+    },
+    {
+      "factor": 10,
+      "title": "Bitwise Zcash ETF  (CIK 0002152975) — S-1",
+      "date": "2026-11-17",
+      "form": "S-1",
+      "company": "Bitwise Zcash ETF  (CIK 0002152975)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002152975&type=S-1",
+      "adsh": "0001193125-26-465692"
+    },
+    {
+      "factor": 10,
+      "title": "Bitwise Zcash ETF  (CIK 0002152975) — S-1",
+      "date": "2026-11-17",
+      "form": "S-1",
+      "company": "Bitwise Zcash ETF  (CIK 0002152975)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002152975&type=S-1",
+      "adsh": "0001193125-26-465692"
+    },
+    {
+      "factor": 10,
+      "title": "BITMINE IMMERSION TECHNOLOGIES, INC.  (BMNP, BMNR)  (CIK 0001829311) — 8-K",
+      "date": "2026-11-25",
+      "form": "8-K",
+      "company": "BITMINE IMMERSION TECHNOLOGIES, INC.  (BMNP, BMNR)  (CIK 0001829311)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001829311&type=8-K",
+      "adsh": "0001493152-26-054131"
+    },
+    {
+      "factor": 10,
+      "title": "GameSquare Holdings, Inc.  (GAME)  (CIK 0001714562) — 8-K",
+      "date": "2026-12-14",
+      "form": "8-K",
+      "company": "GameSquare Holdings, Inc.  (GAME)  (CIK 0001714562)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001714562&type=8-K",
+      "adsh": "0001493152-26-056657"
     },
     {
       "factor": 10,
       "title": "BTCS Inc.  (BTCS)  (CIK 0001436229) — 8-K",
-      "date": "2026-11-12",
+      "date": "2026-11-23",
       "form": "8-K",
       "company": "BTCS Inc.  (BTCS)  (CIK 0001436229)",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001436229&type=8-K",
-      "adsh": "0001493152-26-051205"
+      "adsh": "0001493152-26-053681"
     },
     {
       "factor": 10,
-      "title": "FG Imperii Acquisition Corp.  (FGII, FGIIU, FGIIW)  (CIK 0002090452) — 8-K",
-      "date": "2026-11-02",
+      "title": "ProText Mobility, Inc.  (CIK 0001163573) — 8-K",
+      "date": "2026-11-23",
       "form": "8-K",
-      "company": "FG Imperii Acquisition Corp.  (FGII, FGIIU, FGIIW)  (CIK 0002090452)",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002090452&type=8-K",
-      "adsh": "0001104659-26-120989"
+      "company": "ProText Mobility, Inc.  (CIK 0001163573)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001163573&type=8-K",
+      "adsh": "0001140361-26-045176"
+    },
+    {
+      "factor": 10,
+      "title": "Evernorth Holdings Inc.  (XRPN, XRPNW)  (CIK 0002092592) — 8-K/A",
+      "date": "2026-11-17",
+      "form": "8-K/A",
+      "company": "Evernorth Holdings Inc.  (XRPN, XRPNW)  (CIK 0002092592)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002092592&type=8-K/A",
+      "adsh": "0001628280-26-074319"
+    },
+    {
+      "factor": 10,
+      "title": "Forward Industries, Inc.  (FWDI)  (CIK 0000038264) — 8-K",
+      "date": "2026-11-19",
+      "form": "8-K",
+      "company": "Forward Industries, Inc.  (FWDI)  (CIK 0000038264)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000038264&type=8-K",
+      "adsh": "0001683168-26-008965"
+    },
+    {
+      "factor": 10,
+      "title": "SUI Group Holdings Ltd.  (SUIG)  (CIK 0001425355) — 8-K",
+      "date": "2026-12-07",
+      "form": "8-K",
+      "company": "SUI Group Holdings Ltd.  (SUIG)  (CIK 0001425355)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001425355&type=8-K",
+      "adsh": "0001140361-26-047087"
+    },
+    {
+      "factor": 10,
+      "title": "Bitwise Zcash ETF  (CIK 0002152975) — S-1",
+      "date": "2026-11-17",
+      "form": "S-1",
+      "company": "Bitwise Zcash ETF  (CIK 0002152975)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002152975&type=S-1",
+      "adsh": "0001193125-26-465692"
     },
     {
       "factor": 10,
       "title": "Canton Strategic Holdings, Inc.  (CNTN)  (CIK 0001861657) — 8-K",
-      "date": "2026-11-09",
+      "date": "2026-11-16",
       "form": "8-K",
       "company": "Canton Strategic Holdings, Inc.  (CNTN)  (CIK 0001861657)",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001861657&type=8-K",
-      "adsh": "0001493152-26-050596"
+      "adsh": "0001493152-26-052058"
     },
     {
       "factor": 10,
-      "title": "Datacentrex, Inc.  (DTCX)  (CIK 0001853825) — 8-K",
-      "date": "2026-11-10",
+      "title": "AXE COMPUTE INC.  (AGPU)  (CIK 0001446159) — 8-K",
+      "date": "2026-11-17",
       "form": "8-K",
-      "company": "Datacentrex, Inc.  (DTCX)  (CIK 0001853825)",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001853825&type=8-K",
-      "adsh": "0001493152-26-050997"
+      "company": "AXE COMPUTE INC.  (AGPU)  (CIK 0001446159)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001446159&type=8-K",
+      "adsh": "0001171843-26-007509"
+    },
+    {
+      "factor": 10,
+      "title": "Eightco Holdings Inc.  (ORBS)  (CIK 0001892492) — 8-K",
+      "date": "2026-12-08",
+      "form": "8-K",
+      "company": "Eightco Holdings Inc.  (ORBS)  (CIK 0001892492)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001892492&type=8-K",
+      "adsh": "0001493152-26-055777"
+    },
+    {
+      "factor": 10,
+      "title": "Stablecoin Development Corp  (SDEV)  (CIK 0001389545) — 8-K",
+      "date": "2026-12-09",
+      "form": "8-K",
+      "company": "Stablecoin Development Corp  (SDEV)  (CIK 0001389545)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001389545&type=8-K",
+      "adsh": "0001437749-26-039264"
+    },
+    {
+      "factor": 10,
+      "title": "TruGolf Holdings, Inc.  (TRUG)  (CIK 0001857086) — 8-K/A",
+      "date": "2026-12-07",
+      "form": "8-K/A",
+      "company": "TruGolf Holdings, Inc.  (TRUG)  (CIK 0001857086)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001857086&type=8-K/A",
+      "adsh": "0001493152-26-055477"
     }
   ],
   "factor_11_clarity_act": {

@@ -1,210 +1,274 @@
 {
-  "as_of": "2026-11-29",
+  "as_of": "2026-12-15",
   "context": {
     "whale_news_summary": [
-      "James Check (Checkmate)：⚠️ 待核实：公开节选将持有者亏损和盈利状态列为熊市高信息量指标；未披露可归属鲸鱼的新增交易数量。",
-      "Arkham Intelligence：据媒体转述 Arkham 数据，SAFU 钱包转出7,500 BTC；地址归属依赖监测方标签。",
-      "Lookonchain：Lookonchain 官网称 Abraxas 从币安和 Kraken 提出17,597 BTC，监测估值约10.4亿美元。",
-      "Whale Alert：11月27日报道：3,269 BTC由 Coinbase Institutional 热钱包转至未知新地址。",
-      "Murphy：本周无更新。"
+      "Franklin Bi：他提醒，交易所例行轮换密钥可能被外界误读为资产被盗。",
+      "Parker Lewis：本期未核到具名大户买卖。",
+      "James Check (Checkmate)：12 月 11 日的公开节选称，多家交易所与早期持有人正在将数十万枚 BTC 迁往新地址。",
+      "Arkham Intelligence：标签反映地址潜在风险，单凭标签无法确认大户卖出。",
+      "Lookonchain：五个新钱包从 Binance 和 OKX 提出 14,056 ETH，另一个地址将 8,646 ETH 充入 Binance。",
+      "Whale Alert：未知地址向 Binance 转入 1,200 BTC，Kraken 向未知地址转出 2,000 BTC。",
+      "Murphy：其依据是主动买卖量、未平仓合约、资金费率与清算数据，无法归因到单个大户。"
     ],
-    "policy_one_liner": "Clarity Act继续按偏谨慎预期跟踪，本期未核到新正式表决；BTC储备法案的程序推进不等于Clarity Act进展；BTC储备法案11月24日经修订报告并进入众院议程；属于程序推进，尚不能视为已立法或政府开始购币；未核到Trump家族本人已大举卖出BTC；Trump Media的11月30日债务回购节点仍待观察，其他企业卖币不等于Trump清仓；本期未核到美国大型企业新增重大入场公告；全球补充为瑞士BBIT上市与德银机构托管，渠道扩展不等同净流入",
-    "opinion_one_liner": "本期整体谨慎、分歧扩大：11月25日 Galaxy 撤回六月见底判断；11月27日 Garrett Jin 从等待转为考虑分批买现货。Tom Lee继续看多ETH，Schiff继续看空；其余空头与对冲基金多数未核到新观点。",
-    "verify_1_strategic_reserve": "11月24日 H.R.8957《American Reserve Modernization Act》经修订报告并列入众院 Union Calendar 第789号；GPO正式文本已核。拟将BTC储备制度法定化并长期持有，仍不是两院通过或已生效的法律，也不是政府已开始买币。 来源：https://www.govinfo.gov/content/pkg/BILLS-119hr8957rh/html/BILLS-119hr8957rh.htm",
-    "verify_2_trump_clearance": "本期未取得Trump家族本人已大举卖出BTC的直接证据。Trump Media此前10-Q披露债权人可于11月30日要求回购，仍是待观察的流动性风险；公司层面的债务安排不等同Trump家族本人已清仓。来源：https://www.sec.gov/Archives/edgar/data/1849635/000143774926035884/djt20260930_10q.htm",
-    "verify_3_institutional_entry": "本期未核到美国大型企业新增重大入场公告。作为全球机构渠道补充：11月27日BIT Asset Management官方公告称，其现货BTC基金ETF（BBIT）在瑞士SIX上市；11月德银机构数字资产托管已推出。两项均属欧洲市场的产品与托管渠道扩展，不等于已形成大规模新增净买入。来源：https://www.globenewswire.com/news-release/2026/11/27/3411152/0/en/bit-asset-management-introduces-switzerland-s-first-spot-bitcoin-etf-on-six-swiss-exchange.html https://corporates.db.com/more/latest-news/deutsche-bank-launches-digital-asset-custody-solution-for-institutional-and-corporate-clients",
+    "policy_one_liner": "Clarity Act 本届整体通过希望仍低。Lummis 建议监管部门借用部分条文，未见参院重启表决；美国 BTC 储备法案已进入众院议程，拟长期锁定符合条件的持仓，仍未核到立法生效或新增购币；Trump Media 借助 BTC 抵押融资偿付票据，同时披露变现意向，未核到家族本人清仓；瑞银美国财富管理客户可经 Galaxy 将直接持有的加密资产转为现货 ETP 份额，已有持仓换形式，新增买盘待验证",
+    "opinion_one_liner": "本期看法分化。12 月 10 日 Garrett Jin 承认低估跌幅，从考虑分批买入转向持有现货、观察下方承接。12 月 3 日 Franklin Bi 改变此前看法，预计加密行业的安全升级将快过华尔街。CZ 持续买入，Peter Schiff 仍建议卖出。Galaxy 发现大量老币转入新地址，卖压有待核实。",
+    "verify_1_strategic_reserve": "11 月 24 日，H.R.8957 修订稿列入众院 Union Calendar 第 789 号。委员会报告提出符合条件的 BTC 至少持有 20 年。国会网页直连受限，已核 GPO 文本，尚无证据表明已完成两院立法或启动新增购买。 来源：https://www.govinfo.gov/content/pkg/BILLS-119hr8957rh/html/BILLS-119hr8957rh.htm https://www.govinfo.gov/content/pkg/CRPT-119hrpt894/html/CRPT-119hrpt894.htm",
+    "verify_2_trump_clearance": "12 月 1 日修订披露显示，Trump Media 已偿付 8.835 亿美元票据，约 4.5 亿美元来自以 BTC 担保的新融资，余款包括出售比特币相关证券所得。公司称未来会寻找机会把未抵押 BTC 变现以支持运营。尚未核实对应现货成交，更不能据此推断 Trump 家族个人清仓。 来源：https://www.sec.gov/Archives/edgar/data/1849635/000143774926038509/0001437749-26-038509.txt https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/0001437749-26-038691.txt",
+    "verify_3_institutional_entry": "12 月 8 日 Galaxy 宣布与 UBS 合作。符合资格的美国财富管理客户可向 Galaxy 关联方出借加密资产，偿还时可收取实物创设的现货 ETP 份额，包括 BTC 产品。机构渠道扩大，但既有资产转换未必带来新的现货需求。 来源：https://www.galaxy.com/newsroom/galaxy-announces-digital-asset-referral-program-for-ubs-clients-and-a-corporate-advisory-engagement",
     "verify_4_clarity_act": null,
-    "verify_4_clarity_passage_probability": "本期按30日窗口重新检索，未核到Clarity Act新的正式通过或表决记录，沿用此前偏谨慎判断，不编造通过概率。Congress.gov直读仍受阻；本周BTC储备法案H.R.8957的进展与Clarity Act是两项不同法案，不能交叉替代。来源：https://www.congress.gov/bill/119th-congress/house-bill/3633/all-actions",
+    "verify_4_clarity_passage_probability": "9 月 15 日参院就启动审议的程序表决为 49 票赞成、50 票反对，未达到所需 60 票。国会数据最新动作仍为同日提出复议动议。12 月 9 日 Lummis 表示 SEC、CFTC 可以吸收部分内容，完整框架仍需国会立法。对本届整案通过保持谨慎，不将部分条文的重启概率套到整案。 来源：https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint",
     "dat_announcements": [
+      {
+        "date": "2026-12-14",
+        "company": "Strategy",
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/0001193125-26-495265.txt",
+        "text": "购入500 BTC，均价47,590美元。共持853,500枚，累计均价75,392美元。美元储备36.8亿，另有现金8.474亿。",
+        "action": "buy"
+      },
+      {
+        "date": "2026-12-14",
+        "company": "Strive",
+        "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026078732/0001628280-26-078732.txt",
+        "text": "购入768 BTC，均价45,620美元，持仓44,310枚。已包含此前披露的667.85枚。",
+        "action": "buy"
+      },
+      {
+        "date": "2026-12-14",
+        "company": "Bitmine",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226056596/0001493152-26-056596.txt",
+        "text": "增持7,578 ETH，持仓6,109,405 ETH，单列以太坊财库。",
+        "action": "buy"
+      },
+      {
+        "date": "2026-12-07",
+        "company": "Strategy",
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/0001193125-26-488929.txt",
+        "text": "购入500 BTC，均价48,270美元，持仓升至853,000枚。",
+        "action": "buy"
+      },
+      {
+        "date": "2026-12-07",
+        "company": "Strive",
+        "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026077537/0001628280-26-077537.txt",
+        "text": "本次周报列示90 BTC，均价51,050美元。另行结算的667.85枚计入下一份披露。",
+        "action": "buy"
+      },
+      {
+        "date": "2026-12-07",
+        "company": "Bitmine",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226055522/0001493152-26-055522.txt",
+        "text": "增持8,623 ETH，持仓6,101,827 ETH，单列以太坊财库。",
+        "action": "buy"
+      },
+      {
+        "date": "2026-12-06",
+        "company": "Tether",
+        "url": "https://crypto.news/tether-equity-decline-bitcoin-liquidation-galaxy/",
+        "text": "外部观察。Galaxy 的 Alex Thorn 未见标记储备地址卖币证据。储备缓冲降至20亿至30亿美元只是估计，非公司鉴证。",
+        "action": "disclosure"
+      },
+      {
+        "date": "2026-12-04",
+        "company": "Metaplanet",
+        "url": "https://metaplanet.jp/disclosure-pdf/140120261204591921.pdf",
+        "text": "撤回年底持有10万BTC的目标。允许视资金和流动性需要分批出售，参考规模约为持仓的15%，未确认执行。",
+        "action": "disclosure"
+      },
+      {
+        "date": "2026-12-01",
+        "company": "Next Technology",
+        "url": "https://www.sec.gov/Archives/edgar/data/1784970/000121390026125441/0001213900-26-125441.txt",
+        "text": "11月29日再售约800 BTC，净得4,736万USDT。两次合计约1,300枚，公司披露余4,534枚。",
+        "action": "sell"
+      },
+      {
+        "date": "2026-12-01",
+        "company": "Trump Media",
+        "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038509/0001437749-26-038509.txt",
+        "text": "修订公告称已偿付8.835亿美元票据，其中约4.5亿靠BTC抵押融资。公司将寻求把未抵押的BTC变现。",
+        "action": "disclosure"
+      },
+      {
+        "date": "2026-11-30",
+        "company": "Strategy",
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/0001193125-26-480940.txt",
+        "text": "购入1,195 BTC，均价59,842美元。另用现金2.271亿美元回购STRC。",
+        "action": "buy"
+      },
+      {
+        "date": "2026-11-30",
+        "company": "Strive",
+        "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026076123/0001628280-26-076123.txt",
+        "text": "购入48 BTC，均价62,257美元。",
+        "action": "buy"
+      },
+      {
+        "date": "2026-11-30",
+        "company": "Bitmine",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226054588/0001493152-26-054588.txt",
+        "text": "增持7,640 ETH，持仓6,093,204 ETH，单列以太坊财库。",
+        "action": "buy"
+      },
+      {
+        "date": "2026-11-30",
+        "company": "MARA",
+        "url": "https://www.sec.gov/Archives/edgar/data/1507605/000095014226003169/0000950142-26-003169.txt",
+        "text": "披露收购 Long Ridge 及相关偿债资金部分来自出售比特币，未将此次公告重复计入新增卖币量。",
+        "action": "disclosure"
+      },
       {
         "date": "2026-11-25",
         "company": "Bit Digital",
         "text": "披露11/15—23卖出29,825 ETH，所得约5,000万美元全用于偿还Galaxy抵押借款。",
-        "url": "https://www.sec.gov/Archives/edgar/data/1710350/000121390026123836/ea031351201ex99-1.htm"
+        "url": "https://www.sec.gov/Archives/edgar/data/1710350/000121390026123836/ea031351201ex99-1.htm",
+        "action": "sell"
       },
       {
         "date": "2026-11-24",
         "company": "Next Technology",
-        "text": "披露11月21日售约500 BTC、净得2,922万USDT，持仓降至5,333枚，所得用于AI研发等。",
-        "url": "https://www.publicnow.com/view/BC4FD47DBB8F6874B6148DF52E88AB8CBC250B1B"
+        "text": "11月21日卖出约500 BTC，净得2,922万USDT，披露持仓5,333枚。",
+        "url": "https://www.sec.gov/Archives/edgar/data/1784970/000121390026123723/0001213900-26-123723.txt",
+        "action": "sell"
       },
       {
         "date": "2026-11-23",
         "company": "Strategy",
         "text": "披露上周买入457 BTC；截至11月22日持有851,305枚，累计成本642.30亿美元。",
-        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/0001193125-26-470961.txt"
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/0001193125-26-470961.txt",
+        "action": "buy"
       },
       {
         "date": "2026-11-23",
         "company": "Bitmine",
-        "text": "披露上周增持7,819 ETH，截至11月22日持有6,085,564 ETH；属于ETH财库，不混算BTC买入。",
-        "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226053668/ex99-1.htm"
+        "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226053668/0001493152-26-053668.txt",
+        "text": "增持7,819 ETH，持仓6,085,564 ETH，单列以太坊财库。",
+        "action": "buy"
       },
       {
         "date": "2026-11-16",
         "company": "Strategy",
         "text": "披露上周增持485 BTC；截至11月15日持有850,849枚，官方账本已核至本次检查。",
-        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/0001193125-26-462151.txt"
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/0001193125-26-462151.txt",
+        "action": "buy"
       },
       {
-        "date": "2026-11-13",
-        "company": "Metaplanet",
-        "text": "三季报披露季度内买入 11,000 BTC、卖出 10,000 BTC，净增 1,000 枚；9 月底持有 44,000 枚。",
-        "url": "https://metaplanet.jp/disclosure-pdf/140120261113579010.pdf"
-      },
-      {
-        "date": "2026-11-13",
-        "company": "Twenty One Capital",
-        "text": "公司披露 9 月底持有 43,514 BTC；4.865 亿美元可转债由约 16,116 BTC 担保。",
-        "url": "https://www.sec.gov/Archives/edgar/data/2070457/000162828026073571/twentyone-q3earningsshareh.htm"
-      },
-      {
-        "date": "2026-11-11",
-        "company": "Strategy",
-        "text": "MSCI 11 月指数复核将 Strategy 列入剔除名单，11 月 30 日收盘生效，影响股票被动配置。",
-        "url": "https://www.msci.com/eqb/gimi/stdindex/MSCI_Nov26_STPublicList.pdf"
-      },
-      {
-        "date": "2026-11-09",
-        "company": "Strategy",
-        "text": "披露上周以均价79,012美元买入1,036 BTC；截至11月8日持有850,364枚，累计均价75,456美元。",
-        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526452693/0001193125-26-452693.txt"
-      },
-      {
-        "date": "2026-11-09",
-        "company": "MARA",
-        "text": "季末后以均价约 81,039 美元卖出 13,597 BTC，所得约 11 亿美元，其中 7.5 亿美元用于偿还 BTC 抵押贷款。",
-        "url": "https://ir.mara.com/sec-filings/all-sec-filings/content/0001507605-26-000026/q326shareholderletter.htm"
-      },
-      {
-        "date": "2026-11-09",
-        "company": "Trump Media",
-        "text": "10-Q 披露债权人可选择 11 月 30 日要求公司按面值付现回购可转债，另加应计利息。",
-        "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926035884/djt20260930_10q.htm"
-      },
-      {
-        "date": "2026-11-06",
+        "date": "2026-11-16",
         "company": "Strive",
-        "text": "公布三季度买入 8,136 BTC，另于 10/1–30 买入 15,124 BTC。10 月数字包含此前逐笔公告，不叠加。",
-        "url": "https://investors.strive.com/news-events/news-releases/news-details/2026/Strive-Inc--Announces-Third-Quarter-2026-Financial-Results/default.aspx"
+        "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026074004/0001628280-26-074004.txt",
+        "text": "单周购入251 BTC，均价69,853美元。",
+        "action": "buy"
       },
       {
-        "date": "2026-11-05",
-        "company": "Keel（原Bitfarms）",
-        "text": "三季报披露Q3售2,520 BTC、所得1.92亿美元，已清空期初财库；不是11月28日新卖出。",
-        "url": "https://investor.bitfarms.com/news-releases/news-release-details/keel-infrastructure-reports-third-quarter-2026-results"
-      },
-      {
-        "date": "2026-11-04",
-        "company": "Riot",
-        "text": "前三季售20,264 BTC，9月底持仓2,418枚；主要用于数据中心建设，不能当作11月单日卖出",
-        "url": "https://www.riotplatforms.com/riot-platforms-reports-third-quarter-2026-financial-results-and-strategic-highlights/"
-      },
-      {
-        "date": "2026-11-03",
-        "company": "Block",
-        "text": "10-Q 披露三季度公司自有投资增持 120 BTC，9 月底持有 9,237 BTC，期末公允价值 7.72 亿美元。",
-        "url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026069524/xyz-20260930.htm"
-      },
-      {
-        "date": "2026-11-02",
-        "company": "Strategy",
-        "text": "公告上周买入811 BTC；截至11/1持仓849,327枚，单笔与持仓差额存在整数取整差",
-        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526442707/0001193125-26-442707.txt"
+        "date": "2026-11-16",
+        "company": "Bitmine",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226052063/0001493152-26-052063.txt",
+        "text": "增持7,653 ETH，持仓6,077,745 ETH，单列以太坊财库。",
+        "action": "buy"
       }
     ],
     "whale_buysell_news": [
       {
-        "date": "2026-11-22",
+        "date": "2026-12-07",
         "side": "买",
         "asset": "BTC",
-        "text": "Lookonchain将Abraxas提走17,597 BTC解读为低于6万美元逢低买入；本期已核官网详情，实际成交仍未获公司确认。",
-        "url": "https://www.lookonchain.com/feeds/83499"
+        "text": "CZ 自述此前约一个月几乎每日定投现货，不加杠杆、未卖出，未披露成交总量。",
+        "url": "https://x.com/cz_binance/status/2129991207699038610"
       }
     ],
     "whale_news": [],
     "news_items": [
       {
+        "factor": 11,
+        "date": "2026-12-09",
+        "title": "Lummis 建议监管部门参考 CLARITY 条文",
+        "summary": "Clarity Act 本届整体通过希望仍低。Lummis 建议监管部门借用部分条文，未见参院重启表决",
+        "url": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint"
+      },
+      {
+        "factor": 10,
+        "date": "2026-12-08",
+        "title": "UBS 与 Galaxy 推出现货 ETP 转换渠道",
+        "summary": "瑞银美国财富管理客户可经 Galaxy 将直接持有的加密资产转为现货 ETP 份额，已有持仓换形式，新增买盘待验证",
+        "url": "https://www.galaxy.com/newsroom/galaxy-announces-digital-asset-referral-program-for-ubs-clients-and-a-corporate-advisory-engagement"
+      },
+      {
         "factor": 9,
         "date": "2026-11-24",
-        "title": "BTC储备法案进入众院议程",
-        "summary": "BTC储备法案11月24日经修订报告并进入众院议程；属于程序推进，尚不能视为已立法或政府开始购币",
+        "title": "美国 BTC 储备法案进入众院议程",
+        "summary": "美国 BTC 储备法案已进入众院议程，拟长期锁定符合条件的持仓，仍未核到立法生效或新增购币",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8957rh/html/BILLS-119hr8957rh.htm"
       },
       {
         "factor": 10,
-        "date": "2026-11-27",
-        "title": "BBIT现货BTC基金ETF在SIX上市",
-        "summary": "发行方公告；产品上市不等于新增净资金流入。",
-        "url": "https://www.globenewswire.com/news-release/2026/11/27/3411152/0/en/bit-asset-management-introduces-switzerland-s-first-spot-bitcoin-etf-on-six-swiss-exchange.html"
-      },
-      {
-        "factor": 10,
-        "title": "Invesco Galaxy Bitcoin ETF  (BTCO)  (CIK 0001855781) — 8-K",
-        "date": "2026-11-12",
-        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001855781&type=8-K",
-        "summary": "SEC 8-K filing by Invesco Galaxy Bitcoin ETF  (BTCO)  (CIK 0001855781)",
+        "title": "VS Trust  (SVIX, UVIX)  (CIK 0001793497) — S-1/A",
+        "date": "2026-12-02",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001793497&type=S-1/A",
+        "summary": "SEC S-1/A filing by VS Trust  (SVIX, UVIX)  (CIK 0001793497)",
         "source_auto": true
       },
       {
         "factor": 10,
-        "title": "Canary Staked INJ ETF  (CIK 0002073616) — S-1/A",
-        "date": "2026-11-02",
-        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002073616&type=S-1/A",
-        "summary": "SEC S-1/A filing by Canary Staked INJ ETF  (CIK 0002073616)",
+        "title": "Trump Media & Technology Group Corp.  (DJT, DJTWW)  (CIK 0001849635) — 8-K",
+        "date": "2026-12-02",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001849635&type=8-K",
+        "summary": "SEC 8-K filing by Trump Media & Technology Group Corp.  (DJT, DJTWW)  (CIK 0001849635)",
         "source_auto": true
       },
       {
         "factor": 10,
-        "title": "Invesco Galaxy Solana ETF  (QSOL)  (CIK 0002074409) — 8-K",
-        "date": "2026-11-12",
-        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002074409&type=8-K",
-        "summary": "SEC 8-K filing by Invesco Galaxy Solana ETF  (QSOL)  (CIK 0002074409)",
+        "title": "Fidelity NEAR Fund  (CIK 0002166606) — S-1",
+        "date": "2026-12-04",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002166606&type=S-1",
+        "summary": "SEC S-1 filing by Fidelity NEAR Fund  (CIK 0002166606)",
+        "source_auto": true
+      },
+      {
+        "factor": 10,
+        "title": "Fidelity Hyperliquid Fund  (CIK 0002166612) — S-1",
+        "date": "2026-12-04",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002166612&type=S-1",
+        "summary": "SEC S-1 filing by Fidelity Hyperliquid Fund  (CIK 0002166612)",
+        "source_auto": true
+      },
+      {
+        "factor": 10,
+        "title": "Bitwise Zcash ETF  (CIK 0002152975) — S-1",
+        "date": "2026-11-17",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002152975&type=S-1",
+        "summary": "SEC S-1 filing by Bitwise Zcash ETF  (CIK 0002152975)",
         "source_auto": true
       }
     ],
     "legislation_milestones": [
       {
-        "label": "House 通过",
+        "label": "众院通过（294 对 134）",
         "date": "2025-07-17",
-        "state": "done",
-        "detail": "On passage Passed by the Yeas and Nays: 294 - 134 (Roll no. 199). (text of amendment in the nature of a substitute: CR H3373-3397)"
+        "state": "done"
       },
       {
-        "label": "Senate 收到 + 转 Banking 委员会",
+        "label": "转参院银行委员会",
         "date": "2025-09-18",
-        "state": "done",
-        "detail": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs."
+        "state": "done"
       },
       {
-        "label": "Senate Banking 报告",
-        "date": "2026-05-14",
-        "state": "done",
-        "detail": "Committee on Banking, Housing, and Urban Affairs. Ordered to be reported with an amendment in the nature of a substitute favorably."
-      },
-      {
-        "label": "Senate Banking 报告",
+        "label": "参院委员会报告修订稿",
         "date": "2026-06-01",
-        "state": "done",
-        "detail": "Committee on Banking, Housing, and Urban Affairs. Reported by Senator Scott SC, with an amendment in the nature of a substitute. Without wri"
+        "state": "done"
       },
       {
-        "label": "Senate Banking 投票",
-        "date": "TBD",
-        "state": "active",
-        "detail": null
+        "label": "参院程序表决未通过（49 对 50），提出复议动议",
+        "date": "2026-09-15",
+        "state": "active"
       },
       {
-        "label": "Senate 全院投票",
-        "date": "TBD",
-        "state": "pending",
-        "detail": null
+        "label": "参院通过",
+        "date": "待定",
+        "state": "pending"
       },
       {
         "label": "总统签署",
-        "date": "TBD",
-        "state": "pending",
-        "detail": null
+        "date": "待定",
+        "state": "pending"
       }
     ],
     "legislation_summary": null,
@@ -213,77 +277,100 @@
         "name": "币圈老鸟，一般倾向看多",
         "badge_class": "bullish",
         "color": "#22c55e",
-        "count": 8,
+        "count": 9,
         "total": 12,
         "people": [
           {
             "name": "CZ",
             "org": "Binance",
-            "date": "2026-11-28",
+            "date": "2026-12-07",
             "source": "https://x.com/cz_binance",
-            "source_url": "https://www.thenationalnews.com/future/technology/2026/11/28/binance-changpeng-zhao-blockchain-week-netflix-the-altruists/",
+            "source_url": "https://x.com/cz_binance/status/2129991207699038610",
             "sources": [],
-            "summary": "CZ 在币安区块链周承认团队和生态此前对安全有所松懈，警告 AI 可能令未来6—12个月的攻击风险上升，并提出跨行业安全联盟。重点由上期讨论跌价原因转向安全治理；这是本人判断，未给币价目标。",
+            "summary": "CZ 自述过去约一个月几乎每天定投 BTC，只买现货、未加杠杆、没有卖出，手上的稳定币已经用完。未披露数量或成本。",
             "has_update": true
           },
           {
             "name": "Star Xu",
             "org": "OKX",
-            "date": "2026-11-27",
+            "date": "2026-12-11",
             "source": "https://x.com/star_okx",
-            "source_url": "https://www.tokenpost.com/news/technology/63908",
+            "source_url": "https://x.com/star_okx/status/2131182424726086092",
             "sources": [],
-            "summary": "徐明星否认 OKX 遭攻击损失逾20亿美元的传闻，称链上交易可公开核验，并表示会继续强化安全系统。报告保留为公司负责人回应，不把未经证实的传闻记成实际损失。",
+            "summary": "徐明星主张现在就准备比特币密码升级，因为开发者、矿工、钱包和交易所协调需要时间。他正与 Adam Back 商谈 OKX 提供资金和工程支持，尚未承诺金额。",
             "has_update": true
           },
           {
             "name": "Vitalik Buterin",
             "org": "Ethereum",
-            "date": "2026-11-26",
+            "date": "2026-12-14",
             "source": "https://x.com/VitalikButerin",
-            "source_url": "https://vitalik.eth.link/general/2026/11/26/a_shallow_dive_into_open-source_chip_design.html",
-            "sources": [],
-            "summary": "本人新文讨论开源芯片与硬件验证：可检查设计不等于每名消费者都能验证实际芯片，物理检查和供应链仍有成本与局限。这是安全基础设施观点，未给出 ETH 价格目标。",
+            "source_url": "https://x.com/VitalikButerin/status/2132623515660779926",
+            "sources": [
+              {
+                "url": "https://x.com/VitalikButerin/status/2132623515660779926",
+                "title": "Vitalik 本人 X · 安全目标",
+                "date": "2026-12-14"
+              },
+              {
+                "url": "https://x.com/VitalikButerin/status/2132091765842972908",
+                "title": "Vitalik 本人 X · 持仓",
+                "date": "2026-12-13"
+              }
+            ],
+            "summary": "Vitalik 称若以太坊因 AI 安全危机失效，他的个人净资产会损失约九成，但他不卖。次日提议把以太坊安全目标定为 160 位，减少未来频繁调整对应用的影响。",
             "has_update": true
           },
           {
             "name": "Brad Garlinghouse",
             "org": "Ripple",
-            "date": "2026-11-19",
+            "date": "2026-12-03",
             "source": "https://x.com/bgarlinghouse",
-            "source_url": "https://news.bitcoin.com/featured/ripple-ceo-sees-room-for-crypto-rally-as-xrp-trades-below-1/",
+            "source_url": "https://x.com/bgarlinghouse/status/2128639787938492692",
             "sources": [],
-            "summary": "11月19日 CNBC 访谈中，Garlinghouse 将部分抛售解释为资金转去认购 Anthropic IPO，并预期上市后加密市场可能反弹，援引 SpaceX 上市后的经历。11月22日为报道日；资金轮动原因和反弹前景属于其判断。",
+            "summary": "Garlinghouse 认为量子风险真实且波及多个行业。Ripple 今年一直在测试 XRPL 防护升级，近期决定加速推进。",
             "has_update": true
           },
           {
             "name": "Garrett Jin",
             "org": "前 BitForex CEO / Hyperliquid 大户",
-            "date": "2026-11-27",
+            "date": "2026-12-10",
             "source": "https://x.com/GarrettBullish",
-            "source_url": "https://www.garrettsignal.com/p/weekly-signal-playbook-nov-27-2026",
+            "source_url": "https://www.garrettsignal.com/p/weekly-signal-playbook-dec-10-2026",
             "sources": [],
-            "summary": "⚠️ 待核实：仅核公开文章节选、未核付费全文。相比上周等待，Garrett 转为愿在约6万美元附近分批买入 BTC 现货，仍将市场定义为区间震荡；使用杠杆前要先看到本次反弹守住。",
+            "summary": "⚠️ 待核实。仅核到公开节选，未核付费全文。Garrett 承认低估了连环清算的冲击。此前考虑在 6 万美元附近分批买入，跌破 55,130 美元后重新评估。12 月 10 日愿在约 4.77 万美元持有现货，观察回踩 4.4 万至 4.5 万美元是否再有承接。",
             "has_update": true
           },
           {
             "name": "Tom Lee",
             "org": "Fundstrat / Bitmine",
-            "date": "2026-11-23",
+            "date": "2026-12-14",
             "source": "https://x.com/fundstrat",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226053668/ex99-1.htm",
-            "sources": [],
-            "summary": "Lee 继续看多 ETH，称自公司转型以来 ETH 年化供给增长0.90%、BTC为0.82%，据此主张两者均有“硬通货”属性。公司自报上周增持7,819 ETH，截至11月22日持有6,085,564 ETH；供给增速比较不等于回报保证。",
+            "source_url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-109-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-9-5-billion-302966282.html",
+            "sources": [
+              {
+                "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-109-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-9-5-billion-302966282.html",
+                "title": "Bitmine 公司公告 · Tom Lee",
+                "date": "2026-12-14"
+              },
+              {
+                "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226056596/0001493152-26-056596.txt",
+                "title": "SEC · ETH 增持",
+                "date": "2026-12-14"
+              }
+            ],
+            "summary": "Tom Lee 认为行业已进入战时状态，预计加密行业应对 AI 和量子风险的准备会领先许多其他行业。Bitmine 上周增持 7,578 ETH，同时回购约 1.21 亿美元自家股票。",
             "has_update": true
           },
           {
             "name": "Joseph Chalom",
-            "org": "SharpLink Gaming（前 BlackRock）",
-            "date": "—",
-            "source": "—",
-            "source_url": "https://x.com/joechalom",
-            "summary": "本周无更新",
-            "has_update": false
+            "org": "SharpLink",
+            "date": "2026-12-14",
+            "source": "https://x.com/joechalom",
+            "source_url": "https://x.com/joechalom/status/2132592283912483137",
+            "sources": [],
+            "summary": "Chalom 认为以太坊仍有利好因素，需要把投资视野放到下个季度以后。这条发言没有给出目标价或增持量。",
+            "has_update": true
           },
           {
             "name": "Peter Thiel",
@@ -297,27 +384,38 @@
           {
             "name": "Matt Hougan",
             "org": "Bitwise CIO",
-            "date": "2026-11-17",
+            "date": "2026-12-14",
             "source": "https://x.com/Matt_Hougan",
-            "source_url": "https://experts.bitwiseinvestments.com/cio-memos/market-update-whats-behind-the-swoon",
-            "sources": [],
-            "summary": "延续11月17日已核观点：Hougan 将跌势主要归于 CPI 后的利率和流动性冲击，认为加息预期与去杠杆已释放较多压力，因此谨慎乐观，但不保证立即反弹。官网截至本次检查未见更新的 CIO 市场短评。",
+            "source_url": "https://x.com/Matt_Hougan/status/2132573568487592022",
+            "sources": [
+              {
+                "url": "https://x.com/Matt_Hougan/status/2132573568487592022",
+                "title": "Hougan 本人 X",
+                "date": "2026-12-14"
+              },
+              {
+                "url": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
+                "title": "The Block 访谈报道",
+                "date": "2026-12-10"
+              }
+            ],
+            "summary": "Hougan 认为区块链过去曾在运行中完成重大升级。若主要网络未来 6 至 12 个月完成抗量子升级，他认为加密市场有机会再创新高。这个判断取决于升级进度。",
             "has_update": true
           },
           {
             "name": "VanEck",
             "org": "数字资产研究 · Matthew Sigel；有 BTC 敞口背景",
-            "date": "2026-11-20",
+            "date": "2026-12-04",
             "source": "https://x.com/matthew_sigel",
-            "source_url": "https://www.vaneck.com/us/en/insights/digital-assets",
+            "source_url": "https://www.vaneck.com/us/en/insights/blogs/digital-assets/matthew-sigel-is-bitcoins-ai-cryptography-scare-warranted/",
             "sources": [
               {
-                "date": "2026-11-20",
-                "title": "官网研究摘要 · Patrick Bush",
-                "url": "https://www.vaneck.com/us/en/insights/digital-assets"
+                "url": "https://www.vaneck.com/us/en/insights/blogs/digital-assets/matthew-sigel-is-bitcoins-ai-cryptography-scare-warranted/",
+                "title": "官网研究 · Matthew Sigel",
+                "date": "2026-12-04"
               }
             ],
-            "summary": "⚠️ 待核实：仅核官网文章列表摘要、未核完整正文。Patrick Bush 的 DAT 研究提醒，高管薪酬、内部人交易和薄弱的股东约束会增加隐性成本；相较此前矿企观点，本次增加公司治理风险观察，不能据此判定 BTC/ETH 价格转向。适用于持有 DAT 股票；机构有 BTC 敞口背景。",
+            "summary": "VanEck 官网研究认为，AI 加快了密码研究，留给升级的时间缩短，但尚未看到未来 6 至 18 个月的直接威胁。若 AI 进步加速或迁移延误，风险会提高。上期关注 DAT 治理，本期转向协议安全。机构有 BTC 敞口。",
             "has_update": true
           },
           {
@@ -377,11 +475,11 @@
           {
             "name": "Peter Schiff",
             "org": "Euro Pacific",
-            "date": "2026-11-28",
+            "date": "2026-12-08",
             "source": "https://x.com/PeterSchiff",
-            "source_url": "https://economictimes.indiatimes.com/world/us/peter-schiff-says-bitcoin-and-ethereum-are-breaking-down-again-warns-crypto-investors-have-lots-of-reasons-to-sell-as-december-risks-mount/articleshow/136252117.cms",
+            "source_url": "https://x.com/PeterSchiff/status/2130125865648623906",
             "sources": [],
-            "summary": "Schiff 继续看空 BTC 和 ETH，认为避险交易、黑客风险和政治环境变化构成卖出理由，并警告周末可能再承压。本期采用11月28日新发言，上期“11月23日 ETH 到1,000美元”的预测已过期，不再作为未来情景。",
+            "summary": "Schiff 继续主张卖出。他认为从 12.6 万美元跌至 4.7 万美元不足以证明便宜，理由是他仍否定比特币的内在价值。",
             "has_update": true
           },
           {
@@ -399,7 +497,7 @@
         "name": "对冲基金，一般中性偏多",
         "badge_class": "hedge",
         "color": "#a855f7",
-        "count": 2,
+        "count": 3,
         "total": 5,
         "people": [
           {
@@ -414,31 +512,48 @@
           {
             "name": "Galaxy Digital",
             "org": "Galaxy Research",
-            "date": "2026-11-25",
+            "date": "2026-12-15",
             "source": "https://x.com/galaxyhq",
-            "source_url": "https://www.galaxy.com/insights/research/bitcoin-bear-market-7-weekly-losses-50-week-moving-average-break-2026",
-            "sources": [],
-            "summary": "Galaxy 明确撤回“熊市已于六月结束”的判断，因价格跌回50周均线下并创盘中新低。将日收盘58,525美元作为进一步下探的观察线；历史破位类比给出更深回撤情景，但样本仅少数周期，不是确定目标价。该文主要数据截至11月22日。",
+            "source_url": "https://x.com/glxyresearch/status/2132819245859815903",
+            "sources": [
+              {
+                "url": "https://x.com/glxyresearch/status/2132819245859815903",
+                "title": "Galaxy Research · 老币异动",
+                "date": "2026-12-15"
+              },
+              {
+                "url": "https://www.galaxy.com/insights/research/bitcoin-post-quantum-address-migration",
+                "title": "Galaxy · 地址迁移研究",
+                "date": "2026-12-11"
+              },
+              {
+                "url": "https://www.galaxy.com/insights/research/bitcoin-ai-regulation-defi-resilience",
+                "title": "Galaxy · 12 月 11 日周报",
+                "date": "2026-12-11"
+              }
+            ],
+            "summary": "Galaxy 统计截至 12 月 14 日的 30 天内，休眠至少 15 年的 23,100 枚 BTC 出现转移。此前五个主体合计迁移至少 604,431 枚 BTC，多数转向新地址。两组统计可能重叠，老币移动不能直接当作卖出。",
             "has_update": true
           },
           {
             "name": "Mike Novogratz",
             "org": "Galaxy Digital",
-            "date": "2026-11-17",
+            "date": "2026-12-08",
             "source": "https://x.com/novogratz",
-            "source_url": "https://www.benzinga.com/crypto/cryptocurrency/26/11/63376268/anthony-scaramucci-asks-mike-novogratz-if-bitcoin-can-reclaim-90000-by-year-end-heres-what-galaxy-digital-ceo-said",
+            "source_url": "https://x.com/novogratz/status/2130330819420172722",
             "sources": [],
-            "summary": "⚠️ 待核实：仅互联网搜索摘要、未核全文。11月17日 Novogratz 下调 BTC 年底重回9万美元的可能性，认为利率上升及美元吸引力构成压力；本期转载未形成可核实的新发言，保留原日期。",
+            "summary": "Novogratz 把社区正在推进升级视作比特币韧性的体现，未给出反弹时间或价格目标。",
             "has_update": true
           },
           {
             "name": "DRW Trading",
-            "org": "Don Wilson 公司号",
-            "date": "—",
-            "source": "—",
-            "source_url": "https://x.com/DRWTrading",
-            "summary": "本周无更新",
-            "has_update": false
+            "org": "DRW / Cumberland",
+            "date": "2026-12-13",
+            "source": "https://x.com/DRWTrading",
+            "source_url": "https://www.alearesearch.io/podcast-digest/the-rollup/don-wilson-trillions-of-dollars-in-tokenized-assets-are-coming-by-2030-trillion-thesis",
+            "sources": [],
+            "summary": "⚠️ 待核实。仅核到访谈摘要，未核完整访谈。据 Alea 对 The Rollup 访谈的整理，Don Wilson 更看好链上抵押品调拨和即时结算，认为公开交易数据和抢跑风险仍限制受监管市场采用链上撮合。",
+            "has_update": true
           },
           {
             "name": "Jason Huang",
@@ -461,23 +576,58 @@
           {
             "url": "https://news.google.com/rss/search?q=Franklin+Bi+Pantera+bitcoin+whales+onchain+flows+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
             "title": "Franklin Bi Pantera bitcoin whales onchain flows",
-            "date": "2026-11-29",
+            "date": "2026-12-15",
             "snippet": "RSS独立查询：0条窗口内结果；结果另存rss-results.json，语义筛选后才入观点。",
             "kind": "search_receipt"
           },
           {
             "url": "https://news.google.com/rss/search?q=Franklin+Bi+Pantera+blockchain+BTC+ETH+ecosystem+strategy+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
             "title": "Franklin Bi Pantera blockchain BTC ETH ecosystem strategy",
-            "date": "2026-11-29",
+            "date": "2026-12-15",
             "snippet": "RSS独立查询：0条窗口内结果；结果另存rss-results.json，语义筛选后才入观点。",
             "kind": "search_receipt"
+          },
+          {
+            "url": "https://x.com/FranklinBi/status/2129997020912123937",
+            "title": "Franklin Bi 本人 X",
+            "date": "2026-12-07",
+            "snippet": "i/status/2129997020912123937 2026-12-15T13:37:07.813168+00:00 Franklin Bi on X: \"\"It seems counter-intuitive, but the quantum crisis will magnify the gravitational pull of a select few blockchains.\" increasingly true.\" / X Post Log in Sign up Post Log in Sign up Franklin Bi on X: \"\"It seems counter-intuitive, but the quantum crisis will magnify the gravitational pull of a select few blockchains.\" increasingly true.\" Conversation Franklin Bi @FranklinBi \"It seems counter-intuitive, but the quantum crisis will magnify the gravitational pull of a select few blockchains. \" increasingly true. Franklin Bi @FranklinBi Jan 23 The post-quantum race begins. My prediction: People are over-estimating ho",
+            "kind": "verified_source"
+          },
+          {
+            "url": "https://x.com/FranklinBi/status/2128587417368338608",
+            "title": "Franklin Bi 本人 X · 判断变化",
+            "date": "2026-12-03",
+            "snippet": "atus/2128587417368338608 2026-12-15T13:37:07.646074+00:00 Franklin Bi on X: \"second-order effects of the Cryptography Crisis that I'm thinking about: crypto will move faster than Wall Street. this wasn't true a month ago. bank CISOs & their vendors started testing PQC transition 2-3 years ago (eg BIS Project Leap). but that head start is mainly in stand… / X Post Log in Sign up Post Log in Sign up Franklin Bi on X: \"second-order effects of the Cryptography Crisis that I'm thinking about: crypto will move faster than Wall Street. this wasn't true a month ago. bank CISOs & their vendors started testing PQC transition 2-3 years ago (eg BIS Project Leap). but that head start is mainly in standar",
+            "kind": "verified_source"
+          },
+          {
+            "url": "https://x.com/FranklinBi/status/2128587417368338608",
+            "title": "地址轮换提醒",
+            "date": "2026-12-03",
+            "snippet": " patient is exposed the day its scheme breaks. \"urgent quantum wallet upgrade\" will be the phishing line of 2027. prepare for a year of false alarms. routine exchange key rotations will look like thefts onchain. false positives & real crises will constantly mix in the news. signals that matter: a smaller elliptic curve is broken cheaply in public, the NSA naming algorithms. there is a new PQAI prize that is very much worth winning. for the networks that can upgrade their own math in public, they can become the reference ledgers and safe havens for the rest of finance.\" Conversation Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple ",
+            "kind": "verified_source"
           }
         ],
-        "has_update": false,
-        "checked_at": "2026-11-29",
-        "date": "2026-11-29",
-        "source_url": null,
-        "summary": "本期逐人检索未核到可采用的14日内新观点；X直读受限，不代表本人没有发言。"
+        "has_update": true,
+        "checked_at": "2026-12-15",
+        "date": "2026-12-07",
+        "source_url": "https://x.com/FranklinBi/status/2129997020912123937",
+        "summary": "Franklin Bi 改变了一个月前对升级速度的看法，预计加密行业可能快过华尔街，少数能迅速完成迁移的区块链会更有吸引力。",
+        "sources": [
+          {
+            "url": "https://x.com/FranklinBi/status/2129997020912123937",
+            "title": "Franklin Bi 本人 X",
+            "date": "2026-12-07"
+          },
+          {
+            "url": "https://x.com/FranklinBi/status/2128587417368338608",
+            "title": "Franklin Bi 本人 X · 判断变化",
+            "date": "2026-12-03"
+          }
+        ],
+        "whale_summary": "他提醒，交易所例行轮换密钥可能被外界误读为资产被盗。",
+        "market_summary": "Franklin Bi 改变了一个月前对升级速度的看法，预计加密行业可能快过华尔街，少数能迅速完成迁移的区块链会更有吸引力。"
       },
       {
         "name": "Parker Lewis",
@@ -487,23 +637,32 @@
           {
             "url": "https://news.google.com/rss/search?q=Parker+Lewis+Unchained+bitcoin+whales+analysis+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
             "title": "Parker Lewis Unchained bitcoin whales analysis",
-            "date": "2026-11-29",
+            "date": "2026-12-15",
             "snippet": "RSS独立查询：0条窗口内结果；结果另存rss-results.json，语义筛选后才入观点。",
             "kind": "search_receipt"
           },
           {
             "url": "https://news.google.com/rss/search?q=Parker+Lewis+Unchained+bitcoin+ethereum+strategy+market+view+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
             "title": "Parker Lewis Unchained bitcoin ethereum strategy market view",
-            "date": "2026-11-29",
+            "date": "2026-12-15",
             "snippet": "RSS独立查询：0条窗口内结果；结果另存rss-results.json，语义筛选后才入观点。",
             "kind": "search_receipt"
+          },
+          {
+            "url": "https://x.com/parkeralewis/status/2132602762047443409",
+            "title": "Parker Lewis 本人 X",
+            "date": "2026-12-14",
+            "snippet": "m is insecure. The fiat system will always be insecure and value accrues to bitcoin as the network becomes more useful as money. This our solution to P2P payments in bitcoin, now out of beta for all to download. Sending bitcoin to peers has forever sucked. No more!\" / X Post Log in Sign up Post Log in Sign up Parker Lewis on X: \"The fiat system is insecure. The fiat system will always be insecure and value accrues to bitcoin as the network becomes more useful as money. This our solution to P2P payments in bitcoin, now out of beta for all to download. Sending bitcoin to peers has forever sucked. No more!\" Conversation Parker Lewis @parkeralewis The fiat system is insecure. The fiat system wil",
+            "kind": "verified_source"
           }
         ],
-        "has_update": false,
-        "checked_at": "2026-11-29",
-        "date": "2026-11-29",
-        "source_url": null,
-        "summary": "本期逐人检索未核到可采用的14日内新观点；X直读受限，不代表本人没有发言。"
+        "has_update": true,
+        "checked_at": "2026-12-15",
+        "date": "2026-12-14",
+        "source_url": "https://x.com/parkeralewis/status/2132602762047443409",
+        "summary": "Lewis 认为比特币的货币用途越广，网络价值越高，并以面向大众开放的点对点支付产品为例。",
+        "whale_summary": "本期未核到具名大户买卖。",
+        "market_summary": "Lewis 认为比特币的货币用途越广，网络价值越高，并以面向大众开放的点对点支付产品为例。"
       },
       {
         "name": "James Check (Checkmate)",
@@ -513,32 +672,51 @@
           {
             "url": "https://news.google.com/rss/search?q=James+Check+Checkmate+bitcoin+whales+onchain+LTH+STH+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
             "title": "James Check Checkmate bitcoin whales onchain LTH STH",
-            "date": "2026-11-29",
+            "date": "2026-12-15",
             "snippet": "RSS独立查询：0条窗口内结果；结果另存rss-results.json，语义筛选后才入观点。",
             "kind": "search_receipt"
           },
           {
             "url": "https://news.google.com/rss/search?q=James+Check+Checkmate+bitcoin+ethereum+market+analysis+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
             "title": "James Check Checkmate bitcoin ethereum market analysis",
-            "date": "2026-11-29",
+            "date": "2026-12-15",
             "snippet": "RSS独立查询：0条窗口内结果；结果另存rss-results.json，语义筛选后才入观点。",
             "kind": "search_receipt"
           },
           {
-            "url": "https://newsletter.checkonchain.com/p/pain-review",
-            "title": "James Check (Checkmate) 本期原文",
-            "date": "2026-11-25",
-            "snippet": "Pain Review, Nov 25 2026. Focus on financial pain Bitcoin holders currently experience; consistently high signal readings during bear markets. The conference views ranged from diabolically bearish to strongly optimistic. Video and summary for paid subscribers.",
+            "url": "https://newsletter.checkonchain.com/p/bitcoins-manhattan-project",
+            "title": "Checkonchain · 公开节选",
+            "date": "2026-12-14",
+            "snippet": "nterests at heart. On the other hand, they are also the ones with the most to lose should these rumours be true (imagine the secrets…). We still have no confirmation of any cryptographic break . Some folks are waiting for proof before we act. Others take a risk management approach and deem it appropriate to mitigate risks which carry catastrophic consequences even on incomplete information. Making ANY change to Bitcoin is a laborious and challenging process as is. Implementing an entirely new cryptographic signature scheme, in a vague and adversarial information environment, where time is both of the essence, but also maybe against us…amounts to a genuine Manhattan Project for Bitcoin. The l",
+            "kind": "verified_source"
+          },
+          {
+            "url": "https://newsletter.checkonchain.com/p/early-migration",
+            "title": "Early Migration · 公开节选",
+            "date": "2026-12-11",
+            "snippet": " SHRINCS hash-based signatures, and prototype hardware wallets signing these post-quantum signatures. All within the span of a week! At the same time multiple exchanges and several OGs holding ancient coins have started migrating hundreds of thousands of coins into new addresses which do not have exposed public keys . Price may be miserable, but the decentralised organism that is Bitcoin is very much alive and well under the hood. In today’s post I will share my thinking around these topics, present my view of where Bitcoin is trading from a market perspective, and talk through the impact of this mass migration of coins. Become a Premium subscriber to access today’s Video Update (Audio-only ",
             "kind": "verified_source"
           }
         ],
         "has_update": true,
-        "checked_at": "2026-11-29",
-        "date": "2026-11-25",
-        "source_url": "https://newsletter.checkonchain.com/p/pain-review",
-        "summary": "⚠️ 待核实：仅核公开文章节选、未核付费正文及视频。Check 本期重点评估比特币持有者的财务痛苦和盈利指标，未在可见节选中给出确定底部价位。",
-        "whale_summary": "⚠️ 待核实：公开节选将持有者亏损和盈利状态列为熊市高信息量指标；未披露可归属鲸鱼的新增交易数量。",
-        "market_summary": "本期复盘极度悲观与强烈乐观并存的市场观点；付费视频结论未核，不推断他已确认底部。"
+        "checked_at": "2026-12-15",
+        "date": "2026-12-14",
+        "source_url": "https://newsletter.checkonchain.com/p/bitcoins-manhattan-project",
+        "summary": "⚠️ 待核实。仅核到公开节选，未核付费全文。Check 指出尚未证实密码体系被破解，讨论了在信息不完整、潜在损失巨大的情况下提前防范的理由。",
+        "sources": [
+          {
+            "url": "https://newsletter.checkonchain.com/p/bitcoins-manhattan-project",
+            "title": "Checkonchain · 公开节选",
+            "date": "2026-12-14"
+          },
+          {
+            "url": "https://newsletter.checkonchain.com/p/early-migration",
+            "title": "Early Migration · 公开节选",
+            "date": "2026-12-11"
+          }
+        ],
+        "whale_summary": "12 月 11 日的公开节选称，多家交易所与早期持有人正在将数十万枚 BTC 迁往新地址。",
+        "market_summary": "⚠️ 待核实。仅核到公开节选，未核付费全文。Check 指出尚未证实密码体系被破解，讨论了在信息不完整、潜在损失巨大的情况下提前防范的理由。"
       },
       {
         "name": "Arkham Intelligence",
@@ -548,106 +726,88 @@
           {
             "url": "https://news.google.com/rss/search?q=Arkham+Intelligence+bitcoin+whale+movements+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
             "title": "Arkham Intelligence bitcoin whale movements",
-            "date": "2026-11-29",
+            "date": "2026-12-15",
             "snippet": "RSS独立查询：7条窗口内结果；结果另存rss-results.json，语义筛选后才入观点。",
             "kind": "search_receipt"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdHI3Tm5RVFN5MXdvYkc1Y1lnbk0zMWxUNFR6Z0NVM1N2SjBhbWxUU1hDeDJ6VV9QbU51Y3Z4U3B5V25mU0UtY3lSZFdMSkhnMk5hRDNHSnJIeG9TVnBoakVYSDJLeUhJdkFRc29nZUFncjBfNFBVWWlCN1htU2ZlRGhkOA?oc=5",
-            "title": "Crypto Alerts: How To Track Whale Activity And Big Transfers - Arkham",
-            "date": "2026-11-16",
-            "snippet": "Crypto Alerts: How To Track Whale Activity And Big Transfers - Arkham",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcmp5X0RZWjdVRm9HdnJHbkFmNzJGVGROVGZ0WDViTnhoWk5qbE52elBnbFdVTm1NaFhxRzVBMklLcTQ0T3ZMblU0OXBYRmVBQWVwVlROQVAtb2l6bnRacmJsSG8weWFBYkN6U05iZGN1YVh5RGhnLVpfa3ZyeUlxT0hvRWxXb3RyZGxvWUxleno5OVZ6THBnQVlDakY?oc=5",
+            "title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up - Yahoo Finance",
+            "date": "2026-12-14",
+            "snippet": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up - Yahoo Finance",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBUnVLNWt0aEFKYk41MmFBWVZjNlQwdmJtUlZ2aWNZWGpObUh4dUs0VTlsc2MzTlFKYldONUZsLUVWb0ZZUWZreDZBenNSRy01a2NqanY2M1c?oc=5",
-            "title": "Bitcoin's Price Dip Attracts a Whale as Hedge Fund Scoops up $1B - Cryptonews.net",
-            "date": "2026-11-22",
-            "snippet": "Bitcoin's Price Dip Attracts a Whale as Hedge Fund Scoops up $1B - Cryptonews.net",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZXNQWTlySE1YWG5HX3pHaURrUmFkZzhaUVN1TlFtMzZVNkVHVFFzbEhWdHk1bm1MdDE2aS1Wa2ZrZG5CeVN0QTdkc3Z3NDVXVzdFWGJDV0h6SWJoSmlkSkNUclpjT24tT0JJWk4ya3BFSkw3R1BQSUpwSktDS2hCSTBKdWZldVpvaG1UQ1IzU3p5WVAzc1BvRHhoU2JJSFF1ZlNVVm5mdklDTkFlbHZvVTdlMzhWT0VKaU5ZaldaS3ZCdXdzTW9mZGFRNA?oc=5",
+            "title": "'Not Satoshi': Arkham Reveals Who Was Behind Recent Dormant Bitcoin Transfer - TradingView",
+            "date": "2026-12-05",
+            "snippet": "'Not Satoshi': Arkham Reveals Who Was Behind Recent Dormant Bitcoin Transfer - TradingView",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzBtZ1AtUVRXbVEtc1l1c09nWkc5SndHQnZuaHRkdmxwRGVIOEgtazJ4el9FWXhjdG9tWnRheDVsUzl3RmxsbXc3QVV2aTlpVU01T29sRFpYYkxldnB2dU9NRy05bTZzZllzMU51T3p1Znk5QWVDTnBieUVfc0I4MExxYjJmTjUzcm5fa0tRZEV2RkZHV2lYZ1AycjV5QlBmLW12UjU3bXRJc2J3cjdXNl9WUXQ1M050VFBiZEFBZw?oc=5",
-            "title": "Zcash Whale Wakes Up After 9 Years, Moves $11.39 Million To Kraken - TradingView",
-            "date": "2026-11-26",
-            "snippet": "Zcash Whale Wakes Up After 9 Years, Moves $11.39 Million To Kraken - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45VzZUcE9XVUNEWFBHR2cxLTB3YmoyNGE1T0EtdS1WU3lMTmY4VzJCUERnU1JsNDJSdEJGU1I2ZGVOV1pydF9kVEFQMGZ3bWIzc1BWU0stMTY4WUFmYl9uVTZfVzJGaHcyQ1pidUh0VVJMYWlvLUE?oc=5",
+            "title": "Bitcoin Whale Wakes After 13 Years, Moves $32.76 Million in BTC - BigGo Finance",
+            "date": "2026-12-14",
+            "snippet": "Bitcoin Whale Wakes After 13 Years, Moves $32.76 Million in BTC - BigGo Finance",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRmxuVHpDOTZlT2VBRWNJd0cxR0lNR3pDd045eEpCcUZmTHhlcVl5UTY5M0F4b2pyNmdwQWdDQ0RDR3doNGxsNUpOY1ZKamFoamE5NDJNdmtKRjFZM0QwN2ROLWtCdkc4MzB5UkdmbHZRTnEwejVmdHplUGdseERBQTZrNzEySF92bGh2UU5B?oc=5",
-            "title": "Bitcoin whales move $540M to exchanges as selling pressure mounts - Crypto News",
-            "date": "2026-11-18",
-            "snippet": "Bitcoin whales move $540M to exchanges as selling pressure mounts - Crypto News",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BMi1rSnluOUxzYkl4akY4dTFsRV9LTFBDV1JYdjlHaWlwMkVPdWpIMFFkTk1IR29mMUtzcXZad3hob0RhUXdkTHVVSmMzV1hHTmFGSHpGRHJ4NGNsa0N3UmhackdRSjRjak5F?oc=5",
+            "title": "Satoshi Wallet Moves 50 BTC From 2009: Is It Really Him? - BeInCrypto",
+            "date": "2026-12-05",
+            "snippet": "Satoshi Wallet Moves 50 BTC From 2009: Is It Really Him? - BeInCrypto",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUUc3eWVib1NFVHh5eklhTzhnbExMNjlJZS11QzJBWmhVZ19XUmRnQkdQNzA4VzJwbF9QX2kyc0loZ1YxQ3ZST1g5aFBaZDZWdTZZV05UNFYxVG9UT0dzZVNnaE9NblNQbndJWjB3dGRsckY0NC1Pd2RTM1NhLUFVWXg2MHNhemI1aWI4Ql83VTQzeloy?oc=5",
-            "title": "Bitget Hacker Moves Millions in BTC to New Wallets - On-Chain Data - Arkham",
-            "date": "2026-11-16",
-            "snippet": "Bitget Hacker Moves Millions in BTC to New Wallets - On-Chain Data - Arkham",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeGF0Rmg1cE5WUUxBWDFUNFFOZ0RMSS16NjdfSE8xZGdoeUdVREh6NlZfbDNSMXgzVmJBbGRUVUhhYVVGUVA4cERtenVwU1lVdk81NmtnRlpXTnY0NGFLZ2tVblJaejZLZWwtQlJCMGFfOHM3dERfa2s1LTNIYXBobHI1RXVNR3pIMUVHT0NTMzRQbmxTcEI3ckdveS1qUmpPdmFXcFRhdFZMS2o5Z3dLQUVvQjBsaFUxQWc4TnJnQ24zQnpLemk0azNrY29mT1Ez?oc=5",
+            "title": "Mt. Gox-Era Bitcoin Investor Moves 700 BTC After 13 Years as Value Surges 380x - TradingView",
+            "date": "2026-12-14",
+            "snippet": "Mt. Gox-Era Bitcoin Investor Moves 700 BTC After 13 Years as Value Surges 380x - TradingView",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE90OXNLczRzMHRabW1GdnpVNVpzX0QxSjdzTVZqcmFVSFFlQ3lEaHlaZmJHcXZBQkswSWV2RDdhYkpCblVNeng4dmotc2FLN3NkemF2ZUNtam5YRG9YM2hId1hRcw?oc=5",
-            "title": "How To Use A Blockchain Intelligence API - Arkham",
-            "date": "2026-11-20",
-            "snippet": "How To Use A Blockchain Intelligence API - Arkham",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVGhDZktONXRPd1RDVl9vVXJrM21xdWZONkpSWGZIZWhCWGJ6NGxDb3dpQTJ6cDRDWTJTbWYtS2VFU3VoeU04SHhfTF9BVXRYNEctdmRLX0s2dXdRZFEzUW1qeWplb3dtSmRlWFRrS2V5ZW1jSlBOUnhZcjJ3UGp4YlNMQW9NYXg1alVzME5tbG9xX1lf?oc=5",
+            "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase - Decrypt",
+            "date": "2026-12-10",
+            "snippet": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase - Decrypt",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96M2ktNUluUkE3OVJtUEJtZ2J3LVlGRTRfRFRvcTBuNmNIdm5xYmJnbXZ5ejZIalRkcW5UZlVzQ0QzTm91Y0tlY3NNRzZsZU9uVkowSnpVaFVEY21sWlhnbjBpUTBraEZaQ0t5T0xJNlQzUXlo0gF6QVVfeXFMTVRXSzJ4T0pvbEEySURaYWx0TTRnRGxRUHpJOGJ0cHc4SHB3MDZDWUtEZmdkamJoZjVQMGJEdU93TklWZkdhTkNoRjNFOW5kdlpzRFdCeVZZNXo0UTdYSU5lR09PMUtCWFA4dmU5TFNLOG84a2tEdnpDb2c?oc=5",
-            "title": "Binance SAFU Moves 7,500 Bitcoin In $500M USDC Reversal - Bitcoinist.com",
-            "date": "2026-11-28",
-            "snippet": "Binance SAFU Moves 7,500 Bitcoin In $500M USDC Reversal - Bitcoinist.com",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6enZ1RGFxZ0xidkJRTDJ6bmZjZkF5bl9SY2ZOb1RWUUpHR3psUGRPVUZTblduVVVTTDFHTFlKYlFwWTV3YnIxRzVwZnlXQmFUMmFYY2NZcU85bnlFWU1mTGdsLVhQaXQ4ZGR5ZjFoY1BFZw?oc=5",
+            "title": "Bitcoin whale transaction moves $185.85M after six years, but no sale is confirmed - The Cryptonomist",
+            "date": "2026-12-14",
+            "snippet": "Bitcoin whale transaction moves $185.85M after six years, but no sale is confirmed - The Cryptonomist",
             "kind": "rss_result"
           },
           {
             "url": "https://news.google.com/rss/search?q=Arkham+Intelligence+platform+features+ecosystem+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
             "title": "Arkham Intelligence platform features ecosystem",
-            "date": "2026-11-29",
+            "date": "2026-12-15",
             "snippet": "RSS独立查询：1条窗口内结果；结果另存rss-results.json，语义筛选后才入观点。",
             "kind": "search_receipt"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUFpGT0N2OVJKakY4WVZFTGlwMmVkUUVFanhDRG1Kc3YwdE9DVkFzT0dyTFFTZ3c4NGJqdVR1QVBCSTNiQlRuakowZTFhY0dtaEpacjhqZzFWUUNwcU9sRE5IenlKZ0NVbHdjSWlycjgxc1NjSXVWZ2dYWldMRDBNYkg1VV85dGxyZFE?oc=5",
-            "title": "Blockchain Analytics Explained: Collecting and Presenting On-Chain Data - Arkham",
-            "date": "2026-11-23",
-            "snippet": "Blockchain Analytics Explained: Collecting and Presenting On-Chain Data - Arkham",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9USVJES0NYTkZCRC1BOWNHX002eE4yeTJtdGF1OEd6MWE5RV9Za3EwT0F0Qjh1M3JlRmVZeHJDdkFKU3J2Nl9NampUU1VYbHRxX0NTTA?oc=5",
+            "title": "Power Protocol Review: Features, Utility, Governance, and Growth Potential - Crypto Economy",
+            "date": "2026-12-12",
+            "snippet": "Power Protocol Review: Features, Utility, Governance, and Growth Potential - Crypto Economy",
             "kind": "rss_result"
           },
           {
-            "url": "https://www.insigtx.com/en/news/binance-safu-wallet-transfers-out-7500-btc-approximately-447-550018/",
-            "title": "Arkham Intelligence 本期原文",
-            "date": "2026-11-28",
-            "snippet": "媒体转述 Arkham 监测到币安 SAFU 钱包转出7,500 BTC；币安原公告称是内部调拨，不能作为市场卖出。",
+            "url": "https://x.com/arkham/status/2131456284616728653",
+            "title": "Arkham 官方 X",
+            "date": "2026-12-11",
+            "snippet": "+00:00 Arkham on X: \"Quantum Vulnerable Bitcoin - Now on Arkham Arkham now tags potentially quantum-vulnerable Bitcoin addresses by script type: with 6 types of addresses, over 1,185,754,721 different addresses. If an address’s public key is exposed, the address has a separate tag indicating quantum vul… / X Post Log in Sign up Post Log in Sign up Arkham on X: \"Quantum Vulnerable Bitcoin - Now on Arkham Arkham now tags potentially quantum-vulnerable Bitcoin addresses by script type: with 6 types of addresses, over 1,185,754,721 different addresses. If an address’s public key is exposed, the address has a separate tag indicating quantum vulnerability.\" Conversation Log in or sign up for X See",
             "kind": "verified_source"
-          },
-          {
-            "url": "https://www.binance.com/en/support/announcement/detail/33056fdf133147dd9bcae473ad6623cc",
-            "title": "Binance official SAFU update",
-            "date": "2026-11-28",
-            "snippet": "7,500 BTC moves to own treasury, 500 million USDC to SAFU; internal reallocation not sale; no BTC sold or traded on market."
           }
         ],
         "has_update": true,
-        "checked_at": "2026-11-29",
-        "date": "2026-11-28",
-        "source_url": "https://www.insigtx.com/en/news/binance-safu-wallet-transfers-out-7500-btc-approximately-447-550018/",
-        "summary": "媒体转述 Arkham 监测到币安 SAFU 钱包转出7,500 BTC；币安原公告称是内部调拨，不能作为市场卖出。",
-        "whale_summary": "据媒体转述 Arkham 数据，SAFU 钱包转出7,500 BTC；地址归属依赖监测方标签。",
-        "market_summary": "币安官方称将 BTC 调回自有财库、向 SAFU 补入5亿USDC，并明确不在市场卖币；转账不等于新增抛压。",
-        "sources": [
-          {
-            "date": "2026-11-28",
-            "title": "Arkham监测的媒体转述",
-            "url": "https://www.insigtx.com/en/news/binance-safu-wallet-transfers-out-7500-btc-approximately-447-550018/"
-          },
-          {
-            "date": "2026-11-28",
-            "title": "币安官方：内部调拨",
-            "url": "https://www.binance.com/en/support/announcement/detail/33056fdf133147dd9bcae473ad6623cc"
-          }
-        ]
+        "checked_at": "2026-12-15",
+        "date": "2026-12-11",
+        "source_url": "https://x.com/arkham/status/2131456284616728653",
+        "summary": "Arkham 已按六类地址标注 BTC 的潜在量子风险，可辅助区分持币地址迁移与交易行为。",
+        "whale_summary": "标签反映地址潜在风险，单凭标签无法确认大户卖出。",
+        "market_summary": "Arkham 已按六类地址标注 BTC 的潜在量子风险，可辅助区分持币地址迁移与交易行为。"
       },
       {
         "name": "Lookonchain",
@@ -657,123 +817,142 @@
           {
             "url": "https://news.google.com/rss/search?q=Lookonchain+bitcoin+BTC+whale+activity+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
             "title": "Lookonchain bitcoin BTC whale activity",
-            "date": "2026-11-29",
+            "date": "2026-12-15",
             "snippet": "RSS独立查询：10条窗口内结果；结果另存rss-results.json，语义筛选后才入观点。",
             "kind": "search_receipt"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRmxuVHpDOTZlT2VBRWNJd0cxR0lNR3pDd045eEpCcUZmTHhlcVl5UTY5M0F4b2pyNmdwQWdDQ0RDR3doNGxsNUpOY1ZKamFoamE5NDJNdmtKRjFZM0QwN2ROLWtCdkc4MzB5UkdmbHZRTnEwejVmdHplUGdseERBQTZrNzEySF92bGh2UU5B?oc=5",
-            "title": "Bitcoin whales move $540M to exchanges as selling pressure mounts - Crypto News",
-            "date": "2026-11-18",
-            "snippet": "Bitcoin whales move $540M to exchanges as selling pressure mounts - Crypto News",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONnViLTlrZmxFTzlJVkdQZFNYZm1PcFhwNE5HQVRwVFlhcUFyUVRDSHQtSmg4QzdpX0hnZkpwNzF4VTBsUTZiend3dF9NWG1oaHptY1ZvZ3dLcEZrMWc4dDRTMzBDeGhXSjNWUWUxQmNCN1FZT2ZGdkF6eUhCNFRkSTlDM0VfLVU1SFEzaUtCbW1JQ1RhanhTSmFiMmduaE1ra0F5SE1qamZwUTd4YU93eGNubDMzUFdIQzM2Z3h2dGNySU1YeGc?oc=5",
+            "title": "Is Bitcoin’s Bear Market Deepening? Top 5 Signals to Watch Right Now - TradingView",
+            "date": "2026-12-04",
+            "snippet": "Is Bitcoin’s Bear Market Deepening? Top 5 Signals to Watch Right Now - TradingView",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMURWd0YweHp0MFhzR0JGajJwWGkwQkpEOVpSR2UwT1YxUXZ5M2MxclF2ZTl4alRUU2l2d1FIa2lSRGt1d2JDRlBmSG1HUC1GLTc1b2t6NnNrRWdaWkxHMGxSMDMxbGx2Y3NrWUdob3hRaHlCRTZuaHBiaE1HdmFxdXJqNko3NFJXbW1TRlA1N29ueGdzQ2g0a3RnLVI0bzB0NGZHNDZIYWRUUGx2bjVNNFRsYkhBY3ZWWDBSNWE0LTdBZjRlNnpZOEdmU3hGVVdKWE9iU1BKV1U?oc=5",
-            "title": "PEPE Whales Are Sitting On $21 Million In Tokens, And One Wallet Keeps Getting Bigger - TradingView",
-            "date": "2026-11-26",
-            "snippet": "PEPE Whales Are Sitting On $21 Million In Tokens, And One Wallet Keeps Getting Bigger - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2MW5HZ01hOVdydlJFUE1UOEZZS2g2U2MtbXAtU0swLUFDSUo4bUVQTVl2YnNrRFpyN041NS04cUFBRkt3ak1rTUVvNzhSSlBuTWhKNGg1eE5kS3dxMnZxV25tci1XNklfUjN3ZjV1Q2lnaEdzUEE?oc=5",
+            "title": "Bitcoin Whales Add $177M Before CPI Print as Fed Signals More Hikes - BigGo Finance",
+            "date": "2026-12-10",
+            "snippet": "Bitcoin Whales Add $177M Before CPI Print as Fed Signals More Hikes - BigGo Finance",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kdGxmT2lMM20yek5XVEtfXzlwQU5aQ1hZdWtUTld1a2FQbDYzd0JPXzE3N2JXQVlLdzQ3cUFMSWM1dlpJal9Hd0ZINVZ3cWtuTG9ackphVWNDTVNQb0hrZkJ1ZlhjOEo3VDJPZkYyMUhCNzA?oc=5",
-            "title": "Ethereum Whales Make Their Move: 13,408 ETH Withdrawn - Kriptofoni",
-            "date": "2026-11-19",
-            "snippet": "Ethereum Whales Make Their Move: 13,408 ETH Withdrawn - Kriptofoni",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8ySHNzMzR0Nkt2bmNpNWtXeW9UcU14UDdQdnhZNDhMSEItNkdpRFpIaU0yREZVaGlPX1k3eG1femRtanljM1pFOElTWC1CRWNZak8tYjlLQTg?oc=5",
+            "title": "Notable Activity in Bitcoin, Ethereum, and Solana: 7-Year-Old Wallets Become Active! - Cryptonews.net",
+            "date": "2026-12-07",
+            "snippet": "Notable Activity in Bitcoin, Ethereum, and Solana: 7-Year-Old Wallets Become Active! - Cryptonews.net",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTVAzMVpzRWhBdVNjVWRPYzJ3cUtUdkdkTVZ6emNTM0pqZWR3RDgyNnhCbW90WVBmc0lHdjZEU2g1WmRMeTJqbFlWbjV4ZlJPMjNkQlZNenpNY3hBSC05ZUJsSWtHMndEVEJudkRIOE4tbmVMazVnOW5DdWJQN1hNYWtmTVF1VzZNajJIYzdaNXJLTldxbjd2WURmdnNHaHZ5MTE4UlZNN3U5bVdoMWxfRXFZYw?oc=5",
-            "title": "Ethereum ICO Whale Turns $31K Into $87M, a 2,800x Return - TradingView",
-            "date": "2026-11-26",
-            "snippet": "Ethereum ICO Whale Turns $31K Into $87M, a 2,800x Return - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcW92ZTY3cGo0eWhKcHFBNVNvSHNVZGZ6ckxpcWFackxRNzR0cXBJTE5XN0RrUG9McE5qb25ZbHZRWFozLWJ4Zk1vMzc4TC1XV2NadkNJSDAtcGF0Um9TUWlwdlphcVlORW5TQW9WYm0xUnEtOXlBSkc1QnpWeUZIM0laOG1wMkttM2tMeW5jTGFiSUVCX1BTbXltWjZ1NndoejQ1SjdkWmJ0QTRQSEc2SDhCSTRxSXQ3QUxyVGdqc0tZVlhU?oc=5",
+            "title": "Bitcoin Miner Wallets Holding $471 Million Wake After Nearly 17 Years - TradingView",
+            "date": "2026-12-06",
+            "snippet": "Bitcoin Miner Wallets Holding $471 Million Wake After Nearly 17 Years - TradingView",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWW5mWUhYRGpSQVZwZVZrc2E2dnQyY0loR2E0Nk1VTE13YlIzVW8wWk9FT1NiZ2R5UVFJc3NjY3BBckN0aFJkN29DNUc5RUFvV0FjbXJLV2M4b3VuaDJfNGlSdjRsMld5bGVyRFRKVUlJY3g3WkEtLVNSbDZvRFpTVVZ4bmNLbWlhOVZvRlBuZHZPRFVTOVkxZmFyWDlvNzJ4WmtHVdIBqgFBVV95cUxPVEMtZmFoWmZUc2VsQi1zWXBqbEtUSkZUUUMwazZOVkR6Z2RnRWl3QlkxNEpZWTM1alI1dmczdGlmRE5FS3FuY1pvRnRMT01kSE9wNnMwYjRJZlFOV0w4SFlBcmhHWVhaMGl5ZlA5dHAxVy1ISW1HaGpzbHNfeUVPVld1MGtaTndKU2h5RE14MzRKQWtBZzR2RGJTZzZSZWkzbXNfYWlIMXVBUQ?oc=5",
-            "title": "Ethereum Whale Dumps $53.3M in ETH as Price Rebounds to $1,700 - The Coin Republic",
-            "date": "2026-11-26",
-            "snippet": "Ethereum Whale Dumps $53.3M in ETH as Price Rebounds to $1,700 - The Coin Republic",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tcVZyakN3N2dkaVJZZnFQQ3NzaEtkTVdyOEJPaEdOS1VSYzY0Q0RxSVpNRlZ0TjhBWWRyNGFkNFpoQU5TN1RpN0pveGRka19kZFJ6RVM2dGo?oc=5",
+            "title": "Quantum Threat Stirs Bitcoin Whales! 17 Years of Silence Broken! Thousands of BTC Moved! - Cryptonews.net",
+            "date": "2026-12-03",
+            "snippet": "Quantum Threat Stirs Bitcoin Whales! 17 Years of Silence Broken! Thousands of BTC Moved! - Cryptonews.net",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObmdvY2ZLZVZwc2FQQmtYTVdOTTMxQ1Z5b0xRNjNBbi04VDVvOHNlc2xxaVpIMlRKOU1OcjFBWTNyeEJ3aWhoekE5NHdXT2dPcGRPSG9tUTBPQUloMDFxSEZsYXNFTlU1N2RHX2ZpYzJteWZyaEFyWDROVV9ER3VVdEZNcFdURDBGZ0hSa19lNDR0dw?oc=5",
-            "title": "Abraxas Capital BTC Withdrawal: Did a Hedge Fund Just Buy the Dip? - Coin Gabbar",
-            "date": "2026-11-22",
-            "snippet": "Abraxas Capital BTC Withdrawal: Did a Hedge Fund Just Buy the Dip? - Coin Gabbar",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45VzZUcE9XVUNEWFBHR2cxLTB3YmoyNGE1T0EtdS1WU3lMTmY4VzJCUERnU1JsNDJSdEJGU1I2ZGVOV1pydF9kVEFQMGZ3bWIzc1BWU0stMTY4WUFmYl9uVTZfVzJGaHcyQ1pidUh0VVJMYWlvLUE?oc=5",
+            "title": "Bitcoin Whale Wakes After 13 Years, Moves $32.76 Million in BTC - BigGo Finance",
+            "date": "2026-12-14",
+            "snippet": "Bitcoin Whale Wakes After 13 Years, Moves $32.76 Million in BTC - BigGo Finance",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTXBmMjNlekgzci1BTk9kZTM0REhpVkNlSFF0VHVBNUZkcTZUU29JZ2x3OXJRd3EwOXZqMTNOdlh6SFNuRjhJeWtqbG9pY1ZnbTNHbjhyaUhUWmE3YXN5dE1ISkZycHlVU3RpdFdURVJSOHFkSUxBeU00R0NycDhRczYxbVY3bW5XUENpRDVaSFRrV3FxZnJmcWxHUkFpNGh4U0J2TzhNYVRJT1BuZ0NZVXE1cnhrc3kyZnRVNjZKMThWWnVUQ2NHcnFfMA?oc=5",
-            "title": "Whales Take the Stage as Markets Crash! They Made Million-Dollar Transactions in Bitcoin, Ethereum, and Altcoins! - Phenomenal Altcoin Hacked, Price Drops Sharply! - Bitcoin Sistemi",
-            "date": "2026-11-24",
-            "snippet": "Whales Take the Stage as Markets Crash! They Made Million-Dollar Transactions in Bitcoin, Ethereum, and Altcoins! - Phenomenal Altcoin Hacked, Price Drops Sharply! - Bitcoin Sistemi",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RUzBRUXNVZ0tIX3hjWGNoQnBLV2M4NVdOVnJhRWlpM0hGMHpZRGh5RE1MeVFLaGRjNHVoQnEtY1pjWk9KMGNtWVA1cWhKRjA1elNIVUo5Y1hqbXNhZjNEVTdxMW1SU3NYaGE0YWk5Y3RSZFFQNVE?oc=5",
+            "title": "Bitcoin Whale Transactions Hit 10-Month High as Dormant Miner Wallets Stir - BigGo Finance",
+            "date": "2026-12-04",
+            "snippet": "Bitcoin Whale Transactions Hit 10-Month High as Dormant Miner Wallets Stir - BigGo Finance",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xaUpETjFXa0R5YUVqY242VmRKc3pxRmlTUWk4eWNuTVRQcUFyV3RGWjZVRndlWlE0azNXaVBBTXRoUkNZNkZiXzltUnlCNjZCaFFwSGFxT0FtZUE3S19hbjZ3RElWNDFURmoycEZUNWxSUzBvMjBUaUNNNm9HUQ?oc=5",
-            "title": "Bitcoin Whale Activity Draws Attention As BTC Price Approaches Key Levels - TronWeekly",
-            "date": "2026-11-27",
-            "snippet": "Bitcoin Whale Activity Draws Attention As BTC Price Approaches Key Levels - TronWeekly",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYUxOUW9QaHlZNTZKZ3ZXTXlNNnhTR19xZjdseGEyN1NDUmlULXVKR1JiUHBFbVYydnVoenhwWEU0SHYtdzV3Z3dsYlMzTjhUQTV5X29JOWIyWFVnUFBrYTBuZno5TGhSYmx1eENhSzJRM3B5MldPei1MRnlNQnJHMlZONmc?oc=5",
+            "title": "Bitcoin Whale Sees $6.47M Gain After Bottom Buy of $42K - Coinfomania",
+            "date": "2026-12-14",
+            "snippet": "Bitcoin Whale Sees $6.47M Gain After Bottom Buy of $42K - Coinfomania",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yaFh0V2V3YmdMMWtIVkNGUThpVnVVMlVlZkpta1BQRmVTLVk0MGw0VkdtZkp2NmZybnhrejB5RDViS3FyVVE2WEVHQnBoVmppZmJUalhBZWFsWi1YQTctMjFJQ3E1ZURKN1N2bXN2S19NSlZnbERaMldRcjVfR1E?oc=5",
-            "title": "Ethereum Whale Activity Draws Attention As ETH Price Faces $2,000 Resistance - TronWeekly",
-            "date": "2026-11-17",
-            "snippet": "Ethereum Whale Activity Draws Attention As ETH Price Faces $2,000 Resistance - TronWeekly",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqcVZEdkNCX1I3VXVfV0tBWEZpY3BoS3JzTlRYTUdmN015YnMtZFpER0pjU3ZybzNUaXRjYU93VmJ0YzA1M1ZYWm9CWVAtUWRkRG9DazFfbHBrWkZoUmpnd3hicElpaG5oZk5kcHVNdEVUTWFuNVpJOHBBX1duZw?oc=5",
+            "title": "Bitcoin Whales Signal Renewed Interest As BTC Price Tests Key Resistance - TronWeekly",
+            "date": "2026-12-09",
+            "snippet": "Bitcoin Whales Signal Renewed Interest As BTC Price Tests Key Resistance - TronWeekly",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0yT1g2MFZzblgwWnhQUEVaUTVJS0ZVWTc4X1FZaEFpQnQ4UDRjRkdIa0JWT3Rjb0dyWUhuWGNQZTd0SXZmYWlRZUxlZFV6QjYtSFFUeWdxNzZpMWpydkd6VmctNXJqZkVsblU5T3had1FTMHBCWFlXRFNvSGc?oc=5",
-            "title": "Abraxas Capital Moves $343M In Bitcoin As BTC Price Outlook Draws Attention - TronWeekly",
-            "date": "2026-11-21",
-            "snippet": "Abraxas Capital Moves $343M In Bitcoin As BTC Price Outlook Draws Attention - TronWeekly",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY1YxMnRxa1djNGRRZHBZSTVSeUdITzJBMGlsRDBoVmxWWTZCZWd2UjRLai1SYy1JZGJKZE00SXpid0tDRGhBN2FtNXUtYUxYUXFTemx0Qm9CQjV3blVBRm1RMk5nZF9OcFBiYjREcjlGSHEzLU1aUlBudEZzVzNqZQ?oc=5",
+            "title": "Bitcoin Whale Withdraws $93.6M From Binance As BTC Price Eyes Recovery - TronWeekly",
+            "date": "2026-12-08",
+            "snippet": "Bitcoin Whale Withdraws $93.6M From Binance As BTC Price Eyes Recovery - TronWeekly",
             "kind": "rss_result"
           },
           {
             "url": "https://news.google.com/rss/search?q=Lookonchain+ethereum+BTC+tracking+commentary+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
             "title": "Lookonchain ethereum BTC tracking commentary",
-            "date": "2026-11-29",
+            "date": "2026-12-15",
             "snippet": "RSS独立查询：3条窗口内结果；结果另存rss-results.json，语义筛选后才入观点。",
             "kind": "search_receipt"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeDg1N1B1WVM0MHd2WF8yYlZ1VmpNTE1MeFVzY1dlTjNmdHlGSzBCU0xBYVpERzBzUnJuN2tCUUtoSkVvM3U2VjZ1VWNFUS0zTmsxeHM0WVdWZHJWTEsydU1hQmRnQ0gycFZOOC05WWloZGtvcFdnakxsMnN4VmVrLVpIcVpwVE52cy1Seg?oc=5",
-            "title": "BlackRock leads Bitcoin and Ethereum ETF outflows as $728M exits - Crypto News",
-            "date": "2026-11-24",
-            "snippet": "BlackRock leads Bitcoin and Ethereum ETF outflows as $728M exits - Crypto News",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45c3l4R19JTWlqMlkxakJpQnp3OG1vbzhNRENwNzJnQk1ielhQNmxZZ3QyOHJSV3QyTTE4MlJfZWVudDdFLWN1VXE3VG03cUtZYkQ2OUJqdw?oc=5",
+            "title": "Advanced AI-Powered Crypto Investment Research Platform - SoSoValue",
+            "date": "2026-12-14",
+            "snippet": "Advanced AI-Powered Crypto Investment Research Platform - SoSoValue",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcDN2MXNySHZKZFMyZnlQczRMUW0zVjRiNEViWlJ3UENnaWFCelRYU2tCVW9tSDdmcEZoMkdUVWpzME5mX3dwZzQwUEFGRTFhY1k1MXBtOEZoOTM3cThNc3BqZ3kwWXdqM3RiNlFQVEpXdTJRWlU0YXhjbW9YaGNMV3ZjcURicXgyYjE3NG9WRzhEdw?oc=5",
-            "title": "Binance hacker moves another $248M in ETH, where are the stolen funds? - Crypto News",
-            "date": "2026-11-18",
-            "snippet": "Binance hacker moves another $248M in ETH, where are the stolen funds? - Crypto News",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTGwxLTItZmcyNUVLeHFfVmg5UC1SN1B6LWNiR1kwMDVWUXoySXFRUkdsZHlPb0lsYVBHQkUyNHNwcGlkQXA3QTItTXhXa1ZaVVg4ZVh3UXc0SzhFWXJkenhQY2JySUt0NW11OXBaZHJIWUh2RVdhVHFQSmpCaVpIV3RTdlpsakxxNmtoT2NDS2s?oc=5",
+            "title": "Bitcoin and Ethereum ETFs shed $845M as BlackRock leads withdrawals - Crypto News",
+            "date": "2026-12-07",
+            "snippet": "Bitcoin and Ethereum ETFs shed $845M as BlackRock leads withdrawals - Crypto News",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pcW9vZWdKSDd4eFJkSVJQTWl5MW1TQ09qd01DMEwxekZraXZMRmkybkhPSExWbG9haUdjZEYwaTVNX2lTY2xuVEJlUTdsU3RuSTR3QlM1LWFrMTZsSGpiYVN4R0xSQjBlLThNb3BjcFdFTi1ITzVfVHVR?oc=5",
-            "title": "Bitcoin ETFs shed $975 million in a week as BTC slips 11% - Crypto News",
-            "date": "2026-11-19",
-            "snippet": "Bitcoin ETFs shed $975 million in a week as BTC slips 11% - Crypto News",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX0FrZlVxZE00YmJRejNjY0p2eFBHNlF2SldpNlRUWnlRUElqZU5fanYxdGZzMUZObDZ4V3VwZko2RWMwdFhGOEZGcktUdnVTa0hSVXVuSmE5UFdna2U5UlJqSjV6cFM5ZDFZV2xFenA3RVJqTENJek13c0tkRUVBVFhMcG9EVkJsUWwxUEJIZi1RbV9xZkE?oc=5",
+            "title": "Bitcoin Address Inactive for Over 13 Years Transfers 700 BTC - Bitcoin Sistemi",
+            "date": "2026-12-14",
+            "snippet": "Bitcoin Address Inactive for Over 13 Years Transfers 700 BTC - Bitcoin Sistemi",
             "kind": "rss_result"
           },
           {
-            "url": "https://www.lookonchain.com/feeds/83499",
-            "title": "Lookonchain 本期原文",
-            "date": "2026-11-22",
-            "snippet": "2026.11.22 09:55:15. Abraxas Capital bought over $1B worth of BTC as price dropped below $60,000. Withdrew total 17,597 BTC ($1.04B) from Binance and Kraken at average $59,206.",
+            "url": "https://x.com/lookonchain/status/2132810966811455994",
+            "title": "Lookonchain · 提币",
+            "date": "2026-12-15",
+            "snippet": "n/status/2132810966811455994 2026-12-15T13:37:09.243992+00:00 Lookonchain on X: \"Whales are accumulating $ETH! 5 newly created wallets have withdrawn 14,056 $ETH ($19.5M) from #Binance and #OKX in the past 4 hours. https://t.co/yiiy6E5dxf https://t.co/udpPS2M6no https://t.co/ToJQaejCmx https://t.co/zNvbducPRt https://t.co/XEekiqKIh4\" / X Post Log in Sign up Post Log in Sign up Lookonchain on X: \"Whales are accumulating $ETH! 5 newly created wallets have withdrawn 14,056 $ETH ($19.5M) from #Binance and #OKX in the past 4 hours. https://t.co/yiiy6E5dxf https://t.co/udpPS2M6no https://t.co/ToJQaejCmx https://t.co/zNvbducPRt https://t.co/XEekiqKIh4\" Conversation Log in or sign up for X See what’",
+            "kind": "verified_source"
+          },
+          {
+            "url": "https://x.com/lookonchain/status/2132798515550273946",
+            "title": "Lookonchain · 充值",
+            "date": "2026-12-15",
+            "snippet": "aked 8,147 $ETH ($15.82M) a month ago when $ETH was trading at $1,942, but held off on selling. Now that $ETH has dropped to $1,364, he has deposited 8,646 $ETH ($11.79M) into #Binance to sell. The whale bought 23,548 $ETH ($76M) at an average price of $3,2… / X Post Log in Sign up Post Log in Sign up Lookonchain on X: \"ETH whale 0xd4f9 unstaked 8,147 $ETH ($15.82M) a month ago when $ETH was trading at $1,942, but held off on selling. Now that $ETH has dropped to $1,364, he has deposited 8,646 $ETH ($11.79M) into #Binance to sell. The whale bought 23,548 $ETH ($76M) at an average price of $3,228 between Aug 6, 2024, and Jan 26, 2026. He's now down $42M in total. https://t.co/f3uC5pIV96\" Conv",
             "kind": "verified_source"
           }
         ],
         "has_update": true,
-        "checked_at": "2026-11-29",
-        "date": "2026-11-22",
-        "source_url": "https://www.lookonchain.com/feeds/83499",
-        "summary": "本次已核官网详情：Lookonchain 将从币安和 Kraken 提出17,597 BTC归属于 Abraxas，并解读为低于6万美元时买入。提币事实与其买入解释分开呈现。",
-        "whale_summary": "Lookonchain 官网称 Abraxas 从币安和 Kraken 提出17,597 BTC，监测估值约10.4亿美元。",
-        "market_summary": "该机构把提币解读为逢低买入，所报59,206美元为监测口径；未取得 Abraxas 成交回执，不把地址划转直接当作已证实的现货成交。"
+        "checked_at": "2026-12-15",
+        "date": "2026-12-15",
+        "source_url": "https://x.com/lookonchain/status/2132810966811455994",
+        "summary": "Lookonchain 把新钱包提币解释为吸筹，把另一大户充值解释为准备卖出。链上能确认的是划转，未核到交易所实际成交。",
+        "sources": [
+          {
+            "url": "https://x.com/lookonchain/status/2132810966811455994",
+            "title": "Lookonchain · 提币",
+            "date": "2026-12-15"
+          },
+          {
+            "url": "https://x.com/lookonchain/status/2132798515550273946",
+            "title": "Lookonchain · 充值",
+            "date": "2026-12-15"
+          }
+        ],
+        "whale_summary": "五个新钱包从 Binance 和 OKX 提出 14,056 ETH，另一个地址将 8,646 ETH 充入 Binance。",
+        "market_summary": "Lookonchain 把新钱包提币解释为吸筹，把另一大户充值解释为准备卖出。链上能确认的是划转，未核到交易所实际成交。"
       },
       {
         "name": "Whale Alert",
@@ -783,312 +962,394 @@
           {
             "url": "https://news.google.com/rss/search?q=Whale+Alert+bitcoin+dormant+whale+transfer+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
             "title": "Whale Alert bitcoin dormant whale transfer",
-            "date": "2026-11-29",
-            "snippet": "RSS独立查询：9条窗口内结果；结果另存rss-results.json，语义筛选后才入观点。",
+            "date": "2026-12-15",
+            "snippet": "RSS独立查询：25条窗口内结果；结果另存rss-results.json，语义筛选后才入观点。",
             "kind": "search_receipt"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTTNsVHNjQTdLZXRiN1A3M0FlcGVZZFlITFBTU005YklFWDV0THdXbDByNEdGZERRemZHVHV3cXNCU2drbDk1QXJyeW5oZU5YMHlOUGV6RkducTkwblBmejBsRWxZRDBsUDQ5anNHMmctVlNlWUxmc056WUJ3WXJuVjVpblRzVXg3M2I0S21wakx3cGRyNjRBVGR6QTlWUDZqT2w3RzdLV1IwdE5JZ2pqVGhhUFlBTXIybmU4UVR1ZDBsWjg4bU80dWRHQnBFZw?oc=5",
-            "title": "3,269 Bitcoin moves from Coinbase Institutional to an unknown wallet - TradingView",
-            "date": "2026-11-27",
-            "snippet": "3,269 Bitcoin moves from Coinbase Institutional to an unknown wallet - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2E1bnRBZTUwamVLR254VnF4LXdCbWpXSWVYUGxFZEQ3NTd0b29FVFcxbFdGZGZPVVFkRGo2Z3FyTFVuM0dnT2ozNjd2WnAtWjctLXdQTmxoZDJTcWxoUXQ1TElMb1lNcXgtcWJqbW9GNHNEczZ4WGR1SDBVV09LU2l2WEtRUDdXa2FOeFA2WHZodkJ1ekgzQUZtOUNqY1dqVGRyb21wU011dUhhOHc?oc=5",
+            "title": "Bitcoin wallets dormant for nearly 20 years are suddenly active as encryption threats shake markets - Business Insider",
+            "date": "2026-12-03",
+            "snippet": "Bitcoin wallets dormant for nearly 20 years are suddenly active as encryption threats shake markets - Business Insider",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04elBpOGw1TVVLSzF5bkJDNXlITXVRV05pbUM0X3EyZGRYVGlzTzI0LTlNLUM2WS00a09nbHczWXZfZXQ2OWY1MkRCZ0J2UFVOUU4tbUhvMGw?oc=5",
-            "title": "2017 Whale Moves Nearly 760 BTC as Bitcoin Price Struggles Below $60K - Cryptonews.net",
-            "date": "2026-11-28",
-            "snippet": "2017 Whale Moves Nearly 760 BTC as Bitcoin Price Struggles Below $60K - Cryptonews.net",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONnBuV28wZWZtaVYzNUx2ODF0Q29JVTlqdUVSTXl5dVNuWFlNNm04dTgwcTlUTndaejlkRnJDd0NrZ0ZhUjBLWml6RE5Yc3FYc2tSVnlxRkRiY24zZlhPNm8xRW1LX19pSE83cXZYa2JwQTQtRHYwejlIb0pOWjNLcC1XZjNKc0FiLWhMakY2YUNJWVFhNmdMbE1GRkFaa1hGNFZOeEJrR2RMUEk?oc=5",
+            "title": "Four Satoshi-era wallets move 50 BTC each after nearly 17 years - CoinDesk",
+            "date": "2026-12-03",
+            "snippet": "Four Satoshi-era wallets move 50 BTC each after nearly 17 years - CoinDesk",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84UXp5WGllRGRfMjRvTFhRcWJOREltalRZakJNclNpWHlVODdsLVhLSDhVQURGQWZqYTkyb2ZHREVhOXI5OEZTX2M2MnQ5YTdqY1pwNlVSWFNJMEVUeHhJR1RZSTVSbWptMEtBSg?oc=5",
-            "title": "85,500 ETH moves from an unknown wallet to Binance - Crypto Briefing",
-            "date": "2026-11-23",
-            "snippet": "85,500 ETH moves from an unknown wallet to Binance - Crypto Briefing",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUU5McEtJblRpTHZvSkdaRFJLU3JpRXo3MFY1aWhtYWNVR2JVSXM5U1FpYVkwN1VHTzFIYlZwWU1QaGMwV3FlVW1nNDZQekpDTU1IaDhJekZzOXlDQ0FZT3IxalREdEtvMXFTUnNhMXdDRGJRSEU4VUhaQ185elNfdTJUemQ1ZnhOVlVnV1V3dWpRNkROV2VmMm91OFBJZ0VYaVZTOHg2REZiWjdzQUdkS1ZLenVwMUJwbmxQQUp3LVUyVDNYWFNVdzZ3QlNsUGs?oc=5",
+            "title": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy - TradingView",
+            "date": "2026-12-03",
+            "snippet": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy - TradingView",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwWUNiQVN3Y2VxcUh5V0JtdXNEay1EQmhSbTFRaWhFQ3NYaFJiQWhtcXNuNEdrUk9KM25VWkFIWlpyZUxyamRCMWd4MjlUeUg4ZE9rejRMaGJUWWhBME1BV2J0ejlvVVl0Qk9JZXlCTGZlQWpVQWtZZQ?oc=5",
-            "title": "American Bitcoin secures $150M credit line from FalconX - Crypto Briefing",
-            "date": "2026-11-23",
-            "snippet": "American Bitcoin secures $150M credit line from FalconX - Crypto Briefing",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGtzRlk2bE1aQkg5QWpOSVl2QjFHZFlpYmdtYlpPOEVDcHQ2ZXRYbXB4Q1dBMVlsNkVWeWNwbmFaQ085eGJYdW5Bb2o0Qkl0UWxzckxNLVBkYXkwQlh2T2ZjV05wamp6YndxdnM3RDJZQW0xbEJVNmtkTmVnanpjX192NmpRQnFEaWs3T3ZyQ19IMHc3ZFJDUnZOR3R1YUh3dERMa1dWQWExMFpBZkE4S0F6amx0QQ?oc=5",
+            "title": "Ancient Ethereum Whales Move $133M in Dormant ETH as Forgotten Fortunes Resurface - Bitcoin News",
+            "date": "2026-12-10",
+            "snippet": "Ancient Ethereum Whales Move $133M in Dormant ETH as Forgotten Fortunes Resurface - Bitcoin News",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLTBZOVYxZDN3MnZpTFF3elFsLWNOZjJwczJHMFJyODBWbDVNcWZwUU1TODY5TF9hbGFMM2hTZUR0clAySDJTOVVRY0JCSldfcjJnVkl0RXVRTGh4Z0t1Vm1GRVBBV0ZBVVFhclN4LXJfUFpDNnQxeUxZX2N2UV96d3ZOVGE?oc=5",
-            "title": "#newwalletwithdraws5000zecfrombinance Community Insights & Market Sentiment | Binance Square - Binance",
-            "date": "2026-11-29",
-            "snippet": "#newwalletwithdraws5000zecfrombinance Community Insights & Market Sentiment | Binance Square - Binance",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLWVmdVVHM2EyZ1c4VHVibGk0MFlsa1NjeUVKY04zcEJiRkEzMFVPdnByLUFzbkRQQlF5RjZXRVAxcjRzeHNXOFkwVmhrVkZiUVprZ0F4dTFUR3N0WEp1YWYyMmxFYUtaRXFhbGJMQnhPQ1haT2o1bDFoTVJwZm1ualJERXRtTS1CTFlOa0t5c2pfNS04LUZMdGxWWFZYdjJ0STdxRjB0QkFNNF9HaGc?oc=5",
+            "title": "18,400 Genesis BTC remain dormant; whale silence sparks speculation - Moomoo",
+            "date": "2026-12-09",
+            "snippet": "18,400 Genesis BTC remain dormant; whale silence sparks speculation - Moomoo",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzNW82MU8tYkhiclFrdjRVV2RlRjZtaHlUeEJHanE1SFJ3NlowZ2RUS0YwS1R3UnI2MEJ3dlVqLVVnUWFWeVYzT1BQQlhLdlAwRnF0QkxZMTZhUQ?oc=5",
-            "title": "While Selling Pressure Continues on Bitcoin, Whales Are Not Idle! They Made Million-Dollar Transactions in Ethereum, ZEC, and Altcoins! - Cryptonews.net",
-            "date": "2026-11-26",
-            "snippet": "While Selling Pressure Continues on Bitcoin, Whales Are Not Idle! They Made Million-Dollar Transactions in Ethereum, ZEC, and Altcoins! - Cryptonews.net",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXWDFSN20yYnRJdXZiaWRKWWd0RDVfZU1ubXRuOW4yUGtYZjRRaWwyWl9VTzQ2WllyMEczVHRHNmMtSER2ODh6clJPZ09pT0FteUlTYU83aHMxeEYza1QyV1dqcFNxdVAwSFFzZnBMdUFEeS1TX2c?oc=5",
+            "title": "Dormant 17-Year-Old Bitcoin Wallet Moves 50 BTC as Old Mining Rewards Stir - BigGo Finance",
+            "date": "2026-12-05",
+            "snippet": "Dormant 17-Year-Old Bitcoin Wallet Moves 50 BTC as Old Mining Rewards Stir - BigGo Finance",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSWxTYUw4Ynlza2d2MjFKTkJ4Nm80T3RjN1F6WGNVeU1wNnVSakEtOGVNSWI5d1lFYUNHZFZ2eU1pbGROUXFlVVRjODcyc1hFdDNMMlBXa2dDd3k0Sktqa2xDQzh0T1o0WmUwLUZBTEFyNTJMS2dwT3lNS0RfNU1rS283bnl1bEhUdTB4emg1bFZkQndv?oc=5",
-            "title": "Lookonchain: Dormant Wallet Moves 0.05 BTC After 16 Years - Blockchain News",
-            "date": "2026-11-27",
-            "snippet": "Lookonchain: Dormant Wallet Moves 0.05 BTC After 16 Years - Blockchain News",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKSzNscGlPblNibzdzWkdqenRDdHp2S1VZU2Y0ZGxRWFM2SFdubl8zZDlKZjlDajExbTdWMmE1MHI1N3RGWHpSVzhaTHJiYWgxOG9WamlmTEs?oc=5",
+            "title": "Stirring Curiosity: Bitcoin Wallet Dormant for 17 Years - Cryptonews.net",
+            "date": "2026-12-09",
+            "snippet": "Stirring Curiosity: Bitcoin Wallet Dormant for 17 Years - Cryptonews.net",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAybkJHVXd4bTd1Yjhqa19YZDMtVFlnX2V0T2Q0YW96bUMzYThGUFlfN21TbUZrb1cyc1Y5YzR5MUVVWDRaTDJidXhxZS0tZ0lncmlpRWVFS3kzZ2xnbVBYUWZnNDRtQ25FYmZCMHVkZGt6U3BWZkdCSw?oc=5",
-            "title": "WLFI: Strategic Wallet Dumps 12K ETH - Blockchain News",
-            "date": "2026-11-27",
-            "snippet": "WLFI: Strategic Wallet Dumps 12K ETH - Blockchain News",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPanVzeWJQQXNXU1VWOThMRGZHYmg4RmZsS2RDVVNHaVBFWGFLZDVpcEdIWGJEakMtb3k5TEZUd0YydmYyREdERVkyRHFtSWxlS25EUk9OTmhNQ3MxY0xXOE1vWjZJVlJ2VXJnWi14VGp1UW51LVNLUnZKNWdUWmlkWmFEaS15NlpLMXhNdTAzN244TW0tVGVsYmlRSkNEd1lmTmljdnY1QTk?oc=5",
+            "title": "Dormant Bitcoin Wallets Move $118M as Quantum Fears Rise - FinanceFeeds",
+            "date": "2026-12-03",
+            "snippet": "Dormant Bitcoin Wallets Move $118M as Quantum Fears Rise - FinanceFeeds",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PdzBKRnhtNG53VGxyeGN6VUl1amY0aEcyY2xMdVhJTG5MT3NMeFpmY3ZvSlJjcnZzekVHMTNVVE5pMndwWlZ4eDVZbUV6cDlQeDRCeDY1bWgxUTJTRVo2WU9QX3NNTFUzLTFWczVGZk9uQTBUVjZ0bVd4VFU?oc=5",
-            "title": "Jump Crypto: Arbitrages USD1 Depeg to $0.94 - Blockchain News",
-            "date": "2026-11-27",
-            "snippet": "Jump Crypto: Arbitrages USD1 Depeg to $0.94 - Blockchain News",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUNXl6OHZEMUFhdWxCSDg3MUMzajZqbkcxVGpUeXFaWW56aUhHZjNvT3JUY1RiaHNTWmN5Z3drZzktdlFQS2JXUk5BNVBRWGxYXzd1c21uWmdmWkh0UWJ3STRoQXBfR2t4elJ6dA?oc=5",
+            "title": "Bitcoin Crashes Below $54,000 as Satoshi-Era Wallets Wake Up: Who Really Sold? - BeInCrypto",
+            "date": "2026-12-03",
+            "snippet": "Bitcoin Crashes Below $54,000 as Satoshi-Era Wallets Wake Up: Who Really Sold? - BeInCrypto",
+            "kind": "rss_result"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02NUNWVjdnNEJfSVFvU3RPVXdNa1ZjNTJQTXZRNGNvNUl2VFAyT0ZwM1p3TFBYWU1JQ1pQZzMwWDhQVGFQUV9TbFo0TVE4NGFocXNQUGdaMWFZcXBKVTBoMUxheDBMNUREQUZJSXloVDdWY1NNZWQ3TlJR?oc=5",
+            "title": "Bitcoin Whale Awakens After 13.6 Years as $82,000 in BTC Turns Into $32.8 Million - Kriptofoni",
+            "date": "2026-12-14",
+            "snippet": "Bitcoin Whale Awakens After 13.6 Years as $82,000 in BTC Turns Into $32.8 Million - Kriptofoni",
+            "kind": "rss_result"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZXNQWTlySE1YWG5HX3pHaURrUmFkZzhaUVN1TlFtMzZVNkVHVFFzbEhWdHk1bm1MdDE2aS1Wa2ZrZG5CeVN0QTdkc3Z3NDVXVzdFWGJDV0h6SWJoSmlkSkNUclpjT24tT0JJWk4ya3BFSkw3R1BQSUpwSktDS2hCSTBKdWZldVpvaG1UQ1IzU3p5WVAzc1BvRHhoU2JJSFF1ZlNVVm5mdklDTkFlbHZvVTdlMzhWT0VKaU5ZaldaS3ZCdXdzTW9mZGFRNA?oc=5",
+            "title": "'Not Satoshi': Arkham Reveals Who Was Behind Recent Dormant Bitcoin Transfer - TradingView",
+            "date": "2026-12-05",
+            "snippet": "'Not Satoshi': Arkham Reveals Who Was Behind Recent Dormant Bitcoin Transfer - TradingView",
+            "kind": "rss_result"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tbUFucmNseENIU05MaGpDNV9aT1hPZktLUnN1ckJUVnlUdDZ0blh1UThkNVRBc0VwdGNXVXh6M0RSLTNaVlYzWVZ6anFEcm8wbWNPZ1FzcHRqSnRIbWxfTF84STZ6SlVNdk5SQg?oc=5",
+            "title": "Bitcoin Whales: Size Tiers, Top Holders, and Tracking Tools - Bitcoin.com",
+            "date": "2026-12-09",
+            "snippet": "Bitcoin Whales: Size Tiers, Top Holders, and Tracking Tools - Bitcoin.com",
+            "kind": "rss_result"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWkozVGxLTFhwQkdzbXBIVTBQQ1czZjdTNDZYNzNSZUQxckF2ODB1dEZsSFpsZ1BwdFppQldUSFdsZmdab0lyZk5pNXdCMGpXWVFNU2NYRXRja2tVLUkya1hBbGljTDdzUWtoa2oxbG1INHF1clVxU2QtZWJPS1BsbVpnSGZaU3ZJcllMaTM0ZjRCZG5wTmViMGZablhxZ2R6RU5vRVlUdWlGUFA5OF9KVUIyQjRFb1lzRmNQZA?oc=5",
+            "title": "Bitcoin: Why Satoshi-era coins are moving without being sold - WEEX",
+            "date": "2026-12-08",
+            "snippet": "Bitcoin: Why Satoshi-era coins are moving without being sold - WEEX",
+            "kind": "rss_result"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0TTlBTG9XTUN3SDBwdVdOdWl3aG1icUlTVW85YmJHUlNUempsd0JSeTlCenhkdGhIcE9KTEFRSVQ0WFZtRFJvOVo2a2l4Y0hXb0FjOVhnTjQwemlqTFMtNEFaNU1LRk95NzRURlhoU25WeDZfUUE?oc=5",
+            "title": "Ten Old Bitcoin Wallets Awaken, Moving $70.8 Million as Price Slips to $52,000 - BigGo Finance",
+            "date": "2026-12-03",
+            "snippet": "Ten Old Bitcoin Wallets Awaken, Moving $70.8 Million as Price Slips to $52,000 - BigGo Finance",
+            "kind": "rss_result"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcjFlc2RkQUtmN2p1ZUtRVUhMLTQ5eEZSbzRIVnVBbHVMQkZ2LVBhUzYtckVCcHB2R2x0aU93ODJNajM5MGFKdmhMdFRfWnZOZ25rb0hlODR5Mk5OZTJEZ0dDYjVfR015cmpTd3lYR2NPUGMxVFZEYWYtaWJaZVdyclUxTUVsemhDQkw3S19VN0ZhNTVnb1BoVzIyR2hCaGlsNmhz?oc=5",
+            "title": "95 Satoshi-era bitcoin addresses move 4,750 BTC in two days - MLQ.ai",
+            "date": "2026-12-04",
+            "snippet": "95 Satoshi-era bitcoin addresses move 4,750 BTC in two days - MLQ.ai",
+            "kind": "rss_result"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TMEp6aGxYNTJHWFMxRUIzUnFGQm1ISFJEUUpOWXdyc1dadUpiZVMwMmdxZkltdE9qck1IemhESmd2dUxXRElBcDR6b0tBM3BxWnZjOFVnRlI?oc=5",
+            "title": "Stop panicking over OG Bitcoin wallets – Moving BTC doesn’t mean selling - Cryptonews.net",
+            "date": "2026-12-12",
+            "snippet": "Stop panicking over OG Bitcoin wallets – Moving BTC doesn’t mean selling - Cryptonews.net",
+            "kind": "rss_result"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNG5zNnlQSFVrTjFoMlhXaVZ0R1FYajZuZHNvamg5RV9rMmV4ZjlfMFRBUjVSdEdzV19OQUJQWGJ5Mm1WWEdBaklQazAwZ3RCSFVLR1plZnVvNDRkQ1hxQnRuQ19zVHBHa0pwcDkyek5RTFR2aU9fTmhyRlZVM215RWF3RTFKZw?oc=5",
+            "title": "The article says viral crypto whale alerts can ... - Pluang",
+            "date": "2026-12-12",
+            "snippet": "The article says viral crypto whale alerts can ... - Pluang",
+            "kind": "rss_result"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45VzZUcE9XVUNEWFBHR2cxLTB3YmoyNGE1T0EtdS1WU3lMTmY4VzJCUERnU1JsNDJSdEJGU1I2ZGVOV1pydF9kVEFQMGZ3bWIzc1BWU0stMTY4WUFmYl9uVTZfVzJGaHcyQ1pidUh0VVJMYWlvLUE?oc=5",
+            "title": "Bitcoin Whale Wakes After 13 Years, Moves $32.76 Million in BTC - BigGo Finance",
+            "date": "2026-12-14",
+            "snippet": "Bitcoin Whale Wakes After 13 Years, Moves $32.76 Million in BTC - BigGo Finance",
+            "kind": "rss_result"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uMHJMV1JzaWNSV1RmcVZkSEVsdzhPVjg0Y3BzbzBsM05EWWt5ai13ZTR6WFBfTlgxS0lBbFUwY1FpWmZhalJxU1FnT1FUQUUyOVotNENBbFpvUnExa05pU01ESnF3SHRVcjJBNVhMZWZLZkhSaWc?oc=5",
+            "title": "75 Dormant Bitcoin Addresses Wake Up After 17 Years, Holding 3,750 BTC Worth About $164 Million - BigGo Finance",
+            "date": "2026-12-05",
+            "snippet": "75 Dormant Bitcoin Addresses Wake Up After 17 Years, Holding 3,750 BTC Worth About $164 Million - BigGo Finance",
+            "kind": "rss_result"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zd1VJZFNManp3dVlWeU4xVWhJaEwxYkZnNDJmMG1XdWpYS0JDX2JVMkViTlY3RFk4dWNadnBGcFdUb2JRUnJhYjFOdVhsRE1VZWZCY0wtdlZ4cUI2dWZiVGVkUVlEN0dtYkszOWlBVmpRaEE3a2c?oc=5",
+            "title": "Dormant Satoshi-Era Coins Move as Bitcoin Slips 12.6% on Quantum Fears - BigGo Finance",
+            "date": "2026-12-04",
+            "snippet": "Dormant Satoshi-Era Coins Move as Bitcoin Slips 12.6% on Quantum Fears - BigGo Finance",
+            "kind": "rss_result"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91UE9KY0tZdXRRU2RVd2tyS0F3aTZGcnltcDR1alFHTDRTZFZ5MlVKVjRuTGJhU25nR05BWnB3Rno5bkkwZi1XM2xRWVpuVXlnNnJXOU9jZlloRkJRWkJ1bWdnT2tJYnJo?oc=5",
+            "title": "Dormant Ethereum Wallet Moves 3000 ETH After 11.4 Years - Demokratis.co.id",
+            "date": "2026-12-05",
+            "snippet": "Dormant Ethereum Wallet Moves 3000 ETH After 11.4 Years - Demokratis.co.id",
+            "kind": "rss_result"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMXZFRGFPdVJKRlhzOWM2YU9BQWNvVElTaDRjTXA4c1ZibTA2ZGlpY1B0VG0wTnlJUUpmdWRwd3FPTllmNWdHQlhLa19UVGExbFIwNWlIM0JsMERjVDVRd3VfeW5HZTdCQ2RQZW5yd3RYQUJwM2IxbUhnOU02bjhXNWdGSUo0Mk9vY2ln?oc=5",
+            "title": "Bitcoin Sees 700 BTC Reactivation After 13.6 Years Dormant - Coinfomania",
+            "date": "2026-12-14",
+            "snippet": "Bitcoin Sees 700 BTC Reactivation After 13.6 Years Dormant - Coinfomania",
+            "kind": "rss_result"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTXVaV3pBcGhNOGQwY1dUTUVLbmRpUV92a1NOSi16V3JfSFUxbU9SZmloNFBndi1RUlk1OFhNcGFfSDl2ZWhiUExwU2hWYy1mTkxoOF9CTzVPeDdMZWUxRVdyS0dRV24yaUNzU3pxczlUMG5vX2ZSTms2Yml5N0hnRDM1bjJsdXk3RXc?oc=5",
+            "title": "Whale Alert Reports Transfer of 3,238 BTC, Market Sentiment - Coinfomania",
+            "date": "2026-12-14",
+            "snippet": "Whale Alert Reports Transfer of 3,238 BTC, Market Sentiment - Coinfomania",
+            "kind": "rss_result"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWS2tHclRVN2xqTy0welNOZDNuakZ2MlBYMUNXcTgydzdENDdxd1hpc043RU55ZGY0VHdlbVhETjRZM2JDN0h4cnlITktvWFBRTGFma3kxNW5xTlFYa0xJejhaSVctVnNmbjBLOEhJMzhmZjBzN3c?oc=5",
+            "title": "Ethereum’s Dormant Pre-Mine Address Awakens - Coinfomania",
+            "date": "2026-12-11",
+            "snippet": "Ethereum’s Dormant Pre-Mine Address Awakens - Coinfomania",
+            "kind": "rss_result"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tWXlORVJFaTZjMzBvZGd5bm5nMFZnVC1mYkVjc1A5VmlueU5xZGwtR0JEU0FJd3hoV3hta21CbUxqclFzMkpKYmtxX21iMk5QVkRsMk1jSU1xZ3h3MUJrMXJLSlpSRFNkRTZqMUlTVUk?oc=5",
+            "title": "Dormant Bitcoin Wallets Move 8.5 Million Dollars Amid Encryption Fears - cwibc.co.id",
+            "date": "2026-12-04",
+            "snippet": "Dormant Bitcoin Wallets Move 8.5 Million Dollars Amid Encryption Fears - cwibc.co.id",
             "kind": "rss_result"
           },
           {
             "url": "https://news.google.com/rss/search?q=Whale+Alert+ethereum+stablecoin+transfers+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
             "title": "Whale Alert ethereum stablecoin transfers",
-            "date": "2026-11-29",
-            "snippet": "RSS独立查询：31条窗口内结果；结果另存rss-results.json，语义筛选后才入观点。",
+            "date": "2026-12-15",
+            "snippet": "RSS独立查询：24条窗口内结果；结果另存rss-results.json，语义筛选后才入观点。",
             "kind": "search_receipt"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLN2xrMHpZdl9ybmNEdUtTTGZwTS1CdVpSdzVmNGIzTHNLcXJBaC1zUllEUHFBS05jZENSWFNjUHk3dkxqV3VnMkRrb3k4clVBQjM1MnQ2NHU2Mmg3bVJQOWh2eEZYN0ZBeEFfTkx2d1Q?oc=5",
-            "title": "125 Million USDC Transferred to Ethena From Unknown Wallet - Kriptofoni",
-            "date": "2026-11-21",
-            "snippet": "125 Million USDC Transferred to Ethena From Unknown Wallet - Kriptofoni",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ2hFMDhBa0c0Tldzb2RSUGgtWGRsbUVlb3luYUxiSHpQaE8wajVVaU84S3RFS0QtSjBhSlhJSGEtdDJZQWJRV016bnRDMC1hTDJScnFUS2t4YXZ1NlI5TEhRcy1SSmFnVEZGUE9rVGI5Z2RHVWZtOW52aG10Mzd0bzlpbGxyd1NWTEM5UnM5bDdmWEVSN0NOSEtSaWtnemdfY1RmS1dZaDlKdEI0RkxhZllHU2ZobjFjYk9wNUJPTkhnMUVqMmhGSGYxRFBiN1oxOEZ1MTBubnE4em80NE01RA?oc=5",
+            "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years - The Block",
+            "date": "2026-12-11",
+            "snippet": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years - The Block",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MN2RpRDVBZnNFeEQyV2YxeGFuSDU2enBNN1FXUUlNcXlXd2RCMC01c1g5bkhiTWZfS3V2bjctYUNOckpUUXNLSlN5RmdGOXF0YmV4ZzhxenB4bFIxRmdEajVycXhWOUdvVnU2SnI5VkRTZ09wWU44?oc=5",
-            "title": "Binance moves 210.2 million USDT to an unlabeled Solana wallet - Crypto Briefing",
-            "date": "2026-11-28",
-            "snippet": "Binance moves 210.2 million USDT to an unlabeled Solana wallet - Crypto Briefing",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONnBuV28wZWZtaVYzNUx2ODF0Q29JVTlqdUVSTXl5dVNuWFlNNm04dTgwcTlUTndaejlkRnJDd0NrZ0ZhUjBLWml6RE5Yc3FYc2tSVnlxRkRiY24zZlhPNm8xRW1LX19pSE83cXZYa2JwQTQtRHYwejlIb0pOWjNLcC1XZjNKc0FiLWhMakY2YUNJWVFhNmdMbE1GRkFaa1hGNFZOeEJrR2RMUEk?oc=5",
+            "title": "Four Satoshi-era wallets move 50 BTC each after nearly 17 years - CoinDesk",
+            "date": "2026-12-03",
+            "snippet": "Four Satoshi-era wallets move 50 BTC each after nearly 17 years - CoinDesk",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tRzFiODNSU29ySmZHM25oMFZtRW1rQlR2WmFoeEM3bnlFNEtYdjhKZW1rZTJRWnBkM2ZfUzdudzFDSlhDWnA3TWdEUTNwY1haYTB1MUpCTQ?oc=5",
-            "title": "Coinbase receives $237M USDC transfer from unknown wallet - Cryptonews.net",
-            "date": "2026-11-19",
-            "snippet": "Coinbase receives $237M USDC transfer from unknown wallet - Cryptonews.net",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96QzMybUM3cjJRZlo5OWU2b0hVLW9iODVjWlVjSmVDOVJ6dS1idXd6Ym9kNUZHR084RDlDbTRITVFQQndBaVVVZU1MaHZCZVl4SXJYUE1kZUE3SU5SSU1XajNwMXY4ZGwyeGNMTHN0OTFrakE?oc=5",
+            "title": "76,056 ETH worth approximately $111 million moves between unknown wallets - Crypto Briefing",
+            "date": "2026-12-10",
+            "snippet": "76,056 ETH worth approximately $111 million moves between unknown wallets - Crypto Briefing",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXRleTh6LTYyMjFxN0c4Njdwd29tVXV3NFpqQjJpYUNOUFF3V05iUy03RmJGZ3MtTng2M2JhdFQyTUFUQjYxT3pnUW40MWJiT0VodGtqcm9WUXV1S2ZWX3RWVU90UGJhTmprSVRsU0xBS0FWcE9kS1Z4OVRRQmo3dGNR?oc=5",
-            "title": "Coinbase Institutional moves 165.97 million USDC to an unknown wallet - Crypto Briefing",
-            "date": "2026-11-23",
-            "snippet": "Coinbase Institutional moves 165.97 million USDC to an unknown wallet - Crypto Briefing",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LVnREQ2lwUkVxd0N2SDZYVmZFQmg3U2dVV0xLMTZHcW5sLUtMRnkzcDFzWXBpd3pCM01GQnBqdDJwc21lYjBJbUlQSXZoNmZUeFZQNXNxcw?oc=5",
+            "title": "Coinbase Institutional moves 268 million USDC to Coinbase - Cryptonews.net",
+            "date": "2026-12-09",
+            "snippet": "Coinbase Institutional moves 268 million USDC to Coinbase - Cryptonews.net",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUmNIRXdleC0xdy1ybUo5bzl0di1YQVlLRF9OZnVDTHhoSW9UUm9CSF9TeVRFcWR6Y0ZZaURjczdQSWhqU09LclhnLThCZzRVc0FhNEJrNHlscHVJVmtpbGkwV2Y3eFY2dEVsSFZqOWduRjc2S1l3RDBCeTlLRE5tVDQzdTBjYWlhMFdrUEZxM2Jpd2tlbWdjRXRPbi1zZHM?oc=5",
-            "title": "Ethereum Whale Makes a Major Move: Details of Its Latest Transaction - Kriptofoni",
-            "date": "2026-11-16",
-            "snippet": "Ethereum Whale Makes a Major Move: Details of Its Latest Transaction - Kriptofoni",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44V3RpQ3R5QnBaTmRqSnBUVW5DM1VOdmFQX3lKckZqSXl0ZmNsYWEwZU5Dd09pX1JrWTN3WU5MTnJTbUw4M1dFVFFmT2Q0cjJLZkhKY2pRb2V5bzQzRVdfaUJLQ1o0WWxRa2VlallOcEhUS0xpcjlaTG1tVjV2Zw?oc=5",
+            "title": "Coinbase Institutional moves 184.8 million USDC to Coinbase - Crypto Briefing",
+            "date": "2026-12-07",
+            "snippet": "Coinbase Institutional moves 184.8 million USDC to Coinbase - Crypto Briefing",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84UXp5WGllRGRfMjRvTFhRcWJOREltalRZakJNclNpWHlVODdsLVhLSDhVQURGQWZqYTkyb2ZHREVhOXI5OEZTX2M2MnQ5YTdqY1pwNlVSWFNJMEVUeHhJR1RZSTVSbWptMEtBSg?oc=5",
-            "title": "85,500 ETH moves from an unknown wallet to Binance - Crypto Briefing",
-            "date": "2026-11-23",
-            "snippet": "85,500 ETH moves from an unknown wallet to Binance - Crypto Briefing",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02NUNWVjdnNEJfSVFvU3RPVXdNa1ZjNTJQTXZRNGNvNUl2VFAyT0ZwM1p3TFBYWU1JQ1pQZzMwWDhQVGFQUV9TbFo0TVE4NGFocXNQUGdaMWFZcXBKVTBoMUxheDBMNUREQUZJSXloVDdWY1NNZWQ3TlJR?oc=5",
+            "title": "Bitcoin Whale Awakens After 13.6 Years as $82,000 in BTC Turns Into $32.8 Million - Kriptofoni",
+            "date": "2026-12-14",
+            "snippet": "Bitcoin Whale Awakens After 13.6 Years as $82,000 in BTC Turns Into $32.8 Million - Kriptofoni",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RSnRock9McDRXSWxDVFlTRFFYcGxrbElaeGMzdGNDQW5McEgzbWk1MGRkX1ozT2FVUEV0QjJBQkV0VUdUa1lNZm5MQTZabDZIUS1sb19jeElXQQ?oc=5",
-            "title": "Binance Hacker Moves Over $105 Million of Stolen Ethereum - Cryptonews.net",
-            "date": "2026-11-18",
-            "snippet": "Binance Hacker Moves Over $105 Million of Stolen Ethereum - Cryptonews.net",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX3IwN0hfMnBNOU10elN2VjJTMWdXSnZLbnNpVG83Y2lmeFhHem85TFdseUN0U1czdVVxVlhEZEdrRDA5OGhuRFAxcHl6U1NIUy0yX21vZERFZlhoRWVKWnNUTFdOejFqZzFObWd2bUlxMHotTHdRc2F2amtUQzZiMnExT2g?oc=5",
+            "title": "A transfer of 11,997 ETH linked to Binance’s Oc... - Pluang",
+            "date": "2026-12-04",
+            "snippet": "A transfer of 11,997 ETH linked to Binance’s Oc... - Pluang",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRUptNDJIcDVkdndxXzBXUllmSkhHaXpZS2JhVEFVa3A5N0JIRFEtaEkwRDVyRzNHQ2lhLWNQNW1NQ3dfN092ZkR5YURta29ONm55QWVDQktuWlRqbFRNbFdoRTFiTDA4eHBzT3Q5SjJzZkd5WXg4RUVQMTZadEl0TFJiMDJtcmZ4N2FMbWNWVVdXTlRCOWdyWg?oc=5",
-            "title": "Binance moves $210M USDT to unknown wallet via Solana, signaling routine transfer, not a trade. - Pluang",
-            "date": "2026-11-28",
-            "snippet": "Binance moves $210M USDT to unknown wallet via Solana, signaling routine transfer, not a trade. - Pluang",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9paUpDS0xwM0ZFYmlZMlZqR01YUkxTamp1aU55bFRKM25adXRmVzZtdGFTSDZqRzFaczlHUUduM1IzNHJsazZIN3pKV3VJTWRkRzhpVTd1WFkta3h4SncwNENVSGVidFhySktMdnYzSkVNWXBEUlE?oc=5",
+            "title": "Wallet moves 3,940 ETH tied to Binance hack 2026 - Crypto Briefing",
+            "date": "2026-12-08",
+            "snippet": "Wallet moves 3,940 ETH tied to Binance hack 2026 - Crypto Briefing",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSk9LTHJnYzdsYVFrbWViUzhKa0JXOFRmU0FkOUdPa1Z0aXNtRFZwamVfeGFDR1ZyVHk3dzRzNHo4TExmZkxzQ2h4Nzc2eXFwcXYxMEpieVNudUtSRy1zN2daS25US2xkdHZKMll4ZTctQnhnSVR4akpHdVZfYTdaOA?oc=5",
-            "title": "Coinbase moves 127,745,921 USDC from institutional arm to its exchange - Crypto Briefing",
-            "date": "2026-11-21",
-            "snippet": "Coinbase moves 127,745,921 USDC from institutional arm to its exchange - Crypto Briefing",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxUTRMXzBUR211M0hfLWE3akw0cVBLbnBrVmtZTi0tR3FXcmVOczdjbzZzQ0VBcDM5WnEwUFV6eHgxVVM4d2JBOTduRng0Mk4tb1F3a2x5OWVzMUwxTVprUUFaLWVMT2ZhdzZZSEZuY2h3dkx5M3U4Z2JLNA?oc=5",
+            "title": "An unidentified wallet transferred 76,056 ETH w... - Pluang",
+            "date": "2026-12-10",
+            "snippet": "An unidentified wallet transferred 76,056 ETH w... - Pluang",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GWFpVSzB1eFZrdkg4TXFoelA1MC1vNzI1TzBhYnNndXl5Q3VRRjhqYmdOLUFsZEVVellKTlNPMWd5REt5bDdDZlI5ZnNTcVczdmdRQS11eGtjMEh1WjA0T3B1a2pBakN5cklUUFZzVFpfRXRlaUczN2lPQQ?oc=5",
-            "title": "Coinbase moves $100M in USDC to an unidentified wallet - Crypto Briefing",
-            "date": "2026-11-21",
-            "snippet": "Coinbase moves $100M in USDC to an unidentified wallet - Crypto Briefing",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vV0QtVnJiS0paSTkydEYxRVB0SnVjdkRSaGp5Y0lGRmNoVmVMR2pHLUNScE1yY1l6SE9mdFVPX0oyaGtGQVJkNndyOEFON1pkdl8ydE1CZ1VsZUo4dWdyUGJtc25ncnl6dDVXNF9MLVF1RTlpcGNoUmpoU0s?oc=5",
+            "title": "Dormant Ethereum address holding 50,399 ETH wakes up after 10.9 years - Crypto Briefing",
+            "date": "2026-12-10",
+            "snippet": "Dormant Ethereum address holding 50,399 ETH wakes up after 10.9 years - Crypto Briefing",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWW5seVEyTFlOR1Y1SGQtcHhrMGhkWnAzdFB6UmFLLTRrU1lGSjFFWkdtelBRWko5cS1NUmQyZ01COW5tVUplbjdBQTNnV1AwakRJME1xTDlEak9aZm5MT2ZvdGtualNvdmpJUUpSc0g0dE5jNHF0dVQ1RjdrNHJzclJteDk?oc=5",
-            "title": "Tether Treasury moves 165.9 million USDT to an unidentified wallet - Crypto Briefing",
-            "date": "2026-11-21",
-            "snippet": "Tether Treasury moves 165.9 million USDT to an unidentified wallet - Crypto Briefing",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZWUMydlhQQWFoOHI5VjJQRXNpVm1RdUY3WTRFNEhlUDNTVi0yeHFydUtZWU1ZT3E3LUcweDU5eFE5NE1DeGJNUWc5N2tUQ0JZRU5RRW4tMjZidzZzV3k4cDZKeXN6VWQzUFV2VVFjVkd3cDRnZ3dB?oc=5",
+            "title": "Coinbase moves 100 million USDC from institutional wallet to main exchange - Crypto Briefing",
+            "date": "2026-12-09",
+            "snippet": "Coinbase moves 100 million USDC from institutional wallet to main exchange - Crypto Briefing",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92Vjl5em1kSTVwRzhUVDdMNW5BSzYtTHhJOV9JT0FMREVCdVFLdTBHMVVjTFVRT2hWZ2VKYUY2RmFhQjk0Y2FjUG0yU2FEbmFkQ3ZkdkFROTJOSXdoNXdfS043eUdmTlZJTDNRd2VwRE4wdFE?oc=5",
-            "title": "9,293 Ether moves between wallets tied to the 2026 Binance hack - Crypto Briefing",
-            "date": "2026-11-23",
-            "snippet": "9,293 Ether moves between wallets tied to the 2026 Binance hack - Crypto Briefing",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SLXNkVG1SRVJVSFZYLVNCR0ZUSEp4ZUY3eHh4UE51SFU3bGJTMkNabGVKaWd5NUtocG9KbDdIT1ZFUFF6UTlBZEZfNEtrLVlnVjNhYVFLMDAxMWQxbWRPMFRHc1d6WG5qM0huZENscjkyVDZD?oc=5",
+            "title": "Bybit CEO Ben Zhou opens up about the emotional toll of the $1.5B hack - Crypto Briefing",
+            "date": "2026-12-08",
+            "snippet": "Bybit CEO Ben Zhou opens up about the emotional toll of the $1.5B hack - Crypto Briefing",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55RzZTVkd5bmFjelFySV9QWUdCekt4LU5TWHZkakI0SWsxRHZNenplbU8xUmJWS3BaelhfZjNfdWlmUXE3V1djYlNSWlRMOHhrTkVodlBTM2p6QlZmTmlxcGdScXpDeXRqdmdnNHl3?oc=5",
-            "title": "USDC Treasury mints roughly $146M in USDC on Ethereum mainnet - Crypto Briefing",
-            "date": "2026-11-19",
-            "snippet": "USDC Treasury mints roughly $146M in USDC on Ethereum mainnet - Crypto Briefing",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPODZnc1R4TGplcHRTMDN1dFMtOXU3MElqWDhjdzRlNnI2QVp5aVlqc0VIdFQ3WlltNGsyRHd6OEc2ZVVlVl9pOXcwOHJlVjduTjJUN0ZDY19SMFJZeXpFdHJYZmp4bjZ4TXZXdHN5VDJTeGRub1B0bmppcS1HTWZKQm1EZFFqamM?oc=5",
+            "title": "Whale Alert Confirms Transfer of 1,100 BTC from Coinbase - Coinfomania",
+            "date": "2026-12-15",
+            "snippet": "Whale Alert Confirms Transfer of 1,100 BTC from Coinbase - Coinfomania",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwWUNiQVN3Y2VxcUh5V0JtdXNEay1EQmhSbTFRaWhFQ3NYaFJiQWhtcXNuNEdrUk9KM25VWkFIWlpyZUxyamRCMWd4MjlUeUg4ZE9rejRMaGJUWWhBME1BV2J0ejlvVVl0Qk9JZXlCTGZlQWpVQWtZZQ?oc=5",
-            "title": "American Bitcoin secures $150M credit line from FalconX - Crypto Briefing",
-            "date": "2026-11-23",
-            "snippet": "American Bitcoin secures $150M credit line from FalconX - Crypto Briefing",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZmZpX0J0T2hOcnFnTm8zZTQ3LU8zUTRvWk4xSVBQcllEb2UyX3ZkdzFQaVBNaUdOa3hQQTBHTEw2eTBDTnc0S0Q0VmdNTi10Y3ByM09iWnBxQmFpN0ZNT0pvcWlHRWhHUXZ4d3VPRXBxdzI4S0ZvSDJ1dEhPYWNQN1kyMlJCQQ?oc=5",
+            "title": "Whale Alert Reveals 1,928 BTC Transferred to New Wallet - Coinfomania",
+            "date": "2026-12-12",
+            "snippet": "Whale Alert Reveals 1,928 BTC Transferred to New Wallet - Coinfomania",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HdmpJczdyVjFZc1hjX3ptMXVJOGljaGVEYkNXSEtOblJWV1dHSzBXQjJydW9MRDRGcG9OcHNuV1Ria3hSMFM5YlNRMndZQVBiX1U3RVNUbzR3ZU5XRnFuSGE0VlBXdGhM?oc=5",
-            "title": "Circle mints 500M USDC on Solana in about 20 minutes - Crypto Briefing",
-            "date": "2026-11-21",
-            "snippet": "Circle mints 500M USDC on Solana in about 20 minutes - Crypto Briefing",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTXVaV3pBcGhNOGQwY1dUTUVLbmRpUV92a1NOSi16V3JfSFUxbU9SZmloNFBndi1RUlk1OFhNcGFfSDl2ZWhiUExwU2hWYy1mTkxoOF9CTzVPeDdMZWUxRVdyS0dRV24yaUNzU3pxczlUMG5vX2ZSTms2Yml5N0hnRDM1bjJsdXk3RXc?oc=5",
+            "title": "Whale Alert Reports Transfer of 3,238 BTC, Market Sentiment - Coinfomania",
+            "date": "2026-12-14",
+            "snippet": "Whale Alert Reports Transfer of 3,238 BTC, Market Sentiment - Coinfomania",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNemlrSjE0QWlKNWpkWDhxbUQ5QVhOTl90MmlnUTNYbXEyd1BWQVZibWhOTHhoYU10Ty1aYW1yal9ocFNEQWFHSlBZVV94c3dmLXRCLWMyZjl4Uy0xNG9GOHVkdHJLMDdzcnlqZmRZSFhiTGl4Z2ZWWjBtd1BBLVR0eTRtMk1hdVJkRURz?oc=5",
-            "title": "134M: Whale Alert Reports Major USDC Transfer from Coinbase - Coinfomania",
-            "date": "2026-11-22",
-            "snippet": "134M: Whale Alert Reports Major USDC Transfer from Coinbase - Coinfomania",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWS2tHclRVN2xqTy0welNOZDNuakZ2MlBYMUNXcTgydzdENDdxd1hpc043RU55ZGY0VHdlbVhETjRZM2JDN0h4cnlITktvWFBRTGFma3kxNW5xTlFYa0xJejhaSVctVnNmbjBLOEhJMzhmZjBzN3c?oc=5",
+            "title": "Ethereum’s Dormant Pre-Mine Address Awakens - Coinfomania",
+            "date": "2026-12-11",
+            "snippet": "Ethereum’s Dormant Pre-Mine Address Awakens - Coinfomania",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zWEVXVVhtZndvOG1JUUJ4VG1QNV9xNDJkNnhjQjdOb01xSDhXcThNUG1FOGxmcHc2dFVoRkNVUTlEeGVXMG1Qa1AzVElwWEZnX0wwaGlyTTA3d1M4QzJsSUdXNHBnb2xPdEtMZHlIYzFhb0NrU01N?oc=5",
-            "title": "Unknown wallet sends 200M USDT back to Tether Treasury - Crypto Briefing",
-            "date": "2026-11-28",
-            "snippet": "Unknown wallet sends 200M USDT back to Tether Treasury - Crypto Briefing",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPby1Ic1ZHTUpFRlZRSFhOSGpKZFBValM5MDdUbnZ1MG1DMDA2SlN6anFzdmlKdHd4OUk4SzN4U1lkOG02eVBVelV4YmktdU1MSDItSmhSbmd0YkFlQWxTcVdmZF9ndGxDTngyVzVoMmlYWU4xdFljNXhuOXVYNjY2LU5QTU4zOTJoOXc?oc=5",
+            "title": "Bitcoin Whale Activity: Unpacking the Movement of 1,206 BTC - Coinfomania",
+            "date": "2026-12-12",
+            "snippet": "Bitcoin Whale Activity: Unpacking the Movement of 1,206 BTC - Coinfomania",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhbDJidUZ6b21BdTQ0NmxLVFdtMnV6Vk00QURlNjd5Y3p4RHUxdHNVaklqMmlMMTFKQUJfQjdDNUlNeURmdWxfRmRqY2FOLUMwempRaVNKbXNtNld2QXJXSzJRTkF3bWltYUpjYUJNTkg0TTI1My1yVWwzVWc2Zw?oc=5",
-            "title": "Binance hacker moves 11,989 ETH worth $20M to unknown wallet - Crypto Briefing",
-            "date": "2026-11-27",
-            "snippet": "Binance hacker moves 11,989 ETH worth $20M to unknown wallet - Crypto Briefing",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16NnBSbWNYVG5JTHd1OUdaeVRjRjV0MGNpX3l3TmpLbC0tOFljTDJ4b3pMQldYUG1UUW9ZZnY2UGdobjRZU0hFSVl1eDBoSTVMOF9rRjJOak5jSFBkODRuSW5KRGw4LVVYdEQtZjFGUG5tVHc?oc=5",
+            "title": "Whale Alert Reports Transfer of 3,546 BTC - Coinfomania",
+            "date": "2026-12-10",
+            "snippet": "Whale Alert Reports Transfer of 3,546 BTC - Coinfomania",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zNDNESG9HMzVsVVNtMFJrZUl5cmRCUEZmYWdJZVlPb3MyanBvaEpCWFE3NEp1RkhQOHFNd2lUbTdCc1FHNV9GYVAwR0xHbk8xNm1BcmFiX3JvbHRwQ28yeDduWkxpZkI3ckJWcDdOZGk?oc=5",
-            "title": "Upbit and Bithumb flag SKY and USDS as trading caution assets - Crypto Briefing",
-            "date": "2026-11-23",
-            "snippet": "Upbit and Bithumb flag SKY and USDS as trading caution assets - Crypto Briefing",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTFdqX204YVdlMS1qVlFBQjdDbjZWRWRiTERjckt4UUNiMy15TXhwb1M0cWllNEtQQUVXSUFDaE5JZlktQVNTOEluU2N5Q3ZSZ0E4UGFSRzJSYmFmbEJfUEszQW1wTVZoZ3VkOFJRT0xXZVg1eUxpMUltTWNmXzc0ekFySTduTEplRm5UNjFB?oc=5",
+            "title": "Massive Bitcoin Transfer of 7,443 BTC Sparks Market Curiosity - Coinfomania",
+            "date": "2026-12-15",
+            "snippet": "Massive Bitcoin Transfer of 7,443 BTC Sparks Market Curiosity - Coinfomania",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcHdrUHBDVkZzVkt3STVFQTV3OUtjWTRaeDYzLVFRaV9mYmpYLUpWR29sOHBQejdwMzRaRE5iU2dFdGZzbWNPMDRUcW16Yndsc19OdnJ6Sk5jSEpKNkxYVnZQMGRhbU5nQmoxbjdDZDVxYTZOU0ZQTHNxMC03ZUp0ZEZB?oc=5",
-            "title": "BlackRock leads $389M Bitcoin ETF exodus as November outflows hit a record - Crypto Briefing",
-            "date": "2026-11-28",
-            "snippet": "BlackRock leads $389M Bitcoin ETF exodus as November outflows hit a record - Crypto Briefing",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMFJuaWZfSThGbklNRkpvOTJibDNoSnJGMEc1YTZBdTNhWmVaZm56UGRyVkFoUDUzRk8tdEM1VEdwcTBxVUFEQlBoc2hhR2NiNks5b0l5VlEtOHprUUZwSnRvZU5pbDBtNjJZbDE1RWZDRldJT1MtVUM1VVVvenBjRkxLNVFJc2Jz?oc=5",
+            "title": "Bitcoin Sees 1,206 BTC Transfer to Unknown Wallet, Raising - Coinfomania",
+            "date": "2026-12-12",
+            "snippet": "Bitcoin Sees 1,206 BTC Transfer to Unknown Wallet, Raising - Coinfomania",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPR1dfVm9laFRZSU5fVk9DYkxyQTFONF8zSmIycERPcWpoY2NCcDJyekxCamRSaHlIRXhyNkRzOUhIM1JuQjZ3UFlzM1JoUUp6U091NXNRVW81STdNeFNZZjRWQW1fOE54UmxaVm0yYWlTV3NmaHBHRHBHcEtxWmFXTFFKSmw?oc=5",
-            "title": "Whale Alert Confirms 1,095 BTC Transferred to Coinbase - Coinfomania",
-            "date": "2026-11-23",
-            "snippet": "Whale Alert Confirms 1,095 BTC Transferred to Coinbase - Coinfomania",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJdk95RXJIeDYwRzI0OWdSaTBXd04zWTg3d2hfQnFIUThlMGF5emMxcm55WEl6QW1jQTZ3eXFMTzdsMnVJczQxMm9ieV9kbGJQRlJ0UkZfcTFxdUxVcnFxX0h1TzAxZ2ZnT2EzYg?oc=5",
+            "title": "Coinbase Moves $217.6M USDC as Polygon Launches Payments - cwibc.co.id",
+            "date": "2026-12-05",
+            "snippet": "Coinbase Moves $217.6M USDC as Polygon Launches Payments - cwibc.co.id",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc1dRSm0zQm5INTJ6LWdmUmZDek9aY0J3UWdtUzF3R21EeDdwcGRMRE9UWWdXSXhTNDVDbE5iOFRJWm1jaVByQURvaVJUeV91UGd4enExUEJKcWVneHZwcnlLWWx4ZGRvWXp5VDRFMlQtbXBsdW01emk3ejI3LWlOS0hUUTM?oc=5",
-            "title": "Ethereum Whale Moves 85,500 ETH to Binance, Influencing - Coinfomania",
-            "date": "2026-11-23",
-            "snippet": "Ethereum Whale Moves 85,500 ETH to Binance, Influencing - Coinfomania",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QMm9aZjQ2WHFISTdsMnpVeHlYdEZab2RJV2FTZ2VaeEMySTQzLVczUllua0xyRlh4R3FGLVJybTREQVNVZTZvTUNPa2NETEpiMUdWdTB4Ty03Y3M3S1VjLTNIUQ?oc=5",
+            "title": "Ethereum Wallet Moves 3000 ETH as World Liberty Cuts Debt - cwibc.co.id",
+            "date": "2026-12-04",
+            "snippet": "Ethereum Wallet Moves 3000 ETH as World Liberty Cuts Debt - cwibc.co.id",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQVAtLXVnSFplVERYNDZRV20zWkJTSllMTmRPYXhDQnlUeV95R3YzNGUwanprdGJFdld0cDNYcVc2TXZFYkJXTHJzWHA5dVJWSlQ3S0psZnVQRWlzUlg0eXlvcEh0NVFram55dWZVZ3RtY2Uzel9SSko0SHU3SjlfU1NQdG95aDZna0xz?oc=5",
-            "title": "Whale Alert Reports Significant XRP Movement, Market Reacts - Coinfomania",
-            "date": "2026-11-17",
-            "snippet": "Whale Alert Reports Significant XRP Movement, Market Reacts - Coinfomania",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55d0RWQ0NoY19Ib21yOWszY0xDWHZjbEZ0eUd0cjVUSUhSZEQzZ2JDTXlXSTlCZFdUTHVxeldBYk5yR25qeGFJdzVDbUdOalNUS2xFNlo3bkU2NEJZTUJ0VUlSMHBWNXlY?oc=5",
+            "title": "Exchange Internal Transfers: Why Big BTC Moves May Be Internal - CoinGabbar",
+            "date": "2026-12-09",
+            "snippet": "Exchange Internal Transfers: Why Big BTC Moves May Be Internal - CoinGabbar",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xall6YlZUX18wb25weWlZODFrbVA2TmhNX1BPQXdSTVZBb29Rb21PcnhzTDVMdkVZeGU2aTQ4d3gwcEEwTmluaXJXMFEwRW9yRnE3SFhXbUo2d2ZTcTQweHgxRE50MWlTbll1eVkyM3hxcEJ6VmhyS0NmeFczWXM?oc=5",
-            "title": "Major USDC Transfer from Binance Sparks Attention - Coinfomania",
-            "date": "2026-11-24",
-            "snippet": "Major USDC Transfer from Binance Sparks Attention - Coinfomania",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94enpvZ1ZPd0FkWmJ5OGdyaEJGQ0dNbkp4aDNmVEtpMzluOTdBWlVHeEtZVXdBSjFvSTdRT1ZUa0QzU1lMcVB1TXNVOFdZS3FKTUFDdjAzTkZLMVRxSVA3d3ZlTEtXVlo2V3JmX2JmWnZMUVnSAXhBVV95cUxPWjc5YjgyME0zNTJfN1djNWlxTVU4ZDNOZ3FLbzR3M19xQm11UUhqRTBUMEFKa2FqNmUybzd0ZXRLM0ZoU3pyREx0YTZFOTM0cjg5LXNqcnB0eV82SHQtT3djNk9RV2hhd00yNnRkbmRtaFRHQ1F2cEo?oc=5",
+            "title": "Bitcoin Price Recovery: Nearly $6 Billion Hits Exchanges - Bitcoinist.com",
+            "date": "2026-12-10",
+            "snippet": "Bitcoin Price Recovery: Nearly $6 Billion Hits Exchanges - Bitcoinist.com",
             "kind": "rss_result"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUkJkZy1za1M4cUR2WEZ2amI4U1ZLb0dTdUdpSzRfOV9kYkxWMnczME8xczdoZzJSOHJwcVBiOGc5cmM4c01OdmRwLTdtckdkdUk2UGtZdjRUU3l0ZDRxaUhIclg0NVAyODNBU0IybVR4aXMzdmpGNnBpUWxUSnlxWWxGNHV3Vk9K?oc=5",
-            "title": "Coinbase Receives $237M USDC Transfer from Unknown Wallet - Coinfomania",
-            "date": "2026-11-22",
-            "snippet": "Coinbase Receives $237M USDC Transfer from Unknown Wallet - Coinfomania",
-            "kind": "rss_result"
+            "url": "https://x.com/whale_alert/status/2132819176204951924",
+            "title": "Whale Alert · Binance",
+            "date": "2026-12-15",
+            "snippet": "200 https://x.com/whale_alert/status/2132819176204951924 2026-12-15T13:37:09.214191+00:00 Whale Alert on X: \"🚨 🚨 🚨 1,200 $BTC (55,058,496 USD) transferred from unknown wallet to #Binance https://t.co/30dLBIrd3m\" / X Post Log in Sign up Post Log in Sign up Whale Alert on X: \"🚨 🚨 🚨 1,200 $BTC (55,058,496 USD) transferred from unknown wallet to #Binance https://t.co/30dLBIrd3m\" Conversation Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people Whale Alert @ whale_alert Follow Live reporting on large and interesting #blockchain transact",
+            "kind": "verified_source"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTDY0MjBHU0EwZEQ5QUF5cWxQV1g1aDlyYU01b0J3Zi1ER2JRZ25MLWg1X0NrdWtUaUJaMnlfdWlLaG4zSk1DcHh0WHZxU2FIclJ2Ri0yLUFmaVZtWWt6ejUzalVPTkhuSk9ER1RKMXB4WUp2QWdSc3VBNThoZTZmb0duYm1oYUNy?oc=5",
-            "title": "Ethereum Stolen Funds Move Raises Money Laundering Risks - Coinfomania",
-            "date": "2026-11-17",
-            "snippet": "Ethereum Stolen Funds Move Raises Money Laundering Risks - Coinfomania",
-            "kind": "rss_result"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVmJqQUFBUmowbHVkQU9fZWRHeV9oVjdTUElnd09uWlhYakhxSVI5QkkyTHlubE5qTVJVTEw1X242SVg5djU3S3hQQ3JYRGFWcFFwbDZDdFhIMWJpamxWX0hUdkJ5ejJJOWdhakhLWEhfMzhMYVZoenlua0ZQQkYtcGFZQ3Zudw?oc=5",
-            "title": "Bitcoin Transfer of 2,057 BTC Sparks Market Speculation - Coinfomania",
-            "date": "2026-11-21",
-            "snippet": "Bitcoin Transfer of 2,057 BTC Sparks Market Speculation - Coinfomania",
-            "kind": "rss_result"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NaVJuMWJ2U1lGd3Fic0lVVXNZSDQzcmJYOVltc2NxaEEwcG03dmZQVkl1Z0dhMlU1QTJXeXN1c2xvV1lWNEdBcVk2TGl4WkYydmd0Um1FeFJOdXpXbkhNYlI4N21zWDY2dW1JclV0aXFBc19LeEVJWlpfSEw4Q0U?oc=5",
-            "title": "Bitfinex Transfers $126.3M USDT to Tether Treasury - Coinfomania",
-            "date": "2026-11-18",
-            "snippet": "Bitfinex Transfers $126.3M USDT to Tether Treasury - Coinfomania",
-            "kind": "rss_result"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcHVXcWRqOVE2cTJKUnBMaHItTnBBdjd3VEJCLUZqTTB0eTJBX2dEN1FQS0N2NGNQLWpfdnZKNl8ycWdwVF9wS3VJQlhmTzF5T2hldDJleTZUdWtQa0Vtd3ljNFp5RF9henljdE5NdHpuQm84RTRzczdMaTFjeFFXTVRTbzg?oc=5",
-            "title": "100 Million PYUSD Transferred Between Unknown Wallets - Coinfomania",
-            "date": "2026-11-18",
-            "snippet": "100 Million PYUSD Transferred Between Unknown Wallets - Coinfomania",
-            "kind": "rss_result"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX3JlZWhEeGJWR3dDMTJnOUVCU2pwV3JTVkFfMGo2ZFV0Vm00ZDQwdlRuczFlMGx3di1SOUJuWndXSzBsUzlIeFdLdkt0dUVjc19hRHczRTVVSnZsWWMybmdGSVFoT0doTTlGcnRScEpkZWtIZkYydkFMd0FnblN0X2V2cw?oc=5",
-            "title": "ZKSync Reveals Keynote Insights on Prividium Connect - Coinfomania",
-            "date": "2026-11-16",
-            "snippet": "ZKSync Reveals Keynote Insights on Prividium Connect - Coinfomania",
-            "kind": "rss_result"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vQUtReUtvaXJJczV4T2phd2o5SWRkdDRwMzlQV2g2WkN2aEpicjB5YlNvSXlvMDdWT01QSjN0dklVMWZqb2UyQVFJNzNBWEVRUVNDSExwaFctaHJia1dQTW0yRFRpV3V3M0dGS3J0bkp1QlVXYkRhcDEzbEJwSHc?oc=5",
-            "title": "Coinbase Transfers 127.7 Million USDC From Institutional Arm to Exchange Wallet - Hokanews",
-            "date": "2026-11-22",
-            "snippet": "Coinbase Transfers 127.7 Million USDC From Institutional Arm to Exchange Wallet - Hokanews",
-            "kind": "rss_result"
-          },
-          {
-            "url": "https://www.tradingview.com/news/cryptobriefing%3Afe5b2e1fa094b%3A0-3-269-bitcoin-moves-from-coinbase-institutional-to-an-unknown-wallet/",
-            "title": "Whale Alert 本期原文",
-            "date": "2026-11-27",
-            "snippet": "Crypto Briefing 援引 Whale Alert 报道 Coinbase Institutional 热钱包转出3,269 BTC至未标记新地址，未证实是买入或卖出。",
+            "url": "https://x.com/whale_alert/status/2132816219031863365",
+            "title": "Whale Alert · Kraken",
+            "date": "2026-12-15",
+            "snippet": "200 https://x.com/whale_alert/status/2132816219031863365 2026-12-15T13:37:09.593506+00:00 Whale Alert on X: \"🚨 🚨 🚨 🚨 2,000 $BTC (91,174,469 USD) transferred from #Kraken to unknown wallet https://t.co/I4J2Ahq20d\" / X Post Log in Sign up Post Log in Sign up Whale Alert on X: \"🚨 🚨 🚨 🚨 2,000 $BTC (91,174,469 USD) transferred from #Kraken to unknown wallet https://t.co/I4J2Ahq20d\" Conversation Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people Whale Alert @ whale_alert Follow Live reporting on large and interesting #blockchain transact",
             "kind": "verified_source"
           }
         ],
         "has_update": true,
-        "checked_at": "2026-11-29",
-        "date": "2026-11-27",
-        "source_url": "https://www.tradingview.com/news/cryptobriefing%3Afe5b2e1fa094b%3A0-3-269-bitcoin-moves-from-coinbase-institutional-to-an-unknown-wallet/",
-        "summary": "Crypto Briefing 援引 Whale Alert 报道 Coinbase Institutional 热钱包转出3,269 BTC至未标记新地址，未证实是买入或卖出。",
-        "whale_summary": "11月27日报道：3,269 BTC由 Coinbase Institutional 热钱包转至未知新地址。",
-        "market_summary": "原文指出可能是客户提币、托管调整或地址轮换，没有公开证据将该转账直接联系到资产出售。"
+        "checked_at": "2026-12-15",
+        "date": "2026-12-15",
+        "source_url": "https://x.com/whale_alert/status/2132819176204951924",
+        "summary": "这两笔资金方向相反，未披露最终持有人或交易目的，无法据此确认买卖。",
+        "sources": [
+          {
+            "url": "https://x.com/whale_alert/status/2132819176204951924",
+            "title": "Whale Alert · Binance",
+            "date": "2026-12-15"
+          },
+          {
+            "url": "https://x.com/whale_alert/status/2132816219031863365",
+            "title": "Whale Alert · Kraken",
+            "date": "2026-12-15"
+          }
+        ],
+        "whale_summary": "未知地址向 Binance 转入 1,200 BTC，Kraken 向未知地址转出 2,000 BTC。",
+        "market_summary": "这两笔资金方向相反，未披露最终持有人或交易目的，无法据此确认买卖。"
       },
       {
         "name": "Murphy",
@@ -1098,55 +1359,76 @@
           {
             "url": "https://news.google.com/rss/search?q=Murphy+BTC+whales+onchain+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
             "title": "Murphy BTC whales onchain",
-            "date": "2026-11-29",
-            "snippet": "RSS独立查询：1条窗口内结果；结果另存rss-results.json，语义筛选后才入观点。",
+            "date": "2026-12-15",
+            "snippet": "RSS独立查询：0条窗口内结果；结果另存rss-results.json，语义筛选后才入观点。",
             "kind": "search_receipt"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMRFl3VUc2U3pqS0UwbGNYRFdIN0o1SlpINjYwUzBSZlhFcHU5Z0V6VEl0UkhIVV9LS3lyWTE3ZTk3dV84Uk9CRDNGOGFfTl9ieUtHOXNXY1YxelkwdWZRbFZn?oc=5",
-            "title": "Odds of Jensen Huang Returning as NVIDIA CEO Rise to ~19%, Jumping to Second Place - 深潮TechFlow",
-            "date": "2026-11-23",
-            "snippet": "Odds of Jensen Huang Returning as NVIDIA CEO Rise to ~19%, Jumping to Second Place - 深潮TechFlow",
-            "kind": "rss_result"
           },
           {
             "url": "https://news.google.com/rss/search?q=Murphy+bitcoin+ethereum+market+analysis+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
             "title": "Murphy bitcoin ethereum market analysis",
-            "date": "2026-11-29",
-            "snippet": "RSS独立查询：1条窗口内结果；结果另存rss-results.json，语义筛选后才入观点。",
+            "date": "2026-12-15",
+            "snippet": "RSS独立查询：5条窗口内结果；结果另存rss-results.json，语义筛选后才入观点。",
             "kind": "search_receipt"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeG1ERi15aTd6bzhBMlFqRDlXZzRtNDRFV1VoZVJ5Rll2bVFoM205VTJ5R2plTWVXTnBLLWxoV0xGdUYycGlFam4ycG1USW4yR0hmNHRlQUotemloaWpjRzZkNTJNcG1CZmxHUnVKMjlZVHhyRF93ZWdCUnVfV3dhQkZJS0hQS2c?oc=5",
-            "title": "Bitcoin Falls Below $62,000 As Senate Rejects Iran War Powers Resolution - CryptoRank",
-            "date": "2026-11-19",
-            "snippet": "Bitcoin Falls Below $62,000 As Senate Rejects Iran War Powers Resolution - CryptoRank",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwemwzQ3JFZDNqV21zS2pWSjdUSzJkOWhKb3dWajZkbWl6SEMwLThmUkY4dC0tU1hJTDFLbUJ1RUptVU5SWHZqUG81cFFrUnRKdVpLZWE3dzFqOGx2czQxVGNiOTB0cWhudXgyZ1M4bjB0RzQ?oc=5",
+            "title": "Bitcoin active capital unrealized losses reach 45%, AVIV indicator once again signals historical bear market bottom - 深潮TechFlow",
+            "date": "2026-12-08",
+            "snippet": "Bitcoin active capital unrealized losses reach 45%, AVIV indicator once again signals historical bear market bottom - 深潮TechFlow",
             "kind": "rss_result"
           },
           {
-            "url": "https://en.coinotag.com/murphy-bitcoin-btc-short-term-supply-underwater-73",
-            "title": "Murphy 本期原文",
-            "date": "2026-11-15",
-            "snippet": "⚠️ 仅核媒体公开节选、未核本人原图。11月15日转述称短期持有者供应约73%低于成本；本次保留原日期，未发现可核实的更新指标。",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XNnpZTWRoYlNLYlZJY1VMdFBBZjFGUHhQeENNQlVHUXYwRG1XZjdoV0RVak9oRlZuaWJPTW9GQmJmS1R4SzN0aUhNT1VBMzBac3Q2Zmo1OVF3UQ?oc=5",
+            "title": "Bitcoin’s 7% Drop Shifts Toward Spot-Market Selling, Murphy Says - www.tokenpost.com",
+            "date": "2026-12-15",
+            "snippet": "Bitcoin’s 7% Drop Shifts Toward Spot-Market Selling, Murphy Says - www.tokenpost.com",
+            "kind": "rss_result"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWHhTVjMta21IZjE5M2xfV1VwNFltN0pHOUgxb1NuaUx1cE82YW4zTVV1MVpPZTR5QjNqa1dkUklaRGt5eGpITEFJMGh5MVdMaHJTbl96czZXa3U1eWUyR09DQzdTbU1zSlhxSnNKU1RHMEFGa1Z0eGJoQ1RjZHJFaGMwMWtCTFMtNFN4dVMxQnMzbHplaHZuVDZmbFFlbmY2VDJkTTluanQtSmh2T2l5R0lZZmgwUUVUbXVDcVZTYmpoanBaWHFGRUlTUHpHNDhGWGJqakVXSFk4THlrZ3c?oc=5",
+            "title": "Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In Earnings Per Share From The Combined Business - Stocktwits",
+            "date": "2026-12-09",
+            "snippet": "Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In Earnings Per Share From The Combined Business - Stocktwits",
+            "kind": "rss_result"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93QUpwX0pwNmVsdjVleXBLQXk5WjFCNDRrRWJORzlqREFGSWNvU2w0dXpSbVRrRXNwRC1nbnZJcnEzUnlpNEVEbzlHVmlabVFQWmNmMllmT05qQQ?oc=5",
+            "title": "Bitcoin’s Long-Term Holder Losses Show No Clear Decline - TOKENPOST",
+            "date": "2026-12-02",
+            "snippet": "Bitcoin’s Long-Term Holder Losses Show No Clear Decline - TOKENPOST",
+            "kind": "rss_result"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0VE1KU3pVRldBV0ZUU1FoUjdzZDZSU1JTakpIdnlqd1lDbDJoVlV5NW13RGJlanNBdlh4QjduMUFOTTV6U09EV0JXbG1pZnVuTzhpNHRuMERrTlI5bjdlNDROY21BQnItZHc?oc=5",
+            "title": "Kalshi Asks Supreme Court to Wait for CFTC Rules to Settle - Altcoin Buzz",
+            "date": "2026-12-14",
+            "snippet": "Kalshi Asks Supreme Court to Wait for CFTC Rules to Settle - Altcoin Buzz",
+            "kind": "rss_result"
+          },
+          {
+            "url": "https://x.com/Murphychen888/status/2132755621091164505",
+            "title": "Murphy 本人 X",
+            "date": "2026-12-15",
+            "snippet": "天，BTC又跌了7%，是谁在卖？ 从昨天早上8点到今天下午3点40分，BTC从$47,603跌至$44,269，期间最低触及$43,658。 通过对现货与永续合约的主动买卖量、未平仓合约量（OI）、资金费率及多空清算数据进行交叉分析后，我发现，这两天市场的主导力量发生了明显变化。 1、12月14日，期货市场主动卖压占主导。 2、12月15日清晨，多头集中清算放大跌幅。 3、12月15日午后，现货卖压明显增强，与期货形成共振。 其中，最值得关注的是今天的两轮下跌。虽然跌幅几乎相同，但背后的交易行为却存在很大区别。 👇展开说说：\" / X Post Log in Sign up Post Log in Sign up Murphy on X: \"1/5｜2天，BTC又跌了7%，是谁在卖？ 从昨天早上8点到今天下午3点40分，BTC从$47,603跌至$44,269，期间最低触及$43,658。 通过对现货与永续合约的主动买卖量、未平仓合约量（OI）、资金费率及多空清算数据进行交叉分析后，我发现，这两天市场的主导力量发生了明显变化。 1、12月14日，期货市场主动卖压占主导。 2、12月15日清晨，多头集中清算放大跌幅。 3、12月15日午后，现货卖压明显增强，与期货形成共振。 其中，最值得关注的是今天的两轮下跌。虽然跌幅几乎相同，但背后的交易行为却存在很大区别。 👇展开说说：\" Conversation Log in or sign up for X See what’s happening and join the conversation Continue with phone",
             "kind": "verified_source"
           }
         ],
-        "has_update": false,
-        "checked_at": "2026-11-29",
-        "date": "2026-11-29",
-        "source_url": null,
-        "summary": "本期未核到可采用的14日窗口内新观点；11月15日旧稿已越过渲染时窗口边界，保留在检索证据中，不作为本期更新。",
-        "whale_summary": "本周无更新",
-        "market_summary": "本周无更新"
+        "has_update": true,
+        "checked_at": "2026-12-15",
+        "date": "2026-12-15",
+        "source_url": "https://x.com/Murphychen888/status/2132755621091164505",
+        "summary": "Murphy 认为 12 月 14 日期货主动卖压占主导，15 日清晨多头清算放大跌幅，午后现货卖压增强，期现同时走弱。",
+        "whale_summary": "其依据是主动买卖量、未平仓合约、资金费率与清算数据，无法归因到单个大户。",
+        "market_summary": "Murphy 认为 12 月 14 日期货主动卖压占主导，15 日清晨多头清算放大跌幅，午后现货卖压增强，期现同时走弱。"
       }
     ],
     "coinshares_paras": [
-      "⚠️ 已核对 2026-11-24 官方双周报，本期未包含 Digital Asset Fund Flows 专页；本期全球数字资产产品资金流及历史分位暂缺。"
+      "⚠️ 已核对 2026-12-08 官方双周报，本期未包含 Digital Asset Fund Flows 专页；本期全球数字资产产品资金流及历史分位暂缺。"
     ],
     "coinshares_supplementary_sources": [],
-    "coinshares_title": "CoinShares Bi-Weekly Digest 2026-11-24",
-    "coinshares_url": "https://coinshares.com/insights/research-data/digital-asset-bi-weekly-digest-24-11-2026/",
-    "coinshares_report_date": "2026-11-24",
+    "coinshares_title": "CoinShares Bi-Weekly Digest 2026-12-08",
+    "coinshares_url": "https://coinshares.com/insights/research-data/digital-asset-bi-weekly-digest-08-12-2026/",
+    "coinshares_report_date": "2026-12-08",
     "user_inputs_freshness": {
       "macro_summary": {
         "status": "cached",
@@ -1155,7 +1437,7 @@
       },
       "cycle_summary": {
         "status": "fresh",
-        "date": "2026-11-29"
+        "date": "2026-12-15"
       },
       "dat_outflow_bullish": {
         "status": "cached",
@@ -1176,39 +1458,39 @@
     "websearch_freshness": {
       "dat_announcements": {
         "status": "fresh",
-        "date": "2026-11-29"
+        "date": "2026-12-15"
       },
       "verify_1_strategic_reserve": {
         "status": "fresh",
-        "date": "2026-11-29"
+        "date": "2026-12-15"
       },
       "verify_2_trump_clearance": {
         "status": "fresh",
-        "date": "2026-11-29"
+        "date": "2026-12-15"
       },
       "verify_3_institutional_entry": {
         "status": "fresh",
-        "date": "2026-11-29"
+        "date": "2026-12-15"
       },
       "verify_4_clarity_passage_probability": {
         "status": "fresh",
-        "date": "2026-11-29"
+        "date": "2026-12-15"
       },
       "verify_1_strategic_reserve_tldr": {
         "status": "fresh",
-        "date": "2026-11-29"
+        "date": "2026-12-15"
       },
       "verify_2_trump_clearance_tldr": {
         "status": "fresh",
-        "date": "2026-11-29"
+        "date": "2026-12-15"
       },
       "verify_3_institutional_entry_tldr": {
         "status": "fresh",
-        "date": "2026-11-29"
+        "date": "2026-12-15"
       },
       "verify_4_clarity_passage_probability_tldr": {
         "status": "fresh",
-        "date": "2026-11-29"
+        "date": "2026-12-15"
       }
     },
     "onchain_summary_cn": []
