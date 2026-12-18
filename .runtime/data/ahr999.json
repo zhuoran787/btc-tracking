@@ -1,12 +1,11 @@
 {
-  "current": 0.14791510976527084,
-  "current_date": "2026-12-17",
-  "current_price": 43946.8720338983,
-  "fair_price": 190352.3630767059,
+  "current": 0.15450664215835683,
+  "current_date": "2026-12-18",
+  "current_price": 44877.3135677966,
+  "fair_price": 190521.9632233225,
   "threshold_low": 0.45,
   "threshold_high": 1.0,
   "dates": [
-    "2017-07-05",
     "2017-07-06",
     "2017-07-07",
     "2017-07-08",
@@ -3458,10 +3457,10 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
   "values": [
-    2.1,
     2.0969,
     2.0727,
     1.8903,
@@ -6913,10 +6912,10 @@
     0.1732,
     0.1591,
     0.1502,
-    0.1479
+    0.1479,
+    0.1545
   ],
   "btc_prices": [
-    2599.74474991233,
     2608.10489117475,
     2603.19547369959,
     2495.78092220923,
@@ -10368,16 +10367,17 @@
     47662.0621015196,
     45643.5340316248,
     44323.1705477499,
-    43946.8720338983
+    43946.8720338983,
+    44877.3135677966
   ],
   "source": "Coin Metrics Community PriceUSD（UTC 日终价，按次日零点标记）",
   "source_metric": "PriceUSD",
   "source_clock": "00:00 UTC; PriceUSD period date + 1 calendar day",
-  "source_period_date": "2026-12-16",
+  "source_period_date": "2026-12-17",
   "methodology_id": "ahr999_coinmetrics_priceusd_utc_midnight_v1",
   "validation_config_hash": "aed73ddbc1acbeee8c10fe42aa3863dd92d7d4552cdfbdd2424ed4d3f2439cb8",
-  "price_history_start": "2016-12-17",
-  "fetched_at": "2026-12-17T03:20:07.578225+00:00",
-  "source_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD&frequency=1d&start_time=2016-12-16&page_size=10000",
-  "raw_sha256": "4c0e527fcf3e0a4fa3759ea7c3c314edbf6364b37ad3409245aa9f7d2206fac2"
+  "price_history_start": "2016-12-18",
+  "fetched_at": "2026-12-18T02:29:56.855672+00:00",
+  "source_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD&frequency=1d&start_time=2016-12-17&page_size=10000",
+  "raw_sha256": "b0a5330fc8dfc6b30fccc729fdef1deee487fdb67511d2b75f06df4e1e094569"
 }
