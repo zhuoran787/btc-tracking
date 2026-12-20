@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T02:19:50.862261",
+  "fetched_at": "2026-12-20T02:00:19.330403",
   "public_companies": [
     {
       "raw": {
@@ -7,7 +7,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "StrategyMSTRBuy",
         "in usd": "\u00e2\u0082\u00bf853,500",
-        "market cap": "$40,101M",
+        "market cap": "$40,079M",
         "enterprise value": "$25,650M",
         "btc/share": "$**,***M",
         "cost basis": "*.********",
@@ -18,7 +18,7 @@
       },
       "name": "Strategy",
       "btc_holdings": 853500.0,
-      "market_cap_usd": 40101000000.0,
+      "market_cap_usd": 40079000000.0,
       "enterprise_value_usd": 25650000000.0
     },
     {
@@ -27,7 +27,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "StriveASSTBuy",
         "in usd": "\u00e2\u0082\u00bf44,310",
-        "market cap": "$2,082M",
+        "market cap": "$2,081M",
         "enterprise value": "$956M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
@@ -38,7 +38,7 @@
       },
       "name": "Strive",
       "btc_holdings": 44310.0,
-      "market_cap_usd": 2082000000.0,
+      "market_cap_usd": 2081000000.0,
       "enterprise_value_usd": 956000000.0
     },
     {
@@ -47,7 +47,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Twenty One CapitalXXIBuy",
         "in usd": "\u00e2\u0082\u00bf44,035",
-        "market cap": "$2,069M",
+        "market cap": "$2,068M",
         "enterprise value": "$1,691M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
@@ -58,7 +58,7 @@
       },
       "name": "Twenty One Capital",
       "btc_holdings": 44035.0,
-      "market_cap_usd": 2069000000.0,
+      "market_cap_usd": 2068000000.0,
       "enterprise_value_usd": 1691000000.0
     },
     {
@@ -67,8 +67,8 @@
         "name": "\u00f0\u009f\u0087\u00af\u00f0\u009f\u0087\u00b5",
         "bitcoin": "Metaplanet Inc.MPJPY",
         "in usd": "\u00e2\u0082\u00bf44,000",
-        "market cap": "$2,067M",
-        "enterprise value": "$877M",
+        "market cap": "$2,066M",
+        "enterprise value": "$921M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -78,8 +78,8 @@
       },
       "name": "Metaplanet Inc",
       "btc_holdings": 44000.0,
-      "market_cap_usd": 2067000000.0,
-      "enterprise_value_usd": 877000000.0
+      "market_cap_usd": 2066000000.0,
+      "enterprise_value_usd": 921000000.0
     },
     {
       "raw": {
@@ -87,7 +87,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "BullishBLSH",
         "in usd": "\u00e2\u0082\u00bf22,000",
-        "market cap": "$1,034M",
+        "market cap": "$1,033M",
         "enterprise value": "$2,876M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
@@ -98,7 +98,7 @@
       },
       "name": "Bullish",
       "btc_holdings": 22000.0,
-      "market_cap_usd": 1034000000.0,
+      "market_cap_usd": 1033000000.0,
       "enterprise_value_usd": 2876000000.0
     },
     {
@@ -146,7 +146,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Coinbase Global, Inc.COINBuy",
         "in usd": "\u00e2\u0082\u00bf18,000",
-        "market cap": "$846M",
+        "market cap": "$845M",
         "enterprise value": "$25,584M",
         "btc/share": "$**,***M",
         "cost basis": "*.********",
@@ -157,7 +157,7 @@
       },
       "name": "Coinbase Global, Inc",
       "btc_holdings": 18000.0,
-      "market_cap_usd": 846000000.0,
+      "market_cap_usd": 845000000.0,
       "enterprise_value_usd": 25584000000.0
     },
     {
@@ -186,7 +186,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Tesla, Inc.TSLABuy",
         "in usd": "\u00e2\u0082\u00bf11,509",
-        "market cap": "$541M",
+        "market cap": "$540M",
         "enterprise value": "$1,308,710M",
         "btc/share": "$*,***,***M",
         "cost basis": "*.********",
@@ -197,7 +197,7 @@
       },
       "name": "Tesla, Inc",
       "btc_holdings": 11509.0,
-      "market_cap_usd": 541000000.0,
+      "market_cap_usd": 540000000.0,
       "enterprise_value_usd": 1308710000000.0
     },
     {
@@ -622,7 +622,7 @@
         "name": "\u00f0\u009f\u0087\u00b0\u00f0\u009f\u0087\u00be",
         "bitcoin": "Microcloud HologramHOLO",
         "in usd": "\u00e2\u0082\u00bf2,353",
-        "market cap": "$111M",
+        "market cap": "$110M",
         "enterprise value": "$16M",
         "btc/share": "$-*,***M",
         "cost basis": "*.********",
@@ -633,7 +633,7 @@
       },
       "name": "Microcloud Hologram",
       "btc_holdings": 2353.0,
-      "market_cap_usd": 111000000.0,
+      "market_cap_usd": 110000000.0,
       "enterprise_value_usd": 16000000.0
     },
     {
@@ -1255,7 +1255,7 @@
         "bitcoin": "Consensus Mining & SeigniorageCMSG",
         "in usd": "\u00e2\u0082\u00bf356",
         "market cap": "$17M",
-        "enterprise value": "$62M",
+        "enterprise value": "$64M",
         "btc/share": "$*M",
         "cost basis": "*.********",
         "ngu": "$**M",
@@ -1266,7 +1266,7 @@
       "name": "Consensus Mining & Seigniorage",
       "btc_holdings": 356.0,
       "market_cap_usd": 17000000.0,
-      "enterprise_value_usd": 62000000.0
+      "enterprise_value_usd": 64000000.0
     },
     {
       "raw": {
@@ -1825,7 +1825,7 @@
         "bitcoin": "Horizon Kinetics Holding CorpHKHC",
         "in usd": "\u00e2\u0082\u00bf132",
         "market cap": "$6M",
-        "enterprise value": "$311M",
+        "enterprise value": "$309M",
         "btc/share": "$***M",
         "cost basis": "\u00e2\u0080\u0094",
         "ngu": "$*M",
@@ -1836,7 +1836,7 @@
       "name": "Horizon Kinetics Holding Corp",
       "btc_holdings": 132.0,
       "market_cap_usd": 6000000.0,
-      "enterprise_value_usd": 311000000.0
+      "enterprise_value_usd": 309000000.0
     },
     {
       "raw": {
@@ -4184,7 +4184,7 @@
         "name": "\u00f0\u009f\u0087\u00bb\u00f0\u009f\u0087\u00ac",
         "bitcoin": "Tether Holdings Limited",
         "in usd": "\u00e2\u0082\u00bf150,000",
-        "/21m": "$7,048M"
+        "/21m": "$7,044M"
       },
       "name": "Tether Holdings Limited",
       "btc_holdings": 150000.0
@@ -4195,7 +4195,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Bitcoin Standard Treasury Company",
         "in usd": "\u00e2\u0082\u00bf30,021",
-        "/21m": "$1,411M"
+        "/21m": "$1,410M"
       },
       "name": "Bitcoin Standard Treasury Company",
       "btc_holdings": 30021.0
@@ -4228,7 +4228,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Cardone Capital",
         "in usd": "\u00e2\u0082\u00bf2,800",
-        "/21m": "$132M"
+        "/21m": "$131M"
       },
       "name": "Cardone Capital",
       "btc_holdings": 2800.0
@@ -5011,7 +5011,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "StrategyMSTRBuy",
         "in usd": "\u00e2\u0082\u00bf853,500",
-        "market cap": "$40,101M",
+        "market cap": "$40,079M",
         "enterprise value": "$25,650M",
         "btc/share": "$**,***M",
         "cost basis": "*.********",
@@ -5022,7 +5022,7 @@
       },
       "name": "Strategy",
       "btc_holdings": 853500.0,
-      "market_cap_usd": 40101000000.0,
+      "market_cap_usd": 40079000000.0,
       "enterprise_value_usd": 25650000000.0
     },
     "Strive": {
@@ -5031,7 +5031,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "StriveASSTBuy",
         "in usd": "\u00e2\u0082\u00bf44,310",
-        "market cap": "$2,082M",
+        "market cap": "$2,081M",
         "enterprise value": "$956M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
@@ -5042,7 +5042,7 @@
       },
       "name": "Strive",
       "btc_holdings": 44310.0,
-      "market_cap_usd": 2082000000.0,
+      "market_cap_usd": 2081000000.0,
       "enterprise_value_usd": 956000000.0
     },
     "Twenty One Capital": {
@@ -5051,7 +5051,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Twenty One CapitalXXIBuy",
         "in usd": "\u00e2\u0082\u00bf44,035",
-        "market cap": "$2,069M",
+        "market cap": "$2,068M",
         "enterprise value": "$1,691M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
@@ -5062,7 +5062,7 @@
       },
       "name": "Twenty One Capital",
       "btc_holdings": 44035.0,
-      "market_cap_usd": 2069000000.0,
+      "market_cap_usd": 2068000000.0,
       "enterprise_value_usd": 1691000000.0
     },
     "Metaplanet Inc": {
@@ -5071,8 +5071,8 @@
         "name": "\u00f0\u009f\u0087\u00af\u00f0\u009f\u0087\u00b5",
         "bitcoin": "Metaplanet Inc.MPJPY",
         "in usd": "\u00e2\u0082\u00bf44,000",
-        "market cap": "$2,067M",
-        "enterprise value": "$877M",
+        "market cap": "$2,066M",
+        "enterprise value": "$921M",
         "btc/share": "$*,***M",
         "cost basis": "*.********",
         "ngu": "\u00e2\u0080\u0094",
@@ -5082,8 +5082,8 @@
       },
       "name": "Metaplanet Inc",
       "btc_holdings": 44000.0,
-      "market_cap_usd": 2067000000.0,
-      "enterprise_value_usd": 877000000.0
+      "market_cap_usd": 2066000000.0,
+      "enterprise_value_usd": 921000000.0
     },
     "MARA Holdings, Inc": {
       "raw": {
@@ -5111,7 +5111,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Coinbase Global, Inc.COINBuy",
         "in usd": "\u00e2\u0082\u00bf18,000",
-        "market cap": "$846M",
+        "market cap": "$845M",
         "enterprise value": "$25,584M",
         "btc/share": "$**,***M",
         "cost basis": "*.********",
@@ -5122,7 +5122,7 @@
       },
       "name": "Coinbase Global, Inc",
       "btc_holdings": 18000.0,
-      "market_cap_usd": 846000000.0,
+      "market_cap_usd": 845000000.0,
       "enterprise_value_usd": 25584000000.0
     },
     "Tesla, Inc": {
@@ -5131,7 +5131,7 @@
         "name": "\u00f0\u009f\u0087\u00ba\u00f0\u009f\u0087\u00b8",
         "bitcoin": "Tesla, Inc.TSLABuy",
         "in usd": "\u00e2\u0082\u00bf11,509",
-        "market cap": "$541M",
+        "market cap": "$540M",
         "enterprise value": "$1,308,710M",
         "btc/share": "$*,***,***M",
         "cost basis": "*.********",
@@ -5142,7 +5142,7 @@
       },
       "name": "Tesla, Inc",
       "btc_holdings": 11509.0,
-      "market_cap_usd": 541000000.0,
+      "market_cap_usd": 540000000.0,
       "enterprise_value_usd": 1308710000000.0
     },
     "Block, Inc": {
@@ -5306,7 +5306,7 @@
         "name": "\u00f0\u009f\u0087\u00bb\u00f0\u009f\u0087\u00ac",
         "bitcoin": "Tether Holdings Limited",
         "in usd": "\u00e2\u0082\u00bf150,000",
-        "/21m": "$7,048M"
+        "/21m": "$7,044M"
       },
       "name": "Tether Holdings Limited",
       "btc_holdings": 150000.0

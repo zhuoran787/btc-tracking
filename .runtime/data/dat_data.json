@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19",
+  "fetched_at": "2026-12-20",
   "aggregate_source": "https://api.coingecko.com/api/v3/companies/public_treasury/bitcoin",
   "featured_source": "https://bitcointreasuries.net/public-companies/",
   "featured_companies": [
@@ -10,7 +10,7 @@
     "Strive"
   ],
   "total_holdings": 1281816.6702070658,
-  "total_value_usd": 60409127305.281296,
+  "total_value_usd": 60259826981.70536,
   "market_cap_dominance_pct": 6.1,
   "company_count": 181,
   "cost_basis_summary": [
@@ -27,7 +27,7 @@
       "cost_currency": "USD",
       "avg_cost_basis_native": null,
       "total_cost_basis_native": null,
-      "avg_current_price_usd": 47127.74354504436,
+      "avg_current_price_usd": 47011.267977948,
       "pnl_pct": null
     },
     {
@@ -43,7 +43,7 @@
       "cost_currency": "USD",
       "avg_cost_basis_native": null,
       "total_cost_basis_native": null,
-      "avg_current_price_usd": 47127.74354504436,
+      "avg_current_price_usd": 47011.267977948,
       "pnl_pct": null
     },
     {
@@ -61,7 +61,7 @@
       "cost_currency": "JPY",
       "cost_as_of": "September 30, 2026",
       "disclosure_date": "2026-10-05",
-      "avg_current_price_usd": 47127.74354504436,
+      "avg_current_price_usd": 47011.267977948,
       "pnl_pct": null
     },
     {
@@ -77,8 +77,8 @@
       "cost_currency": "USD",
       "avg_cost_basis_native": 132432.37815331863,
       "total_cost_basis_native": 2703607000.0,
-      "avg_current_price_usd": 47127.74354504436,
-      "pnl_pct": -64.41373008458402
+      "avg_current_price_usd": 47011.267977948,
+      "pnl_pct": -64.50168105905153
     },
     {
       "name": "Strive",
@@ -93,7 +93,7 @@
       "cost_currency": "USD",
       "avg_cost_basis_native": null,
       "total_cost_basis_native": null,
-      "avg_current_price_usd": 47127.74354504436,
+      "avg_current_price_usd": 47011.267977948,
       "pnl_pct": null
     }
   ],
@@ -105,5 +105,5 @@
     "coverage_pct": 2.0287997137916642,
     "weighted_avg_cost_usd": 132432.37815331863
   },
-  "history_days_accumulated": 138
+  "history_days_accumulated": 139
 }
