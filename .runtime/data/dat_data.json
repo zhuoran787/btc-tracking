@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22",
+  "fetched_at": "2026-12-23",
   "aggregate_source": "https://api.coingecko.com/api/v3/companies/public_treasury/bitcoin",
   "featured_source": "https://bitcointreasuries.net/public-companies/",
   "featured_companies": [
@@ -10,7 +10,7 @@
     "Strive"
   ],
   "total_holdings": 1283316.6702070658,
-  "total_value_usd": 58751254271.1421,
+  "total_value_usd": 60489355589.253075,
   "market_cap_dominance_pct": 6.11,
   "company_count": 181,
   "cost_basis_summary": [
@@ -27,8 +27,8 @@
       "cost_currency": "USD",
       "avg_cost_basis_native": 75345.02923976608,
       "total_cost_basis_native": 64420000000.0,
-      "avg_current_price_usd": 45780.79256280717,
-      "pnl_pct": -39.238469976404645
+      "avg_current_price_usd": 47135.17481191373,
+      "pnl_pct": -37.440896516320656
     },
     {
       "name": "Twenty One Capital",
@@ -43,7 +43,7 @@
       "cost_currency": "USD",
       "avg_cost_basis_native": null,
       "total_cost_basis_native": null,
-      "avg_current_price_usd": 45780.79256280717,
+      "avg_current_price_usd": 47135.17481191373,
       "pnl_pct": null
     },
     {
@@ -61,7 +61,7 @@
       "cost_currency": "JPY",
       "cost_as_of": "September 30, 2026",
       "disclosure_date": "2026-10-05",
-      "avg_current_price_usd": 45780.79256280717,
+      "avg_current_price_usd": 47135.17481191373,
       "pnl_pct": null
     },
     {
@@ -77,8 +77,8 @@
       "cost_currency": "USD",
       "avg_cost_basis_native": 132432.37815331863,
       "total_cost_basis_native": 2703607000.0,
-      "avg_current_price_usd": 45780.79256280717,
-      "pnl_pct": -65.43081593701643
+      "avg_current_price_usd": 47135.17481191373,
+      "pnl_pct": -64.40811871750522
     },
     {
       "name": "Strive",
@@ -93,8 +93,8 @@
       "cost_currency": "USD",
       "avg_cost_basis_native": 86848.0,
       "total_cost_basis_native": 3851708800.0,
-      "avg_current_price_usd": 45780.79256280717,
-      "pnl_pct": -47.28630185748991
+      "avg_current_price_usd": 47135.17481191373,
+      "pnl_pct": -45.72681603270804
     }
   ],
   "total_cost_summary": {
@@ -105,5 +105,5 @@
     "coverage_pct": 91.26463584044453,
     "weighted_avg_cost_usd": 77166.79347442009
   },
-  "history_days_accumulated": 141
+  "history_days_accumulated": 142
 }
