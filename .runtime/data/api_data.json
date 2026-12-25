@@ -1,11 +1,7 @@
 {
   "btc_price": {
-    "current": 47034.0539781476,
+    "current": 49214.671017033346,
     "history": [
-      {
-        "ts": 1766620800000,
-        "price": 87589.01664996856
-      },
       {
         "ts": 1766707200000,
         "price": 87192.23473670239
@@ -1463,21 +1459,21 @@
         "price": 47005.32981073412
       },
       {
-        "ts": 1798082770000,
-        "price": 47034.0539781476
+        "ts": 1798156800000,
+        "price": 49201.95749464543
+      },
+      {
+        "ts": 1798168320000,
+        "price": 49214.671017033346
       }
     ],
-    "change_7d": 2.8845694832080206,
-    "change_30d": -22.09570535467453,
-    "change_90d": -44.28348226015379
+    "change_7d": 4.6165716123872675,
+    "change_30d": -18.667414707841903,
+    "change_90d": -41.72244002584673
   },
   "gold_price": {
-    "current": 3611.0578823001947,
+    "current": 3620.620621650147,
     "history": [
-      {
-        "ts": 1766620800000,
-        "price": 4488.407114435125
-      },
       {
         "ts": 1766707200000,
         "price": 4490.868321593755
@@ -2935,14 +2931,18 @@
         "price": 3598.878409433622
       },
       {
-        "ts": 1798082790000,
-        "price": 3611.0578823001947
+        "ts": 1798156800000,
+        "price": 3620.1283095671506
+      },
+      {
+        "ts": 1798168310000,
+        "price": 3620.620621650147
       }
     ],
     "source": "CoinGecko tether-gold/USD"
   },
   "sox_price": {
-    "current": 9831.2646484375,
+    "current": 9743.2529296875,
     "history": [
       {
         "ts": 1766379600000,
@@ -3954,7 +3954,11 @@
       },
       {
         "ts": 1798002000000,
-        "price": 9831.2646484375
+        "price": 9831.26953125
+      },
+      {
+        "ts": 1798088400000,
+        "price": 9743.2529296875
       }
     ]
   },
@@ -3962,15 +3966,8 @@
     "config_hash": "bba5212d1965b94acf3a653312c473250482735f740fa7f9478415a1cc6f4aa0",
     "source": "Coinbase BTC-USD hourly candle close",
     "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles",
-    "as_of_date": "2026-12-23",
+    "as_of_date": "2026-12-24",
     "history": [
-      {
-        "date": "2025-12-23",
-        "ts": 1766523600000,
-        "price": 87613.32,
-        "candle_start_ts": 1766520000000,
-        "closing_hour_volume": 441.78008543
-      },
       {
         "date": "2025-12-24",
         "ts": 1766599200000,
@@ -5727,25 +5724,32 @@
         "price": 47140.6,
         "candle_start_ts": 1798056000000,
         "closing_hour_volume": 840.65767838
+      },
+      {
+        "date": "2026-12-24",
+        "ts": 1798135200000,
+        "price": 49581.93,
+        "candle_start_ts": 1798131600000,
+        "closing_hour_volume": 1446.61970979
       }
     ]
   },
   "correlations": {
-    "btc_gold_3m": 0.28329129655275587,
-    "btc_gold_6m": 0.3995057683857348,
-    "btc_sox_3m": 0.4564333477038992,
-    "btc_sox_6m": 0.33847270310339717
+    "btc_gold_3m": 0.27727375789514214,
+    "btc_gold_6m": 0.39505777613855936,
+    "btc_sox_3m": 0.43856397956901677,
+    "btc_sox_6m": 0.3333492582657257
   },
   "correlations_meta": {
     "btc_gold_3m": {
       "config_hash": "bba5212d1965b94acf3a653312c473250482735f740fa7f9478415a1cc6f4aa0",
       "methodology_id": "calendar_months_synchronized_simple_returns_v1",
       "months": 3,
-      "calendar_cutoff": "2026-09-23",
-      "start_date": "2026-09-23",
-      "end_date": "2026-12-23",
-      "start_timestamp": 1790121600000,
-      "end_timestamp": 1797984000000,
+      "calendar_cutoff": "2026-09-24",
+      "start_date": "2026-09-24",
+      "end_date": "2026-12-24",
+      "start_timestamp": 1790208000000,
+      "end_timestamp": 1798070400000,
       "observations": 91,
       "price_points": 92,
       "missing_observations": 0,
@@ -5759,11 +5763,11 @@
       "config_hash": "bba5212d1965b94acf3a653312c473250482735f740fa7f9478415a1cc6f4aa0",
       "methodology_id": "calendar_months_synchronized_simple_returns_v1",
       "months": 6,
-      "calendar_cutoff": "2026-06-23",
-      "start_date": "2026-06-23",
-      "end_date": "2026-12-23",
-      "start_timestamp": 1782172800000,
-      "end_timestamp": 1797984000000,
+      "calendar_cutoff": "2026-06-24",
+      "start_date": "2026-06-24",
+      "end_date": "2026-12-24",
+      "start_timestamp": 1782259200000,
+      "end_timestamp": 1798070400000,
       "observations": 183,
       "price_points": 184,
       "missing_observations": 0,
@@ -5777,11 +5781,11 @@
       "config_hash": "bba5212d1965b94acf3a653312c473250482735f740fa7f9478415a1cc6f4aa0",
       "methodology_id": "calendar_months_synchronized_simple_returns_v1",
       "months": 3,
-      "calendar_cutoff": "2026-09-23",
-      "start_date": "2026-09-23",
-      "end_date": "2026-12-23",
-      "start_timestamp": 1790193600000,
-      "end_timestamp": 1798059600000,
+      "calendar_cutoff": "2026-09-24",
+      "start_date": "2026-09-24",
+      "end_date": "2026-12-24",
+      "start_timestamp": 1790280000000,
+      "end_timestamp": 1798135200000,
       "observations": 64,
       "price_points": 65,
       "missing_observations": 0,
@@ -5795,11 +5799,11 @@
       "config_hash": "bba5212d1965b94acf3a653312c473250482735f740fa7f9478415a1cc6f4aa0",
       "methodology_id": "calendar_months_synchronized_simple_returns_v1",
       "months": 6,
-      "calendar_cutoff": "2026-06-23",
-      "start_date": "2026-06-23",
-      "end_date": "2026-12-23",
-      "start_timestamp": 1782244800000,
-      "end_timestamp": 1798059600000,
+      "calendar_cutoff": "2026-06-24",
+      "start_date": "2026-06-24",
+      "end_date": "2026-12-24",
+      "start_timestamp": 1782331200000,
+      "end_timestamp": 1798135200000,
       "observations": 128,
       "price_points": 129,
       "missing_observations": 0,
@@ -5812,12 +5816,6 @@
   },
   "correlation_pairs": {
     "btc_gold": [
-      {
-        "date": "2025-12-25",
-        "ts": 1766620800000,
-        "btc": 87589.01664996856,
-        "comparison": 4488.407114435125
-      },
       {
         "date": "2025-12-26",
         "ts": 1766707200000,
@@ -7995,15 +7993,15 @@
         "ts": 1797984000000,
         "btc": 48022.25674403499,
         "comparison": 3591.549668996742
+      },
+      {
+        "date": "2026-12-24",
+        "ts": 1798070400000,
+        "btc": 47005.32981073412,
+        "comparison": 3598.878409433622
       }
     ],
     "btc_sox": [
-      {
-        "date": "2025-12-23",
-        "ts": 1766523600000,
-        "btc": 87613.32,
-        "comparison": 7184.5400390625
-      },
       {
         "date": "2025-12-24",
         "ts": 1766599200000,
@@ -9508,39 +9506,27 @@
         "date": "2026-12-23",
         "ts": 1798059600000,
         "btc": 47140.6,
-        "comparison": 9831.2646484375
+        "comparison": 9831.26953125
+      },
+      {
+        "date": "2026-12-24",
+        "ts": 1798135200000,
+        "btc": 49581.93,
+        "comparison": 9743.2529296875
       }
     ]
   },
-  "correlations_as_of": "2026-12-23",
+  "correlations_as_of": "2026-12-24",
   "correlation_config_hash": "bba5212d1965b94acf3a653312c473250482735f740fa7f9478415a1cc6f4aa0",
   "funding": {
     "source": "Hyperliquid",
-    "current_rate_pct": 0.01,
+    "current_rate_pct": 0.00960316,
     "current_rate_pct_hourly_snapshot": 0.00125,
-    "current_oi_usd": 2292137996.89702,
-    "mark_price": 47059.0,
-    "percentile_90d": 100.0,
-    "percentile_730d": 90.0,
+    "current_oi_usd": 2380688780.860625,
+    "mark_price": 49229.0,
+    "percentile_90d": 60.4,
+    "percentile_730d": 50.7,
     "history_8h": [
-      {
-        "ts": 1733990400000,
-        "date": "2024-12-12 08:00",
-        "rate_8h": 0.019589930000000002,
-        "n_hours": 8
-      },
-      {
-        "ts": 1734019200000,
-        "date": "2024-12-12 16:00",
-        "rate_8h": 0.03177906,
-        "n_hours": 8
-      },
-      {
-        "ts": 1734048000000,
-        "date": "2024-12-13 00:00",
-        "rate_8h": 0.01927227,
-        "n_hours": 8
-      },
       {
         "ts": 1734076800000,
         "date": "2024-12-13 08:00",
@@ -22872,6 +22858,24 @@
         "date": "2026-12-23 16:00",
         "rate_8h": 0.01,
         "n_hours": 8
+      },
+      {
+        "ts": 1798070400000,
+        "date": "2026-12-24 00:00",
+        "rate_8h": 0.01,
+        "n_hours": 8
+      },
+      {
+        "ts": 1798099200000,
+        "date": "2026-12-24 08:00",
+        "rate_8h": 0.01,
+        "n_hours": 8
+      },
+      {
+        "ts": 1798128000000,
+        "date": "2026-12-24 16:00",
+        "rate_8h": 0.00960316,
+        "n_hours": 8
       }
     ],
     "negative_streak": [
@@ -23028,21 +23032,14 @@
     ]
   },
   "stablecoins": {
-    "usdt_mcap": 169665234152.64,
-    "usdc_mcap": 68663602982.15,
-    "total_mcap": 238328837134.79,
-    "as_of_utc": "2026-12-24",
-    "change_7d": -1.06,
-    "change_30d": -2.42,
-    "change_1y": -9.71,
+    "usdt_mcap": 169651414146.4,
+    "usdc_mcap": 69205267412.68,
+    "total_mcap": 238856681559.08,
+    "as_of_utc": "2026-12-25",
+    "change_7d": -0.86,
+    "change_30d": -1.89,
+    "change_1y": -9.33,
     "history": [
-      {
-        "ts": 1766534400000,
-        "usdt": 187106764086,
-        "usdc": 76848108896,
-        "total": 263954872982,
-        "date": "2025-12-24"
-      },
       {
         "ts": 1766620800000,
         "usdt": 186870177621,
@@ -25593,12 +25590,19 @@
       },
       {
         "ts": 1798070400000,
-        "usdt": 169665234152.64,
-        "usdc": 68663602982.15,
-        "total": 238328837134.79,
+        "usdt": 169665234153,
+        "usdc": 68663602982,
+        "total": 238328837135,
         "date": "2026-12-24"
+      },
+      {
+        "ts": 1798156800000,
+        "usdt": 169651414146.4,
+        "usdc": 69205267412.68,
+        "total": 238856681559.08,
+        "date": "2026-12-25"
       }
     ]
   },
-  "generated_at": "2026-12-24T03:28:22.585021"
+  "generated_at": "2026-12-25T03:14:10.659512"
 }
