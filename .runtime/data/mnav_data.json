@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26",
+  "fetched_at": "2026-12-27",
   "source": "https://bitcointreasuries.net/",
   "count": 12,
   "snapshot": [
@@ -9,7 +9,7 @@
       "country": "ðºð¸",
       "ticker": "MSTR",
       "btc_holdings": 855000.0,
-      "mnav": 1.0,
+      "mnav": 1.01,
       "mnav_method": "enterprise_value"
     },
     {
@@ -18,7 +18,7 @@
       "country": "ðºð¸",
       "ticker": "ASST",
       "btc_holdings": 44350.0,
-      "mnav": 0.93,
+      "mnav": 0.94,
       "mnav_method": "enterprise_value"
     },
     {
@@ -27,7 +27,7 @@
       "country": "ðºð¸",
       "ticker": "XXI",
       "btc_holdings": 44035.0,
-      "mnav": 0.87,
+      "mnav": 0.88,
       "mnav_method": "enterprise_value"
     },
     {
@@ -36,7 +36,7 @@
       "country": "ð¯ðµ",
       "ticker": "MPJPY",
       "btc_holdings": 44000.0,
-      "mnav": 0.82,
+      "mnav": 0.83,
       "mnav_method": "enterprise_value"
     },
     {
@@ -63,7 +63,7 @@
       "country": "ð«ð·",
       "ticker": "ALCPB.PA",
       "btc_holdings": 3571.0,
-      "mnav": 1.32,
+      "mnav": 1.33,
       "mnav_method": "enterprise_value"
     },
     {
