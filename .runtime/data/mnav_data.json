@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27",
+  "fetched_at": "2026-12-28",
   "source": "https://bitcointreasuries.net/",
   "count": 12,
   "snapshot": [
@@ -9,7 +9,7 @@
       "country": "ðºð¸",
       "ticker": "MSTR",
       "btc_holdings": 855000.0,
-      "mnav": 1.01,
+      "mnav": 1.02,
       "mnav_method": "enterprise_value"
     },
     {
@@ -18,7 +18,7 @@
       "country": "ðºð¸",
       "ticker": "ASST",
       "btc_holdings": 44350.0,
-      "mnav": 0.94,
+      "mnav": 0.95,
       "mnav_method": "enterprise_value"
     },
     {
@@ -27,7 +27,7 @@
       "country": "ðºð¸",
       "ticker": "XXI",
       "btc_holdings": 44035.0,
-      "mnav": 0.88,
+      "mnav": 0.89,
       "mnav_method": "enterprise_value"
     },
     {
@@ -36,7 +36,7 @@
       "country": "ð¯ðµ",
       "ticker": "MPJPY",
       "btc_holdings": 44000.0,
-      "mnav": 0.83,
+      "mnav": 0.84,
       "mnav_method": "enterprise_value"
     },
     {
@@ -45,7 +45,7 @@
       "country": "ðºð¸",
       "ticker": "NAKA",
       "btc_holdings": 4283.0,
-      "mnav": 1.07,
+      "mnav": 1.09,
       "mnav_method": "enterprise_value"
     },
     {
@@ -54,7 +54,7 @@
       "country": "ð§ð·",
       "ticker": "OBTC3.SA",
       "btc_holdings": 3952.0,
-      "mnav": 0.72,
+      "mnav": 0.73,
       "mnav_method": "enterprise_value"
     },
     {
@@ -63,7 +63,7 @@
       "country": "ð«ð·",
       "ticker": "ALCPB.PA",
       "btc_holdings": 3571.0,
-      "mnav": 1.33,
+      "mnav": 1.35,
       "mnav_method": "enterprise_value"
     },
     {
@@ -72,7 +72,7 @@
       "country": "ð¸ðª",
       "ticker": "H100",
       "btc_holdings": 3384.0,
-      "mnav": 0.85,
+      "mnav": 0.86,
       "mnav_method": "enterprise_value"
     },
     {
@@ -90,7 +90,7 @@
       "country": "ð¬ð§",
       "ticker": "SWC.L",
       "btc_holdings": 2121.0,
-      "mnav": 1.23,
+      "mnav": 1.25,
       "mnav_method": "enterprise_value"
     },
     {
@@ -108,7 +108,7 @@
       "country": "ðºð¸",
       "ticker": "USBC",
       "btc_holdings": 1000.0,
-      "mnav": 0.12,
+      "mnav": 0.13,
       "mnav_method": "enterprise_value"
     }
   ],
